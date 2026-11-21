@@ -9,6 +9,76 @@ const templatesDir = path.join(projectRoot, 'bskyweb', 'templates')
 const templateFile = path.join(templatesDir, 'scripts.html')
 const fontsTemplateFile = path.join(templatesDir, 'fonts.html')
 
+const QUANTWAVE_FAVICON_SVG =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='%23000000' stroke='%232F3336' stroke-width='2.5'/%3E%3Cpath fill='none' stroke='%23FFFFFF' stroke-width='6.8' stroke-linecap='round' stroke-linejoin='round' d='M12 37 C17 17, 25 17, 31 31 C36 43, 44 43, 52 21'/%3E%3Cpath fill='none' stroke='%231D9BF0' stroke-width='4.6' stroke-linecap='round' d='M15 49.5 C24 45.5, 39 53.5, 49 48.5'/%3E%3C/svg%3E"
+
+/**
+ * Wrap one or more PNG buffers into a valid multi-resolution ICO binary
+ * (PNG-in-ICO format supported by all modern browsers and OSes).
+ */
+function buildIcoFromPngs(pngBuffers) {
+  const count = pngBuffers.length
+  const headerSize = 6
+  const entrySize = 16
+  const header = Buffer.alloc(headerSize)
+  header.writeUInt16LE(0, 0) // reserved
+  header.writeUInt16LE(1, 2) // type = ICO
+  header.writeUInt16LE(count, 4)
+
+  const entries = []
+  let offset = headerSize + entrySize * count
+  for (const png of pngBuffers) {
+    // PNG IHDR width/height live at bytes 16..23 (big-endian uint32)
+    const width = png.readUInt32BE(16)
+    const height = png.readUInt32BE(20)
+    const entry = Buffer.alloc(entrySize)
+    entry.writeUInt8(width >= 256 ? 0 : width, 0)
+    entry.writeUInt8(height >= 256 ? 0 : height, 1)
+    entry.writeUInt8(0, 2) // color count
+    entry.writeUInt8(0, 3) // reserved
+    entry.writeUInt16LE(1, 4) // color planes
+    entry.writeUInt16LE(32, 6) // bits per pixel
+    entry.writeUInt32LE(png.length, 8)
+    entry.writeUInt32LE(offset, 12)
+    entries.push(entry)
+    offset += png.length
+  }
+
+  return Buffer.concat([header, ...entries, ...pngBuffers])
+}
+
+function writeQuantWaveFaviconIco() {
+  const pngCandidates = [
+    path.join(bskywebStatic, 'favicon-32x32.png'),
+    path.join(bskywebStatic, 'favicon.png'),
+  ]
+  const pngBuffers = pngCandidates
+    .filter(p => fs.existsSync(p))
+    .map(p => fs.readFileSync(p))
+
+  if (pngBuffers.length === 0) {
+    const fallbackPng = path.join(projectRoot, 'assets', 'favicon.png')
+    if (fs.existsSync(fallbackPng)) {
+      pngBuffers.push(fs.readFileSync(fallbackPng))
+    }
+  }
+
+  if (pngBuffers.length === 0) {
+    console.warn('No QuantWave favicon PNGs found; skipping favicon.ico write')
+    return
+  }
+
+  const icoBuffer = buildIcoFromPngs(pngBuffers)
+  const distFaviconPath = path.join(distDir, 'favicon.ico')
+  const staticFaviconPath = path.join(bskywebStatic, 'favicon.ico')
+
+  fs.writeFileSync(distFaviconPath, icoBuffer)
+  fs.writeFileSync(staticFaviconPath, icoBuffer)
+  console.log(
+    `Wrote QuantWave multi-size favicon.ico (${icoBuffer.length}B) to ${distFaviconPath} and ${staticFaviconPath}`,
+  )
+}
+
 // Parse dist/index.html for entrypoint scripts and stylesheets injected by Metro.
 // Metro injects <link rel="preload/stylesheet"> and <script> tags referencing
 // /_expo/static/ paths, optionally prefixed by `experiments.baseUrl` (e.g. /static).
@@ -89,8 +159,14 @@ const interFontPath = '/assets/assets/fonts/inter/'
 /*
  * The static index.html references the fonts by their unhashed names, but
  * Metro emits them content-hashed. Rewrite dist/index.html in place so the
- * font preload and @font-face URLs resolve when serving dist/ directly.
+ * font preload and @font-face URLs resolve when serving dist/ directly, and
+ * enforce our QuantWave SVG + cache-busted /static/favicon.ico?v=qw2 links.
  */
+const quantWaveIconTags =
+  `<link rel="icon" href="/static/favicon.ico?v=qw2" sizes="any"/>` +
+  `<link rel="shortcut icon" href="/static/favicon.ico?v=qw2"/>` +
+  `<link rel="icon" type="image/svg+xml" href="${QUANTWAVE_FAVICON_SVG}"/>`
+
 const fixedIndexHtml = indexHtml
   .replaceAll(
     '/assets/assets/fonts/inter/InterVariable.woff2',
@@ -100,10 +176,18 @@ const fixedIndexHtml = indexHtml
     '/assets/assets/fonts/inter/InterVariable-Italic.woff2',
     `${interFontPath}${interItalic}`,
   )
+  .replace(/<link\b[^>]*\brel="(?:shortcut\s+)?icon"[^>]*\/?>/gi, '')
+  .replace('</head>', `  ${quantWaveIconTags}\n  </head>`)
+
 if (fixedIndexHtml !== indexHtml) {
-  console.log('Rewriting font paths in dist/index.html to hashed filenames')
+  console.log(
+    'Rewriting font paths and QuantWave favicon links in dist/index.html',
+  )
   fs.writeFileSync(path.join(distDir, 'index.html'), fixedIndexHtml)
 }
+
+// Always overwrite Expo's generated dist/favicon.ico with our QuantWave multi-size ICO
+writeQuantWaveFaviconIco()
 
 const interRegularPath = `{{ staticCDNHost }}/static${interFontPath}${interRegular}`
 const interItalicPath = `{{ staticCDNHost }}/static${interFontPath}${interItalic}`

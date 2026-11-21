@@ -151,10 +151,18 @@ export function QuantyFloatingDock({routeName}: {routeName?: string}) {
   }
 
   const isLive = Boolean(status?.router.online || status?.ai.online)
-  const dockShadow =
-    t.scheme === 'dark'
-      ? '0 6px 24px rgba(255, 255, 255, 0.08), 0 2px 8px rgba(0, 0, 0, 0.85)'
-      : '0 8px 24px rgba(15, 20, 25, 0.14)'
+  const isDark = t.scheme === 'dark'
+  const pillBg = isDark
+    ? hovered
+      ? '#1D1F23'
+      : '#16181C'
+    : hovered
+      ? colors.card
+      : colors.bg
+  const pillBorder = isDark ? '#2F3336' : colors.border
+  const dockShadow = isDark
+    ? '0 4px 18px rgba(255, 255, 255, 0.08), 0 2px 10px rgba(0, 0, 0, 0.9)'
+    : '0 8px 24px rgba(15, 20, 25, 0.14)'
 
   if (!isOpen) {
     return (
@@ -164,7 +172,7 @@ export function QuantyFloatingDock({routeName}: {routeName?: string}) {
           web({
             position: 'fixed',
             right: 20,
-            bottom: 20,
+            bottom: 16,
             zIndex: 40,
           }),
         ]}>
@@ -178,14 +186,14 @@ export function QuantyFloatingDock({routeName}: {routeName?: string}) {
           style={[
             a.flex_row,
             a.align_center,
-            a.gap_sm,
-            a.px_lg,
-            a.py_sm,
+            a.gap_xs,
             a.rounded_full,
             {
-              backgroundColor: hovered ? colors.card : colors.bg,
+              paddingHorizontal: 14,
+              paddingVertical: 8,
+              backgroundColor: pillBg,
               borderWidth: 1,
-              borderColor: colors.border,
+              borderColor: pillBorder,
             },
             web({
               boxShadow: dockShadow,
@@ -226,7 +234,7 @@ export function QuantyFloatingDock({routeName}: {routeName?: string}) {
         web({
           position: 'fixed',
           right: 20,
-          bottom: 20,
+          bottom: 16,
           zIndex: 50,
           boxShadow: dockShadow,
         }),
@@ -289,7 +297,8 @@ export function QuantyFloatingDock({routeName}: {routeName?: string}) {
                 borderColor: colors.border,
               },
             ]}>
-            <Text style={[{fontSize: 11, fontWeight: '600', color: colors.text}]}>
+            <Text
+              style={[{fontSize: 11, fontWeight: '600', color: colors.text}]}>
               Open full Quanty
             </Text>
             <ExpandIcon size="xs" fill={colors.accent} />

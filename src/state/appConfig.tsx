@@ -6,6 +6,17 @@ import {APP_CONFIG_URL} from '#/env'
 const qc = new QueryClient()
 const appConfigQueryKey = ['app-config']
 
+function isLocalWebOrigin(): boolean {
+  if (typeof window === 'undefined') return false
+  const host = window.location?.hostname
+  return (
+    host === 'localhost' ||
+    host === '127.0.0.1' ||
+    host === '0.0.0.0' ||
+    host === '[::1]'
+  )
+}
+
 /**
  * Matches the types defined in our `app-config` worker
  */
@@ -29,6 +40,9 @@ export const DEFAULT_APP_CONFIG_RESPONSE: AppConfigResponse = {
 let fetchAppConfigPromise: Promise<AppConfigResponse> | undefined
 
 async function fetchAppConfig(): Promise<AppConfigResponse | null> {
+  if (isLocalWebOrigin()) {
+    return DEFAULT_APP_CONFIG_RESPONSE
+  }
   try {
     if (!fetchAppConfigPromise) {
       fetchAppConfigPromise = (async () => {
@@ -53,6 +67,7 @@ export function Provider({children}: React.PropsWithChildren<{}>) {
       staleTime: Infinity,
       queryKey: appConfigQueryKey,
       refetchInterval: query => {
+        if (isLocalWebOrigin()) return false
         // refetch regularly if fetch failed, otherwise never refetch
         return query.state.status === 'error' ? 60e3 : Infinity
       },

@@ -76,11 +76,11 @@ import {ModerationModlistsScreen} from '#/view/screens/ModerationModlists'
 import {ModerationMutedAccounts} from '#/view/screens/ModerationMutedAccounts'
 import {NotFoundScreen} from '#/view/screens/NotFound'
 import {PostThreadScreen} from '#/view/screens/PostThread'
-import {PrivacyPolicyScreen} from '#/view/screens/PrivacyPolicy'
+
 import {ProfileScreen} from '#/view/screens/Profile'
 import {StorybookScreen} from '#/view/screens/Storybook'
-import {SupportScreen} from '#/view/screens/Support'
-import {TermsOfServiceScreen} from '#/view/screens/TermsOfService'
+
+
 import {BottomBar} from '#/view/shell/bottom-bar/BottomBar'
 import {createNativeStackNavigatorWithAuth} from '#/view/shell/createNativeStackNavigatorWithAuth'
 import {DesktopLeftNav} from '#/view/shell/desktop/LeftNav'
@@ -150,8 +150,11 @@ import {Wizard} from '#/screens/StarterPack/Wizard'
 import TopicScreen from '#/screens/Topic'
 import {ArticlesScreen} from '#/screens/QuantWave/ArticlesScreen'
 import {CreatorStudioScreen} from '#/screens/QuantWave/CreatorStudioScreen'
+import {HelpScreen} from '#/screens/QuantWave/HelpScreen'
+import {PrivacyScreen} from '#/screens/QuantWave/PrivacyScreen'
 import {QuantWaveProScreen} from '#/screens/QuantWave/QuantWaveProScreen'
 import {QuantyScreen} from '#/screens/QuantWave/QuantyScreen'
+import {TermsScreen} from '#/screens/QuantWave/TermsScreen'
 import {WaveSpacesScreen} from '#/screens/QuantWave/WaveSpacesScreen'
 import {VideoFeed} from '#/screens/VideoFeed'
 import {type Theme, useBreakpoints, useTheme} from '#/alf'
@@ -385,17 +388,17 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
       />
       <Stack.Screen
         name="Support"
-        getComponent={() => SupportScreen}
+        getComponent={() => HelpScreen}
         options={{title: title(msg`Support`)}}
       />
       <Stack.Screen
         name="PrivacyPolicy"
-        getComponent={() => PrivacyPolicyScreen}
+        getComponent={() => PrivacyScreen}
         options={{title: title(msg`Privacy Policy`)}}
       />
       <Stack.Screen
         name="TermsOfService"
-        getComponent={() => TermsOfServiceScreen}
+        getComponent={() => TermsScreen}
         options={{title: title(msg`Terms of Service`)}}
       />
       <Stack.Screen
@@ -669,6 +672,21 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="QuantWavePro"
         getComponent={() => QuantWaveProScreen}
         options={{title: bskyTitle('QuantWave Pro', unreadCountLabel)}}
+      />
+      <Stack.Screen
+        name="Terms"
+        getComponent={() => TermsScreen}
+        options={{title: bskyTitle('Terms of Service', unreadCountLabel)}}
+      />
+      <Stack.Screen
+        name="Privacy"
+        getComponent={() => PrivacyScreen}
+        options={{title: bskyTitle('Privacy Policy', unreadCountLabel)}}
+      />
+      <Stack.Screen
+        name="Help"
+        getComponent={() => HelpScreen}
+        options={{title: bskyTitle('Help Center', unreadCountLabel)}}
       />
     </>
   )

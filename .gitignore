@@ -143,3 +143,6 @@ docs/superpowers/
 .pnpm-store/
 
 .argent
+
+# QuantWave local sovereign PDS data store
+.quantwave-data/

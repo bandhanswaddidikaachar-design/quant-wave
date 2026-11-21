@@ -1,10 +1,12 @@
-import {useEffect, useState} from 'react'
+import {useCallback, useEffect, useMemo, useState} from 'react'
 import {Pressable, View} from 'react-native'
 import {msg} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react'
 import {Trans} from '@lingui/react/macro'
 
 import {useWebMediaQueries} from '#/lib/hooks/useWebMediaQueries'
+import {getQuantWaveColors} from '#/lib/quantos/client'
+import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {ErrorBoundary} from '#/view/com/util/ErrorBoundary'
 import {Logo} from '#/view/icons/Logo'
 import {Logotype} from '#/view/icons/Logotype'
@@ -31,6 +33,10 @@ export const SplashScreen = ({
 }) => {
   const {_} = useLingui()
   const t = useTheme()
+  const colors = useMemo(
+    () => getQuantWaveColors(t.scheme === 'dark'),
+    [t.scheme],
+  )
   const {isTabletOrMobile: IS_WEB_MOBILE} = useWebMediaQueries()
   const [showClipOverlay, setShowClipOverlay] = useState(false)
 
@@ -50,6 +56,7 @@ export const SplashScreen = ({
       {onDismiss && (
         <Pressable
           accessibilityRole="button"
+          accessibilityLabel="Close"
           style={{
             position: 'absolute',
             top: 20,
@@ -58,38 +65,39 @@ export const SplashScreen = ({
             zIndex: 100,
           }}
           onPress={onDismiss}>
-          <TimesIcon width={24} style={t.atoms.text} />
+          <TimesIcon width={24} style={{color: colors.text}} />
         </Pressable>
       )}
 
-      <Layout.Center style={[a.h_full, a.flex_1]} ignoreTabletLayoutOffset>
+      <Layout.Center
+        style={[a.h_full, a.flex_1, {backgroundColor: colors.bg}]}
+        ignoreTabletLayoutOffset>
         <View
           testID="noSessionView"
           style={[
             a.h_full,
             a.justify_center,
-            {paddingBottom: '20vh'},
+            {paddingBottom: '20vh', backgroundColor: colors.bg},
             IS_WEB_MOBILE && a.pb_5xl,
-            t.atoms.border_contrast_medium,
             a.align_center,
             a.gap_5xl,
             a.flex_1,
           ]}>
           <ErrorBoundary>
             <View style={[a.justify_center, a.align_center]}>
-              <Logo width={92} fill="sky" />
+              <Logo width={92} />
 
               <View style={[a.pb_sm, a.pt_5xl]}>
-                <Logotype width={161} fill={t.atoms.text.color} />
+                <Logotype width={172} fill={colors.text} />
               </View>
 
               <Text
                 style={[
                   a.text_md,
                   a.font_semi_bold,
-                  t.atoms.text_contrast_medium,
+                  {color: colors.muted},
                 ]}>
-                <Trans>What's up?</Trans>
+                Own your signal. Ride the wave.
               </Text>
             </View>
 
@@ -100,13 +108,12 @@ export const SplashScreen = ({
                 testID="createAccountButton"
                 onPress={onPressCreateAccount}
                 label={_(msg`Create new account`)}
-                accessibilityHint={_(
-                  msg`Opens flow to create a new Bluesky account`,
-                )}
+                accessibilityHint="Opens flow to create a new QuantWave account"
                 size="large"
                 variant="solid"
-                color="primary">
-                <ButtonText>
+                color="primary"
+                style={[a.rounded_full, {backgroundColor: colors.ctaBg}]}>
+                <ButtonText style={[a.font_bold, {color: colors.ctaText}]}>
                   <Trans>Create account</Trans>
                 </ButtonText>
               </Button>
@@ -114,13 +121,19 @@ export const SplashScreen = ({
                 testID="signInButton"
                 onPress={onPressSignin}
                 label={_(msg`Sign in`)}
-                accessibilityHint={_(
-                  msg`Opens flow to sign in to your existing Bluesky account`,
-                )}
+                accessibilityHint="Opens flow to sign in to your existing QuantWave account"
                 size="large"
                 variant="solid"
-                color="secondary">
-                <ButtonText>
+                color="secondary"
+                style={[
+                  a.rounded_full,
+                  {
+                    backgroundColor: colors.card,
+                    borderWidth: 1,
+                    borderColor: colors.border,
+                  },
+                ]}>
+                <ButtonText style={[a.font_bold, {color: colors.text}]}>
                   <Trans>Sign in</Trans>
                 </ButtonText>
               </Button>
@@ -139,14 +152,23 @@ export const SplashScreen = ({
 
 function Footer() {
   const t = useTheme()
-  const {_} = useLingui()
+  const colors = useMemo(
+    () => getQuantWaveColors(t.scheme === 'dark'),
+    [t.scheme],
+  )
+  const {setShowLoggedOut, clearRequestedAccount} = useLoggedOutViewControls()
+
+  const onPressLegalLink = useCallback(() => {
+    clearRequestedAccount()
+    setShowLoggedOut(false)
+  }, [clearRequestedAccount, setShowLoggedOut])
 
   return (
     <View
       style={[
         a.absolute,
         a.inset_0,
-        {top: 'auto'},
+        {top: 'auto', borderTopColor: colors.border},
         a.px_xl,
         a.py_lg,
         a.border_t,
@@ -155,24 +177,24 @@ function Footer() {
         a.flex_wrap,
         a.gap_xl,
         a.flex_1,
-        t.atoms.border_contrast_medium,
       ]}>
       <InlineLinkText
-        label={_(msg`Learn more about Bluesky`)}
-        to="https://quantwave.in">
-        <Trans>Business</Trans>
+        label="Read QuantWave Terms of Service"
+        to="/terms"
+        onPress={onPressLegalLink}>
+        Terms of Service
       </InlineLinkText>
       <InlineLinkText
-        label={_(msg`Read the Bluesky blog`)}
-        to="https://quantwave.in/blog">
-        <Trans>Blog</Trans>
+        label="Read QuantWave Privacy Policy"
+        to="/privacy"
+        onPress={onPressLegalLink}>
+        Privacy Policy
       </InlineLinkText>
       <InlineLinkText
-        label={_(msg`See jobs at Bluesky`)}
-        to="https://quantwave.in/careers">
-        <Trans comment="Link to a page with job openings at Bluesky">
-          Jobs
-        </Trans>
+        label="Visit QuantWave Help Center"
+        to="/help"
+        onPress={onPressLegalLink}>
+        Help Center
       </InlineLinkText>
 
       <View style={a.flex_1} />

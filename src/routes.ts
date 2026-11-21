@@ -101,4 +101,8 @@ export const router = new Router<AllNavigatableRoutes>({
   CreatorStudio: '/studio',
   WaveSpaces: '/spaces',
   QuantWavePro: '/premium',
+  // QuantWave legal & support
+  Terms: '/terms',
+  Privacy: '/privacy',
+  Help: '/help',
 })

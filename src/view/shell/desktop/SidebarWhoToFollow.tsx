@@ -39,20 +39,22 @@ export function SidebarWhoToFollow() {
 
   return (
     <View
+      testID="sidebarWhoToFollowCard"
       style={[
+        a.w_full,
         t.atoms.bg_contrast_25,
         a.rounded_lg,
         a.border,
         t.atoms.border_contrast_low,
         a.overflow_hidden,
       ]}>
-      <View style={[a.px_lg, a.pt_md, a.pb_sm]}>
+      <View style={[a.px_lg, a.pt_md, a.pb_xs]}>
         <Text style={[a.text_xl, a.font_bold, t.atoms.text]}>
           Who to follow
         </Text>
       </View>
 
-      <View>
+      <View style={[a.w_full]}>
         {isLoading
           ? Array(SUGGESTED_LIMIT)
               .fill(0)
@@ -60,6 +62,7 @@ export function SidebarWhoToFollow() {
                 <View
                   key={i}
                   style={[
+                    a.w_full,
                     a.flex_row,
                     a.align_center,
                     a.gap_sm,
@@ -70,7 +73,7 @@ export function SidebarWhoToFollow() {
                     style={[
                       a.rounded_full,
                       t.atoms.bg_contrast_50,
-                      {width: 40, height: 40},
+                      {width: 38, height: 38},
                     ]}
                   />
                   <View style={[a.flex_1, a.gap_xs]}>
@@ -93,7 +96,7 @@ export function SidebarWhoToFollow() {
                     style={[
                       a.rounded_full,
                       t.atoms.bg_contrast_50,
-                      {height: 32, width: 68},
+                      {height: 30, width: 64},
                     ]}
                   />
                 </View>
@@ -111,7 +114,7 @@ export function SidebarWhoToFollow() {
       <Link
         label="Show more suggested accounts"
         to="/search"
-        style={[a.w_full, a.px_lg, a.py_md, a.justify_start]}
+        style={[a.w_full, a.px_lg, a.py_sm, a.justify_start]}
         hoverStyle={{backgroundColor: rowHoverBg}}>
         <Text
           style={[a.text_md, a.font_normal, {color: t.palette.primary_500}]}
@@ -161,6 +164,7 @@ function SuggestedProfileRow({
   return (
     <View
       style={[
+        a.w_full,
         a.flex_row,
         a.align_center,
         a.gap_sm,
@@ -185,7 +189,7 @@ function SuggestedProfileRow({
         ]}>
         <UserAvatar
           type={profile.associated?.labeler ? 'labeler' : 'user'}
-          size={40}
+          size={38}
           avatar={profile.avatar}
         />
         <View style={[a.flex_1, {minWidth: 0}]}>
@@ -226,7 +230,7 @@ function SuggestedProfileRow({
           size="small"
           variant="solid"
           color="primary"
-          style={[{paddingVertical: 6, paddingHorizontal: 16}]}>
+          style={[{paddingVertical: 6, paddingHorizontal: 14}]}>
           <ButtonText>View</ButtonText>
         </Link>
       )}
@@ -274,7 +278,7 @@ function FollowActionButton({
       size="small"
       variant="solid"
       color={isFollowing ? 'secondary' : 'primary'}
-      style={[{paddingVertical: 6, paddingHorizontal: 16}]}
+      style={[{paddingVertical: 6, paddingHorizontal: 14}]}
       onPress={e => {
         void onPress(e)
       }}>

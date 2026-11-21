@@ -1,42 +1,36 @@
-import {useRef, useState} from 'react'
+import {useMemo, useRef, useState} from 'react'
 import {Keyboard, type TextInput, View} from 'react-native'
 import {LexAuthFactorError} from '@atproto/lex-password-session'
 import {Trans, useLingui} from '@lingui/react/macro'
 
-import {DEFAULT_SERVICE, HITSLOP_10} from '#/lib/constants'
+import {HITSLOP_10} from '#/lib/constants'
 import {useRequestNotificationsPermission} from '#/lib/notifications/notifications'
+import {getQuantWaveColors} from '#/lib/quantos/client'
 import {cleanError, isNetworkError} from '#/lib/strings/errors'
 import {createFullHandle} from '#/lib/strings/handles'
 import {checkAndFormatResetCode} from '#/lib/strings/password'
-import {isBlueskyHostedUrl, toNiceHostingUrl} from '#/lib/strings/url-helpers'
 import {logger} from '#/logger'
 import {useSetHasCheckedForStarterPack} from '#/state/preferences/used-starter-packs'
-import {
-  type HostingProviderState,
-  useHostingProvider,
-} from '#/state/queries/pds-detection'
-import {useSession, useSessionApi} from '#/state/session'
+import {useSessionApi} from '#/state/session'
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
-import {atoms as a, native, useBreakpoints, useTheme} from '#/alf'
+import {atoms as a, useBreakpoints, useTheme} from '#/alf'
 import * as Admonition from '#/components/Admonition'
 import {Button, ButtonIcon, ButtonText} from '#/components/Button'
-import {useDialogControl} from '#/components/Dialog'
 import {TokenField} from '#/components/dialogs/EmailDialog/components/TokenField'
 import {PasswordField} from '#/components/forms/PasswordField'
 import * as TextField from '#/components/forms/TextField'
 import {At_Stroke2_Corner0_Rounded as AtIcon} from '#/components/icons/At'
-import {TinyChevronBottom_Stroke2_Corner0_Rounded as TinyChevronIcon} from '#/components/icons/Chevron'
 import {Envelope_Stroke2_Corner0_Rounded as EmailIcon} from '#/components/icons/Envelope'
 import {createStaticClick, InlineLinkText} from '#/components/Link'
 import {Loader} from '#/components/Loader'
 import {Text} from '#/components/Typography'
-import {IS_IOS, IS_NATIVE} from '#/env'
+import {IS_IOS} from '#/env'
 import {type com} from '#/lexicons'
-import {ConfirmHostingProviderDialog} from './components/ConfirmHostingProviderDialog'
-import {HostingProviderDialog} from './components/HostingProviderDialog'
 import {FormContainer} from './FormContainer'
 
 type ServiceDescription = com.atproto.server.describeServer.$OutputBody
+
+const DEFAULT_QUANTWAVE_DOMAIN = '.quantwave.in'
 
 export const LoginForm = ({
   error,
@@ -44,7 +38,7 @@ export const LoginForm = ({
   serviceDescription,
   initialHandle,
   setError,
-  setServiceUrl,
+  setServiceUrl: _setServiceUrl,
   onPressRetryConnect,
   onPressBack,
   onPressForgotPassword,
@@ -57,7 +51,7 @@ export const LoginForm = ({
   serviceDescription: ServiceDescription | undefined
   initialHandle: string
   setError: (v: string) => void
-  setServiceUrl: (v: string) => void
+  setServiceUrl?: (v: string) => void
   onPressRetryConnect: () => void
   onPressBack: () => void
   onPressForgotPassword: () => void
@@ -66,59 +60,36 @@ export const LoginForm = ({
   onPressCreateAccount: () => void
 }) => {
   const t = useTheme()
+  const colors = useMemo(
+    () => getQuantWaveColors(t.scheme === 'dark'),
+    [t.scheme],
+  )
   const [isProcessing, setIsProcessing] = useState(false)
   const [errorField, setErrorField] = useState<
     'none' | 'identifier' | 'password' | '2fa'
   >('none')
   const [isAuthFactorTokenNeeded, setIsAuthFactorTokenNeeded] = useState(false)
-  const [showResolveError, setShowResolveError] = useState(false)
   const [identifier, setIdentifier] = useState(initialHandle || '')
   const [password, setPassword] = useState('')
-  const [identifierFocused, setIdentifierFocused] = useState(false)
   const [authFactorToken, setAuthFactorToken] = useState('')
   const identifierRef = useRef<React.ComponentRef<typeof TextInput>>(null)
   const passwordRef = useRef<React.ComponentRef<typeof TextInput>>(null)
   const hasFocusedOnce = useRef(false)
   const {t: l} = useLingui()
   const {login} = useSessionApi()
-  const {accounts} = useSession()
   const requestNotificationsPermission = useRequestNotificationsPermission()
-  const {setShowLoggedOut} = useLoggedOutViewControls()
+  const {setShowLoggedOut, clearRequestedAccount} = useLoggedOutViewControls()
   const setHasCheckedForStarterPack = useSetHasCheckedForStarterPack()
-  const serverInputControl = useDialogControl()
-  const confirmHostingProviderControl = useDialogControl()
-  const [pendingLogin, setPendingLogin] = useState<{
-    service: string
-    fullIdent: string
-    passwordLength: number
-  } | null>(null)
-  const hostingProvider = useHostingProvider({
-    identifier,
-    defaultService: serviceUrl,
-  })
   const {gtMobile} = useBreakpoints()
 
-  /*
-   * Surface an inline error on the username field only once detection has
-   * settled on an unresolvable identifier and the user has moved on from the
-   * field. Hidden while focused so we don't nag mid-type, and it clears
-   * automatically when the identifier resolves or an override is set (both
-   * move `state.status` away from 'unresolved').
-   */
-  const showUnresolvedError =
-    hostingProvider.state.status === 'unresolved' && !identifierFocused
+  const trimmedIdentifier = identifier.trim()
+  const isEmailInput =
+    trimmedIdentifier.includes('@') && !trimmedIdentifier.startsWith('@')
 
-  /**
-   * Performs the actual login attempt against a resolved service. Reads the
-   * password and 2FA token from the current form state, and manages
-   * `setIsProcessing` itself: it stays processing on success (the app
-   * transitions away) and clears it on any failure.
-   */
   const attemptLogin = async (service: string, fullIdent: string) => {
     setIsProcessing(true)
 
     try {
-      // TODO remove double login
       await login(
         {
           service,
@@ -130,6 +101,7 @@ export const LoginForm = ({
         'LoginForm',
       )
       onAttemptSuccess()
+      clearRequestedAccount()
       setShowLoggedOut(false)
       setHasCheckedForStarterPack(true)
       void requestNotificationsPermission('Login')
@@ -161,7 +133,7 @@ export const LoginForm = ({
         } else if (isNetworkError(err)) {
           logger.warn('Failed to login due to network error', {error: errMsg})
           setError(
-            l`Unable to contact your service. Please check your Internet connection.`,
+            'Unable to contact QuantWave servers. Please check your connection and try again.',
           )
         } else {
           logger.warn('Failed to login', {error: errMsg})
@@ -178,12 +150,14 @@ export const LoginForm = ({
     Keyboard.dismiss()
     setError('')
     setErrorField('none')
-    setShowResolveError(false)
 
-    const normalizedIdentifier = identifier.toLowerCase().trim()
+    const normalizedIdentifier = identifier
+      .toLowerCase()
+      .trim()
+      .replace(/^@/, '')
 
     if (!normalizedIdentifier) {
-      setError(l`Please enter your username`)
+      setError('Please enter your handle or email.')
       setErrorField('identifier')
       return
     }
@@ -194,123 +168,41 @@ export const LoginForm = ({
       return
     }
 
-    setIsProcessing(true)
-
-    // try to guess the handle if the user just gave their own username
+    // Expand bare usernames to the primary QuantWave handle domain
     let fullIdent = normalizedIdentifier
     if (
       !normalizedIdentifier.includes('@') && // not an email
       !normalizedIdentifier.includes('.') && // not a domain
-      !normalizedIdentifier.startsWith('did:') && // not a DID
-      serviceDescription &&
-      serviceDescription.availableUserDomains.length > 0
+      !normalizedIdentifier.startsWith('did:') // not a DID
     ) {
-      let matched = false
-      for (const domain of serviceDescription.availableUserDomains) {
-        if (fullIdent.endsWith(domain)) {
-          matched = true
-        }
-      }
-      if (!matched) {
-        fullIdent = createFullHandle(
-          normalizedIdentifier,
-          serviceDescription.availableUserDomains[0],
-        )
-      }
+      const primaryDomain =
+        serviceDescription?.availableUserDomains?.[0] ||
+        DEFAULT_QUANTWAVE_DOMAIN
+      fullIdent = createFullHandle(normalizedIdentifier, primaryDomain)
     }
 
-    /*
-     * Await autodetection against the current identifier before logging in.
-     * If detection is still in flight this waits for it (bypassing the
-     * debounce); otherwise it resolves near-instantly from cache. Falls back
-     * to the default service on anything unresolvable, but a network error
-     * throws - in that case we must NOT log in, since we can't be sure which
-     * server to send the password to.
-     */
-    let service: string
-    let did: string | null
-    try {
-      ;({service, did} =
-        await hostingProvider.resolveService(normalizedIdentifier))
-    } catch (err) {
-      logger.debug('Failed to resolve hosting provider', {error: String(err)})
-      setIsProcessing(false)
-      setShowResolveError(true)
-      return
-    }
-
-    /*
-     * If detection landed on a non-Bluesky server, confirm before sending the
-     * password, to guard against typosquatted handles capturing credentials. A
-     * manual override is skipped: choosing a server by hand is explicit user
-     * consent, so only auto-detected hosts need the guard. An identity the
-     * user has signed into on this device before is also trusted: a
-     * typosquatted handle would resolve to the attacker's different DID, so
-     * DID membership in the account list is the correct skip condition
-     * (handles and hosts are not stable keys - service URLs drift and pdsUrl
-     * is often unset).
-     */
-    const isKnownAccount =
-      did != null && accounts.some(account => account.did === did)
-    const needsConfirmation =
-      !isBlueskyHostedUrl(service) &&
-      hostingProvider.state.status !== 'overridden' &&
-      !isKnownAccount
-
-    if (needsConfirmation) {
-      setIsProcessing(false)
-      setPendingLogin({service, fullIdent, passwordLength: password.length})
-      confirmHostingProviderControl.open()
-      return
-    }
-
-    await attemptLogin(service, fullIdent)
+    await attemptLogin(serviceUrl, fullIdent)
   }
 
   return (
-    <FormContainer testID="loginForm" titleText={<Trans>Sign in</Trans>}>
-      <HostingProviderDialog
-        control={serverInputControl}
-        currentOverride={
-          hostingProvider.state.status === 'overridden'
-            ? hostingProvider.state.pdsUrl
-            : null
-        }
-        isEmail={hostingProvider.state.status === 'email'}
-        onSelectManual={url => {
-          hostingProvider.override(url)
-          setServiceUrl(url)
-        }}
-        onSelectAutomatic={() => {
-          hostingProvider.clearOverride()
-          setServiceUrl(DEFAULT_SERVICE)
-        }}
-      />
-      <ConfirmHostingProviderDialog
-        control={confirmHostingProviderControl}
-        host={toNiceHostingUrl(pendingLogin?.service ?? '')}
-        identifier={pendingLogin?.fullIdent ?? ''}
-        passwordLength={pendingLogin?.passwordLength ?? 0}
-        onConfirm={() => {
-          if (pendingLogin) {
-            void attemptLogin(pendingLogin.service, pendingLogin.fullIdent)
-          }
-        }}
-      />
+    <FormContainer testID="loginForm" titleText="Sign in to QuantWave">
+      {gtMobile && (
+        <View style={[a.pb_sm]}>
+          <Text style={[a.text_3xl, a.font_bold, {color: colors.text}]}>
+            Sign in to QuantWave
+          </Text>
+        </View>
+      )}
+
       <View>
-        <TextField.LabelText>
-          <Trans>Username or email</Trans>
-        </TextField.LabelText>
-        <TextField.Root
-          isInvalid={errorField === 'identifier' || showUnresolvedError}>
-          <TextField.Icon
-            icon={hostingProvider.state.status === 'email' ? EmailIcon : AtIcon}
-          />
+        <TextField.LabelText>Handle or email</TextField.LabelText>
+        <TextField.Root isInvalid={errorField === 'identifier'}>
+          <TextField.Icon icon={isEmailInput ? EmailIcon : AtIcon} />
           <TextField.Input
             testID="loginUsernameInput"
             inputRef={identifierRef}
-            label={l`Username or email address`}
-            placeholder={null}
+            label="Handle or email"
+            placeholder="Handle or email (e.g. you.quantwave.in)"
             autoCapitalize="none"
             autoFocus={!IS_IOS && !initialHandle}
             autoCorrect={false}
@@ -321,39 +213,15 @@ export const LoginForm = ({
             onChangeText={v => {
               setIdentifier(v)
               if (errorField) setErrorField('none')
-              if (showResolveError) setShowResolveError(false)
             }}
-            onFocus={() => setIdentifierFocused(true)}
-            onBlur={() => setIdentifierFocused(false)}
             onSubmitEditing={() => {
               passwordRef.current?.focus()
             }}
             blurOnSubmit={false} // prevents flickering due to onSubmitEditing going to next field
             editable={!isProcessing}
-            accessibilityHint={l`Enter the username or email address you used when you created your account`}
+            accessibilityHint="Enter your QuantWave handle or email address"
           />
         </TextField.Root>
-        {showUnresolvedError && (
-          <Text
-            style={[
-              a.text_sm,
-              a.leading_snug,
-              a.mt_sm,
-              {color: t.palette.negative_500},
-            ]}>
-            <Trans>
-              We couldn't find an account with that username. Please check that
-              you've typed it correctly, or{' '}
-              <InlineLinkText
-                label={l`set your hosting provider manually`}
-                style={[a.text_sm, a.leading_snug]}
-                {...createStaticClick(() => serverInputControl.open())}>
-                set your hosting provider manually
-              </InlineLinkText>
-              .
-            </Trans>
-          </Text>
-        )}
       </View>
 
       <View>
@@ -365,7 +233,7 @@ export const LoginForm = ({
           testID="loginPasswordInput"
           inputRef={passwordRef}
           label={l`Password`}
-          placeholder={null}
+          placeholder="Enter your password"
           autoFocus={!IS_IOS && !!initialHandle}
           autoComplete="current-password"
           returnKeyType="done"
@@ -384,13 +252,6 @@ export const LoginForm = ({
               ? () => {
                   if (hasFocusedOnce.current) return
                   hasFocusedOnce.current = true
-                  // kinda dumb, but if we use `autoFocus` to focus an
-                  // input, it happens before the password input gets
-                  // rendered. this breaks the password autofill on iOS (it
-                  // only does the username part). delaying it until both
-                  // inputs are rendered fixes the autofill. when a handle is
-                  // prefilled we focus the password field directly so the
-                  // user can go straight to typing it -sfn
                   if (initialHandle) {
                     passwordRef.current?.focus()
                   } else {
@@ -415,6 +276,7 @@ export const LoginForm = ({
           </Button>
         )}
       </View>
+
       {isAuthFactorTokenNeeded && (
         <View>
           <TextField.LabelText>
@@ -444,63 +306,36 @@ export const LoginForm = ({
         </View>
       )}
 
-      {/*
-       * At most one error is visible at a time. The inline username error
-       * (under the field) wins; otherwise the resolution-failure error takes
-       * precedence over the generic form error.
-       */}
-      {!showUnresolvedError &&
-        (showResolveError ? (
-          <Admonition.Outer type="error">
-            <Admonition.Row>
-              <Admonition.Icon />
-              <Admonition.Content>
-                <Admonition.Text>
-                  <Trans>
-                    We couldn’t verify your hosting provider. Check your
-                    internet connection, or{' '}
-                    <InlineLinkText
-                      label={l`Set your hosting provider manually`}
-                      style={[a.text_sm, a.leading_snug]}
-                      {...createStaticClick(() => serverInputControl.open())}>
-                      set your hosting provider manually
-                    </InlineLinkText>
-                    .
-                  </Trans>
-                </Admonition.Text>
-              </Admonition.Content>
-            </Admonition.Row>
-          </Admonition.Outer>
-        ) : (
-          error && (
-            <Admonition.Admonition type="error">{error}</Admonition.Admonition>
-          )
-        ))}
+      {error ? (
+        <Admonition.Admonition type="error">{error}</Admonition.Admonition>
+      ) : null}
 
       <View
         style={[
           a.pt_md,
-          gtMobile && [a.justify_between, a.flex_row, a.gap_sm],
+          gtMobile
+            ? [a.justify_between, a.flex_row, a.align_center, a.gap_sm]
+            : [a.gap_sm],
         ]}>
         {gtMobile && (
-          <>
-            <Button
-              label={l`Back`}
-              color="secondary"
-              size="large"
-              onPress={onPressBack}>
-              <ButtonText>
-                <Trans>Back</Trans>
-              </ButtonText>
-            </Button>
-
-            <View style={[a.flex_shrink, a.justify_center, a.ml_auto]}>
-              <HostingProviderIndicator
-                state={hostingProvider.state}
-                onPress={() => serverInputControl.open()}
-              />
-            </View>
-          </>
+          <Button
+            label={l`Back`}
+            color="secondary"
+            size="large"
+            shape="default"
+            style={[
+              a.rounded_full,
+              {
+                backgroundColor: colors.card,
+                borderWidth: 1,
+                borderColor: colors.border,
+              },
+            ]}
+            onPress={onPressBack}>
+            <ButtonText style={{color: colors.text}}>
+              <Trans>Back</Trans>
+            </ButtonText>
+          </Button>
         )}
         {!serviceDescription && error ? (
           <Button
@@ -509,6 +344,7 @@ export const LoginForm = ({
             accessibilityHint={l`Retries signing in`}
             color="primary_subtle"
             size="large"
+            style={[a.rounded_full]}
             onPress={onPressRetryConnect}>
             <ButtonText>
               <Trans>Retry</Trans>
@@ -516,9 +352,10 @@ export const LoginForm = ({
           </Button>
         ) : !serviceDescription ? (
           <Button
-            label={l`Connecting to service…`}
+            label="Connecting to QuantWave..."
             size="large"
             color="secondary"
+            style={[a.rounded_full]}
             disabled>
             <ButtonIcon icon={Loader} />
             <ButtonText>
@@ -529,11 +366,18 @@ export const LoginForm = ({
           <Button
             testID="loginNextButton"
             label={l`Sign in`}
-            accessibilityHint={l`Navigates to the next screen`}
+            accessibilityHint="Sign in to your QuantWave account"
             color="primary"
             size="large"
+            style={[
+              a.rounded_full,
+              {
+                backgroundColor: colors.ctaBg,
+                paddingHorizontal: 28,
+              },
+            ]}
             onPress={() => void onPressNext()}>
-            <ButtonText>
+            <ButtonText style={[a.font_bold, {color: colors.ctaText}]}>
               <Trans>Sign in</Trans>
             </ButtonText>
             {isProcessing && <ButtonIcon icon={Loader} />}
@@ -541,63 +385,21 @@ export const LoginForm = ({
         )}
       </View>
 
-      {IS_NATIVE && (
-        <Text style={[a.text_md, native([a.text_center, a.mx_auto]), a.mt_sm]}>
-          <Trans>
-            New to Bluesky?{' '}
-            <InlineLinkText
-              label={l`Sign up`}
-              style={[a.text_md, native(a.text_center)]}
-              {...createStaticClick(() => onPressCreateAccount())}>
-              Sign up
-            </InlineLinkText>
-          </Trans>
-        </Text>
-      )}
-
-      {!gtMobile && (
-        <HostingProviderIndicator
-          state={hostingProvider.state}
-          onPress={() => serverInputControl.open()}
-        />
-      )}
+      <Text
+        style={[
+          a.text_sm,
+          a.mt_md,
+          !gtMobile && a.text_center,
+          {color: colors.muted},
+        ]}>
+        New to QuantWave?{' '}
+        <InlineLinkText
+          label="Create a QuantWave account"
+          style={[a.text_sm, a.font_semi_bold, {color: colors.accent}]}
+          {...createStaticClick(() => onPressCreateAccount())}>
+          Create account
+        </InlineLinkText>
+      </Text>
     </FormContainer>
-  )
-}
-
-function HostingProviderIndicator({
-  state,
-  onPress,
-}: {
-  state: HostingProviderState
-  onPress: () => void
-}) {
-  const t = useTheme()
-  const {t: l} = useLingui()
-  const {gtMobile} = useBreakpoints()
-
-  return (
-    <Button
-      testID="selectServiceButton"
-      label={l`Change hosting provider`}
-      accessibilityHint={l`Opens a dialog to change the hosting provider you sign in to`}
-      style={[!gtMobile && [a.mt_auto, a.mb_sm, a.self_center]]}
-      size="small"
-      color="secondary"
-      variant="ghost"
-      onPress={onPress}>
-      <ButtonText
-        style={[t.atoms.text_contrast_medium, a.font_normal]}
-        numberOfLines={1}>
-        {state.status === 'detected' || state.status === 'overridden' ? (
-          <Trans>Hosting provider: {toNiceHostingUrl(state.pdsUrl)}</Trans>
-        ) : state.status === 'email' ? (
-          <Trans>Hosting provider: Bluesky</Trans>
-        ) : (
-          <Trans>Hosting provider</Trans>
-        )}
-      </ButtonText>
-      <TinyChevronIcon width={8} style={[t.atoms.text_contrast_medium]} />
-    </Button>
   )
 }

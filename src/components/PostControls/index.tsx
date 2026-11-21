@@ -29,7 +29,8 @@ import * as Toast from '#/components/Toast'
 import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
 import {useFeedItemFeedback} from '#/features/feedFeedback'
-import {type app} from '#/lexicons'
+import {app} from '#/lexicons'
+import * as bsky from '#/types/bsky'
 import {BookmarkButton} from './BookmarkButton'
 import {
   PostControlButton,
@@ -181,11 +182,12 @@ let PostControls = ({
   }
 
   const onAskQuanty = () => {
+    const richContext = extractRichWaveContext(post, record)
     navigation.navigate('Quanty', {
       postUri: post.uri,
-      postText: record.text,
+      postText: richContext,
       authorHandle: post.author.handle,
-      prompt: `Explain and fact-check this Wave by @${post.author.handle}`,
+      prompt: `Explain, fact-check, and summarize the context behind @${post.author.handle}'s Wave`,
     })
   }
 
@@ -469,4 +471,139 @@ function useSecondaryControlSpacingStyles({
     if (big || gtPhone) gap = a.gap_sm.gap
     return {gap}
   }, [variant, big, gtPhone])
+}
+
+function collectParsedEmbedLines(
+  parsed: bsky.post.Embed,
+  lines: string[],
+  depth = 0,
+) {
+  if (!parsed || parsed.type === 'unknown') return
+
+  if (parsed.type === 'post_with_media') {
+    collectParsedEmbedLines(parsed.media, lines, depth)
+    collectParsedEmbedLines(parsed.view, lines, depth)
+    return
+  }
+
+  if (parsed.type === 'post') {
+    const quotedAuthor = parsed.view.author?.handle || 'creator'
+    const quotedText = bsky.isType(app.bsky.feed.post, parsed.view.value)
+      ? parsed.view.value.text.replace(/\s+/g, ' ').trim()
+      : ''
+    if (quotedText) {
+      lines.push(`Quoted @${quotedAuthor}: "${quotedText.slice(0, 420)}"`)
+    } else {
+      lines.push(`Quoted Wave by @${quotedAuthor}`)
+    }
+    if (depth < 1 && parsed.view.embeds && parsed.view.embeds.length > 0) {
+      for (const nested of parsed.view.embeds.slice(0, 2)) {
+        const nestedParsed = bsky.post.parseEmbed(
+          nested as app.bsky.feed.defs.PostView['embed'],
+        )
+        collectParsedEmbedLines(nestedParsed, lines, depth + 1)
+      }
+    }
+    return
+  }
+
+  if (parsed.type === 'link') {
+    const title = parsed.view.external.title?.replace(/\s+/g, ' ').trim()
+    const desc = parsed.view.external.description
+      ?.replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 240)
+    const uri = parsed.view.external.uri?.trim()
+    const parts: string[] = []
+    if (title) parts.push(`"${title}"`)
+    if (desc && desc !== title) parts.push(desc)
+    const summary = parts.join(' — ')
+    if (summary && uri) {
+      lines.push(`Link: ${summary} (${uri})`)
+    } else if (summary) {
+      lines.push(`Link: ${summary}`)
+    } else if (uri) {
+      lines.push(`Link: ${uri}`)
+    }
+    return
+  }
+
+  if (parsed.type === 'images') {
+    const alts = parsed.view.images
+      .map(img => img.alt?.replace(/\s+/g, ' ').trim())
+      .filter((alt): alt is string => Boolean(alt))
+    if (alts.length > 0) {
+      lines.push(`Image alt: ${alts.join(' | ').slice(0, 360)}`)
+    } else if (parsed.view.images.length > 0) {
+      lines.push(
+        `[Attached ${parsed.view.images.length} ${
+          parsed.view.images.length === 1 ? 'image' : 'images'
+        }]`,
+      )
+    }
+    return
+  }
+
+  if (parsed.type === 'gallery') {
+    const alts: string[] = []
+    for (const item of parsed.view.items) {
+      if (bsky.isType(app.bsky.embed.gallery.viewImage, item)) {
+        const alt = item.alt?.replace(/\s+/g, ' ').trim()
+        if (alt) alts.push(alt)
+      }
+    }
+    if (alts.length > 0) {
+      lines.push(`Image alt: ${alts.join(' | ').slice(0, 360)}`)
+    } else if (parsed.view.items.length > 0) {
+      lines.push(`[Attached ${parsed.view.items.length} media items]`)
+    }
+    return
+  }
+
+  if (parsed.type === 'video') {
+    const alt = parsed.view.alt?.replace(/\s+/g, ' ').trim()
+    if (alt) {
+      lines.push(`Video alt: ${alt.slice(0, 320)}`)
+    } else {
+      lines.push('[Attached video]')
+    }
+    return
+  }
+
+  if (parsed.type === 'feed') {
+    const desc = parsed.view.description?.replace(/\s+/g, ' ').trim()
+    lines.push(
+      `Feed: "${parsed.view.displayName}"${desc ? ` — ${desc.slice(0, 180)}` : ''}`,
+    )
+    return
+  }
+
+  if (parsed.type === 'list') {
+    const desc = parsed.view.description?.replace(/\s+/g, ' ').trim()
+    lines.push(
+      `List: "${parsed.view.name}"${desc ? ` — ${desc.slice(0, 180)}` : ''}`,
+    )
+  }
+}
+
+function extractRichWaveContext(
+  post: Shadow<app.bsky.feed.defs.PostView>,
+  record: app.bsky.feed.post.Main,
+): string {
+  const lines: string[] = []
+  const primaryText = record.text?.trim()
+  if (primaryText) {
+    lines.push(primaryText)
+  }
+
+  if (post.embed) {
+    const parsed = bsky.post.parseEmbed(post.embed)
+    collectParsedEmbedLines(parsed, lines, 0)
+  }
+
+  if (lines.length === 0) {
+    return `Wave by @${post.author.handle}`
+  }
+
+  return lines.join('\n').slice(0, 1400)
 }

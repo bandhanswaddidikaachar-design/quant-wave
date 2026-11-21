@@ -63,7 +63,11 @@ export function DesktopSearch() {
   }
 
   return (
-    <View collapsable={false} ref={sift.refs.setAnchor}>
+    <View
+      testID="desktopSearchAnchor"
+      collapsable={false}
+      ref={sift.refs.setAnchor}
+      style={[a.w_full, {marginHorizontal: 0}]}>
       <SearchInput
         hotkey
         value={query}

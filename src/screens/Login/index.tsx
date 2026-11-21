@@ -1,7 +1,6 @@
 import {useEffect, useRef, useState} from 'react'
 import {KeyboardAvoidingView} from 'react-native-keyboard-controller'
 import Animated, {FadeIn, LayoutAnimationConfig} from 'react-native-reanimated'
-import {useLingui} from '@lingui/react/macro'
 
 import {DEFAULT_SERVICE} from '#/lib/constants'
 import {logger} from '#/logger'
@@ -43,7 +42,6 @@ export const Login = ({
   onPressBack: () => void
   onPressCreateAccount: () => void
 }) => {
-  const {t: l} = useLingui()
   const failedAttemptCountRef = useRef(0)
   const [startTime] = useState(() => Date.now())
 
@@ -97,7 +95,7 @@ export const Login = ({
   useEffect(() => {
     if (serviceError) {
       setError(
-        l`Unable to contact your service. Please check your Internet connection.`,
+        'Unable to contact QuantWave servers. Please check your connection and try again.',
       )
       logger.warn(`Failed to fetch service description for ${serviceUrl}`, {
         error: String(serviceError),
@@ -106,7 +104,7 @@ export const Login = ({
     } else {
       setError('')
     }
-  }, [serviceError, serviceUrl, l, ax])
+  }, [serviceError, serviceUrl, ax])
 
   const onPressForgotPassword = () => {
     gotoForm(Forms.ForgotPassword)
@@ -140,8 +138,8 @@ export const Login = ({
 
   switch (currentForm) {
     case Forms.Login:
-      title = l`Sign in`
-      description = l`Enter your username and password`
+      title = 'Sign in to QuantWave'
+      description = 'Enter your handle or email and password to continue.'
       goBack = () =>
         accounts.length ? gotoForm(Forms.ChooseAccount) : handlePressBack()
       content = (
@@ -162,8 +160,8 @@ export const Login = ({
       )
       break
     case Forms.ChooseAccount:
-      title = l`Sign in`
-      description = l`Select from an existing account`
+      title = 'Sign in to QuantWave'
+      description = 'Select an existing QuantWave account to continue.'
       goBack = handlePressBack
       content = (
         <ChooseAccountForm
@@ -173,8 +171,8 @@ export const Login = ({
       )
       break
     case Forms.ForgotPassword:
-      title = l`Forgot Password`
-      description = l`Let's get your password reset!`
+      title = 'Reset password'
+      description = 'We will send a verification code to your email.'
       goBack = () => gotoForm(Forms.Login)
       content = (
         <ForgotPasswordForm
@@ -189,8 +187,8 @@ export const Login = ({
       )
       break
     case Forms.SetNewPassword:
-      title = l`Forgot Password`
-      description = l`Let's get your password reset!`
+      title = 'Reset password'
+      description = 'Enter your verification code and choose a new password.'
       goBack = () => gotoForm(Forms.ForgotPassword)
       content = (
         <SetNewPasswordForm
@@ -203,8 +201,8 @@ export const Login = ({
       )
       break
     case Forms.PasswordUpdated:
-      title = l`Password updated`
-      description = l`You can now sign in with your new password.`
+      title = 'Password updated'
+      description = 'You can now sign in with your new password.'
       content = (
         <PasswordUpdatedForm onPressNext={() => gotoForm(Forms.Login)} />
       )

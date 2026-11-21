@@ -33,6 +33,8 @@ import {IS_WEB} from '#/env'
 import {BackNextButtons} from '../BackNextButtons'
 import {HandleSuggestions} from './HandleSuggestions'
 
+const DEFAULT_QUANTWAVE_DOMAIN = '.quantwave.in'
+
 export function StepHandle() {
   const {_} = useLingui()
   const ax = useAnalytics()
@@ -41,6 +43,11 @@ export function StepHandle() {
   const [draftValue, setDraftValue] = useState(state.handle)
   const isNextLoading = useThrottledValue(state.isLoading, 500)
 
+  const userDomain =
+    state.userDomain ||
+    state.serviceDescription?.availableUserDomains?.[0] ||
+    DEFAULT_QUANTWAVE_DOMAIN
+
   /*
    * Web anchors a floating Sift dropdown of suggestions to the input; native
    * renders them inline and ignores this. `offset` leaves a small gap below the
@@ -48,7 +55,7 @@ export function StepHandle() {
    */
   const sift = useSift({offset: a.p_xs.padding, placement: 'bottom-start'})
 
-  const validCheck = validateServiceHandle(draftValue, state.userDomain)
+  const validCheck = validateServiceHandle(draftValue, userDomain)
 
   const {
     debouncedUsername: debouncedDraftValue,
@@ -57,7 +64,7 @@ export function StepHandle() {
   } = useHandleAvailabilityQuery({
     username: draftValue,
     serviceDid: state.serviceDescription?.did ?? 'UNKNOWN',
-    serviceDomain: state.userDomain,
+    serviceDomain: userDomain,
     birthDate: state.dateOfBirth?.toISOString() ?? '',
     email: state.email,
     enabled: validCheck.overall,
@@ -79,7 +86,7 @@ export function StepHandle() {
     const serviceDid = state.serviceDescription?.did ?? 'UNKNOWN'
     try {
       const {available: handleAvailable} = await checkHandleAvailability(
-        createFullHandle(handle, state.userDomain),
+        createFullHandle(handle, userDomain),
         serviceDid,
         {},
       )
@@ -104,13 +111,17 @@ export function StepHandle() {
     }
     dispatch({type: 'setIsLoading', value: false})
 
+    const requiresCaptcha = Boolean(
+      state.serviceDescription?.phoneVerificationRequired,
+    )
+
     ax.metric('signup:nextPressed', {
       activeStep: state.activeStep,
-      phoneVerificationRequired:
-        state.serviceDescription?.phoneVerificationRequired,
+      phoneVerificationRequired: requiresCaptcha,
     })
-    // phoneVerificationRequired is actually whether a captcha is required
-    if (!state.serviceDescription?.phoneVerificationRequired) {
+
+    // Local QuantWave PDS has no Bluesky CAPTCHA requirement — submit directly
+    if (!requiresCaptcha) {
       dispatch({
         type: 'submit',
         task: {verificationCode: undefined, mutableProcessed: false},
@@ -147,6 +158,10 @@ export function StepHandle() {
     !validCheck.hyphenStartOrEnd ||
     !validCheck.totalLength
 
+  const requiresCaptcha = Boolean(
+    state.serviceDescription?.phoneVerificationRequired,
+  )
+
   /*
    * Web-only Sift wiring. The anchor is the input section, whose bottom edge in
    * the taken-and-valid state sits right below the availability error, so the
@@ -176,7 +191,8 @@ export function StepHandle() {
                 }
                 setDraftValue(val.toLocaleLowerCase())
               }}
-              label={state.userDomain}
+              label={userDomain}
+              placeholder={`yourname${userDomain}`}
               value={draftValue}
               keyboardType="ascii-capable" // fix for iOS replacing -- with —
               autoCapitalize="none"
@@ -185,7 +201,7 @@ export function StepHandle() {
               autoComplete="off"
             />
             {draftValue.length > 0 && (
-              <TextField.GhostText value={state.userDomain}>
+              <TextField.GhostText value={userDomain}>
                 {draftValue}
               </TextField.GhostText>
             )}
@@ -204,6 +220,10 @@ export function StepHandle() {
               </View>
             )}
           </TextField.Root>
+          <Text style={[a.text_xs, a.mt_xs, t.atoms.text_contrast_medium]}>
+            Your QuantWave handle: @
+            {createFullHandle(draftValue.trim() || 'yourname', userDomain)}
+          </Text>
         </View>
         <LayoutAnimationConfig skipEntering skipExiting>
           {/* Reserve space for one line of text to avoid layout shift. */}
@@ -218,7 +238,7 @@ export function StepHandle() {
                 <Requirement>
                   <RequirementText>
                     <Trans>
-                      {createFullHandle(draftValue, state.userDomain)} is not
+                      {createFullHandle(draftValue, userDomain)} is not
                       available
                     </Trans>
                   </RequirementText>
@@ -230,10 +250,7 @@ export function StepHandle() {
                       suggestions={isHandleAvailable.suggestions}
                       onSelect={suggestion => {
                         setDraftValue(
-                          suggestion.handle.slice(
-                            0,
-                            state.userDomain.length * -1,
-                          ),
+                          suggestion.handle.slice(0, userDomain.length * -1),
                         )
                         ax.metric('signup:handleSuggestionSelected', {
                           method: suggestion.method,
@@ -282,6 +299,7 @@ export function StepHandle() {
           isNextDisabled={isNextDisabled}
           onBackPress={onBackPress}
           onNextPress={() => void onNextPress()}
+          overrideNextText={!requiresCaptcha ? 'Create account' : undefined}
         />
       </Animated.View>
     </>

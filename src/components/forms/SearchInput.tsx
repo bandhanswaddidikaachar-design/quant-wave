@@ -43,8 +43,10 @@ export function SearchInput({
   }, [hotkey])
 
   return (
-    <View style={[a.w_full, a.relative]}>
-      <TextField.Root pill>
+    <View
+      testID="searchInputContainer"
+      style={[a.w_full, a.relative, {marginHorizontal: 0}]}>
+      <TextField.Root pill style={[a.w_full, {marginHorizontal: 0}]}>
         <TextField.Icon icon={MagnifyingGlassIcon} />
         <TextField.Input
           /*

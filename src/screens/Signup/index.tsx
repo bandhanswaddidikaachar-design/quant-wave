@@ -1,4 +1,10 @@
-import {type PropsWithChildren, useEffect, useReducer, useState} from 'react'
+import {
+  type PropsWithChildren,
+  useCallback,
+  useEffect,
+  useReducer,
+  useState,
+} from 'react'
 import {AppState, type AppStateStatus, View} from 'react-native'
 import ReactNativeDeviceAttest from 'react-native-device-attest'
 import {KeyboardAvoidingView} from 'react-native-keyboard-controller'
@@ -6,11 +12,11 @@ import Animated, {FadeIn, LayoutAnimationConfig} from 'react-native-reanimated'
 import {tokens} from '@bsky.app/alf'
 import {Trans, useLingui} from '@lingui/react/macro'
 
-import {FEEDBACK_FORM_URL} from '#/lib/constants'
 import {logger} from '#/logger'
 import {useServiceQuery} from '#/state/queries/service'
 import {useStarterPackQuery} from '#/state/queries/starter-packs'
 import {useActiveStarterPack} from '#/state/shell/landing'
+import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {LoggedOutLayout} from '#/view/com/util/layouts/LoggedOutLayout'
 import {
   initialState,
@@ -38,12 +44,18 @@ export function Signup({onPressBack}: {onPressBack: () => void}) {
   const ax = useAnalytics()
   const {t: l} = useLingui()
   const t = useTheme()
+  const {setShowLoggedOut, clearRequestedAccount} = useLoggedOutViewControls()
   const [state, dispatch] = useReducer(reducer, {
     ...initialState,
     analytics: ax,
   })
   const {gtMobile} = useBreakpoints()
   const submit = useSubmitSignup()
+
+  const onPressHelpLink = useCallback(() => {
+    clearRequestedAccount()
+    setShowLoggedOut(false)
+  }, [clearRequestedAccount, setShowLoggedOut])
 
   useEffect(() => {
     dispatch({
@@ -86,13 +98,14 @@ export function Signup({onPressBack}: {onPressBack: () => void}) {
       dispatch({type: 'setServiceDescription', value: undefined})
       dispatch({
         type: 'setError',
-        value: l`Unable to contact your service. Please check your Internet connection.`,
+        value:
+          'Unable to contact QuantWave servers. Please check your connection and try again.',
       })
     } else if (serviceInfo) {
       dispatch({type: 'setServiceDescription', value: serviceInfo})
       dispatch({type: 'setError', value: ''})
     }
-  }, [l, serviceInfo, isError])
+  }, [serviceInfo, isError])
 
   useEffect(() => {
     if (state.pendingSubmit) {
@@ -129,6 +142,10 @@ export function Signup({onPressBack}: {onPressBack: () => void}) {
     )
   }, [])
 
+  const totalSteps = state.serviceDescription?.phoneVerificationRequired
+    ? '3'
+    : '2'
+
   return (
     <Animated.View exiting={native(FadeIn.duration(90))} style={a.flex_1}>
       <SignupContext.Provider value={{state, dispatch}}>
@@ -136,8 +153,8 @@ export function Signup({onPressBack}: {onPressBack: () => void}) {
           enabled={state.activeStep !== SignupStep.CAPTCHA}>
           <LoggedOutLayout
             leadin=""
-            title={l`Create account`}
-            description={l`We’re so excited to have you join us!`}
+            title="Create account"
+            description="Join QuantWave with your sovereign @handle.quantwave.in identity."
             scrollable>
             <View testID="createAccount" style={a.flex_1}>
               {showStarterPackCard &&
@@ -178,13 +195,7 @@ export function Signup({onPressBack}: {onPressBack: () => void}) {
                           a.font_semi_bold,
                           t.atoms.text_contrast_medium,
                         ]}>
-                        <Trans>
-                          Step {state.activeStep + 1} of{' '}
-                          {state.serviceDescription &&
-                          !state.serviceDescription.phoneVerificationRequired
-                            ? '2'
-                            : '3'}
-                        </Trans>
+                        Step {state.activeStep + 1} of {totalSteps}
                       </Text>
                       <Text style={[a.text_3xl, a.font_semi_bold]}>
                         {state.activeStep === SignupStep.INFO ? (
@@ -239,7 +250,8 @@ export function Signup({onPressBack}: {onPressBack: () => void}) {
                           <Trans>Having trouble?</Trans>{' '}
                           <InlineLinkText
                             label={l`Contact support`}
-                            to={FEEDBACK_FORM_URL({email: state.email})}
+                            to="/help"
+                            onPress={onPressHelpLink}
                             style={[!gtMobile && a.text_md]}>
                             <Trans>Contact support</Trans>
                           </InlineLinkText>

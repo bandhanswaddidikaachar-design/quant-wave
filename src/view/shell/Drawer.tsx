@@ -1,6 +1,5 @@
 import {type ComponentProps, type JSX, memo, useCallback} from 'react'
 import {
-  Linking,
   Pressable,
   ScrollView,
   TouchableOpacity,
@@ -15,15 +14,12 @@ import {
   useNavigation,
 } from '@react-navigation/native'
 
-import {
-  FEEDBACK_FORM_URL,
-  HELP_DESK_URL,
-  UNREAD_NOTIFICATION_CAP,
-} from '#/lib/constants'
+import {UNREAD_NOTIFICATION_CAP} from '#/lib/constants'
 import {type PressableScale} from '#/lib/custom-animations/PressableScale'
 import {useNavigationTabState} from '#/lib/hooks/useNavigationTabState'
 import {getTabState, TabState} from '#/lib/routes/helpers'
 import {
+  getCommonNavigationAction,
   getTabNavigationAction,
   getTabResetAction,
 } from '#/lib/routes/navigation'
@@ -351,17 +347,24 @@ let DrawerContent = ({}: React.PropsWithoutRef<{}>): React.ReactNode => {
   }, [navigation, navigateToSecondaryTab, setDrawerOpen, ax])
 
   const onPressFeedback = useCallback(() => {
-    void Linking.openURL(
-      FEEDBACK_FORM_URL({
-        email: currentAccount?.email,
-        handle: currentAccount?.handle,
-      }),
+    setDrawerOpen(false)
+    navigation.dispatch(
+      getCommonNavigationAction(
+        {name: 'Help', params: undefined},
+        navigation.getState(),
+      ),
     )
-  }, [currentAccount])
+  }, [navigation, setDrawerOpen])
 
   const onPressHelp = useCallback(() => {
-    void Linking.openURL(HELP_DESK_URL)
-  }, [])
+    setDrawerOpen(false)
+    navigation.dispatch(
+      getCommonNavigationAction(
+        {name: 'Help', params: undefined},
+        navigation.getState(),
+      ),
+    )
+  }, [navigation, setDrawerOpen])
 
   // rendering
   // =
@@ -867,20 +870,30 @@ function MenuItem({
 
 function ExtraLinks() {
   const {t: l} = useLingui()
+  const setDrawerOpen = useSetDrawerOpen()
 
   return (
     <View style={[a.flex_col, a.gap_md, a.flex_wrap]}>
       <InlineLinkText
         style={[a.text_md]}
         label={l`Terms of Service`}
-        to="https://quantwave.in/support/tos">
+        to="/terms"
+        onPress={() => setDrawerOpen(false)}>
         <Trans>Terms of Service</Trans>
       </InlineLinkText>
       <InlineLinkText
         style={[a.text_md]}
-        to="https://quantwave.in/support/privacy-policy"
-        label={l`Privacy Policy`}>
+        to="/privacy"
+        label={l`Privacy Policy`}
+        onPress={() => setDrawerOpen(false)}>
         <Trans>Privacy Policy</Trans>
+      </InlineLinkText>
+      <InlineLinkText
+        style={[a.text_md]}
+        to="/help"
+        label="Help Center"
+        onPress={() => setDrawerOpen(false)}>
+        Help Center
       </InlineLinkText>
     </View>
   )

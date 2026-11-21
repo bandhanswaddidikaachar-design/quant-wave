@@ -13,7 +13,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated'
 import {useSafeAreaInsets} from 'react-native-safe-area-context'
-import Svg, {Path, type SvgProps} from 'react-native-svg'
+import Svg, {Path, Rect, type SvgProps} from 'react-native-svg'
 import {scheduleOnRN} from 'react-native-worklets'
 import {Image} from 'expo-image'
 import * as SplashScreen from 'expo-splash-screen'
@@ -32,17 +32,39 @@ const darkSplashImageUri = RNImage.resolveAssetSource(
 
 export const Logo = forwardRef(function LogoImpl(props: SvgProps, ref) {
   const width = 1000
-  const height = width * (67 / 64)
+  const height = 1000
+  const badgeFill = props.fill || '#000000'
   return (
     <Svg
       fill="none"
       // @ts-expect-error it's fiiiiine
       ref={ref}
-      viewBox="0 0 64 66"
+      viewBox="0 0 64 64"
       style={[{width, height}, props.style]}>
+      <Rect
+        x="2"
+        y="2"
+        width="60"
+        height="60"
+        rx="16"
+        fill={badgeFill}
+        stroke="#2F3336"
+        strokeWidth={2.5}
+      />
       <Path
-        fill={props.fill || '#fff'}
-        d="M13.873 3.77C21.21 9.243 29.103 20.342 32 26.3v15.732c0-.335-.13.043-.41.858-1.512 4.414-7.418 21.642-20.923 7.87-7.111-7.252-3.819-14.503 9.125-16.692-7.405 1.252-15.73-.817-18.014-8.93C1.12 22.804 0 8.431 0 6.488 0-3.237 8.579-.18 13.873 3.77ZM50.127 3.77C42.79 9.243 34.897 20.342 32 26.3v15.732c0-.335.13.043.41.858 1.512 4.414 7.418 21.642 20.923 7.87 7.111-7.252 3.819-14.503-9.125-16.692 7.405 1.252 15.73-.817 18.014-8.93C62.88 22.804 64 8.431 64 6.488 64-3.237 55.422-.18 50.127 3.77Z"
+        fill="none"
+        stroke="#FFFFFF"
+        strokeWidth={6.8}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M12 37 C17 17, 25 17, 31 31 C36 43, 44 43, 52 21"
+      />
+      <Path
+        fill="none"
+        stroke="#1D9BF0"
+        strokeWidth={4.6}
+        strokeLinecap="round"
+        d="M15 49.5 C24 45.5, 39 53.5, 49 48.5"
       />
     </Svg>
   )
@@ -178,8 +200,7 @@ export function Splash(props: React.PropsWithChildren<Props>) {
     AccessibilityInfo.isReduceMotionEnabled().then(setReduceMotion)
   }, [])
 
-  // special off-spec color for dark mode
-  const logoBg = isDarkMode ? '#0F1824' : '#fff'
+  const logoBg = isDarkMode ? '#000000' : '#0F1419'
 
   return (
     <View style={{flex: 1}} onLayout={onLayout}>
@@ -195,7 +216,7 @@ export function Splash(props: React.PropsWithChildren<Props>) {
             a.absolute,
             a.inset_0,
             // The splash PNGs contain partially transparent pixels.
-            {backgroundColor: isDarkMode ? '#002861' : '#006AFF'},
+            {backgroundColor: isDarkMode ? '#000000' : '#FFFFFF'},
             splashAnimation,
           ]}>
           <Image

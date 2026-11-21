@@ -88,6 +88,7 @@ export class MetricsClient<M extends Record<string, any>> {
   }
 
   private async sendBatch(events: Event<M>[], isRetry: boolean = false) {
+    if (TRACKING_ENDPOINT.includes('bsky.app') || TRACKING_ENDPOINT.includes('bsky.social')) return
     try {
       const body = JSON.stringify({events})
       if (env.IS_WEB && 'navigator' in globalThis && navigator.sendBeacon) {

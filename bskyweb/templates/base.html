@@ -8,8 +8,8 @@
     Preconnect to essential domains
   -->
   <link rel="preconnect" href="https://bsky.social">
-  <link rel="preconnect" href="https://go.bsky.app">
-  <title>{%- block head_title -%}Bluesky{%- endblock -%}</title>
+  <link rel="preconnect" href="https://public.api.bsky.app">
+  <title>{%- block head_title -%}QuantWave{%- endblock -%}</title>
 
   <!-- Hello Humans! API docs at https://atproto.com -->
 
@@ -38,17 +38,10 @@
       font-synthesis-weight: none;
     }
     :root {
-      --text: black;
-      --background: white;
-      --backgroundLight: #e2e7ee;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        color-scheme: dark;
-        --text: white;
-        --background: black;
-        --backgroundLight: #232e3e;
-      }
+      color-scheme: dark;
+      --text: #E7E9EA;
+      --background: #000000;
+      --backgroundLight: #16181C;
     }
     html,
     body,
@@ -61,28 +54,29 @@
     html.theme--light,
     html.theme--light body,
     html.theme--light #root {
-      background-color: white;
-      --text: black;
-      --background: white;
-      --backgroundLight: #DCE2EA;
+      color-scheme: light;
+      background-color: #FFFFFF;
+      --text: #0F1419;
+      --background: #FFFFFF;
+      --backgroundLight: #F7F9F9;
     }
     html.theme--dark,
     html.theme--dark body,
     html.theme--dark #root {
       color-scheme: dark;
-      background-color: black;
-      --text: white;
-      --background: black;
-      --backgroundLight: #232E3E;
+      background-color: #000000;
+      --text: #E7E9EA;
+      --background: #000000;
+      --backgroundLight: #16181C;
     }
     html.theme--dim,
     html.theme--dim body,
     html.theme--dim #root {
       color-scheme: dark;
-      background-color: #151D28;
-      --text: white;
-      --background: #151D28;
-      --backgroundLight: #2C3A4E;
+      background-color: #15202B;
+      --text: #F7F9F9;
+      --background: #15202B;
+      --backgroundLight: #1E2732;
     }
     #splash {
       display: flex;
@@ -93,11 +87,12 @@
       right: 0;
       align-items: center;
       justify-content: center;
+      background-color: var(--background);
     }
     #splash svg {
       position: relative;
-      top: -50px;
-      width: 100px;
+      top: -40px;
+      width: 88px;
     }
     /**
      * We need these styles to prevent shifting due to scrollbar show/hide on
@@ -111,10 +106,8 @@
     }
   </style>
   <script>
-    const theme = localStorage.getItem('ALF_THEME')
-    if (theme) {
-      document.documentElement.classList.add(`theme--${theme}`)
-    }
+    const theme = localStorage.getItem('ALF_THEME') || 'dark'
+    document.documentElement.classList.add(`theme--${theme}`)
   </script>
 
   {% if featureGateBootstrap %}
@@ -122,16 +115,18 @@
   {% endif %}
   {% include "scripts.html" %}
   <link rel="apple-touch-icon" sizes="180x180" href="{{ staticCDNHost }}/static/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="{{ staticCDNHost }}/static/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="{{ staticCDNHost }}/static/favicon-16x16.png">
-  <link rel="mask-icon" href="{{ staticCDNHost }}/static/safari-pinned-tab.svg" color="#1185fe">
-  <meta name="theme-color">
-  <meta name="application-name" content="Bluesky">
-  <meta name="generator" content="bskyweb">
+  <link rel="icon" href="{{ staticCDNHost }}/static/favicon.ico?v=qw2" sizes="any">
+  <link rel="shortcut icon" href="{{ staticCDNHost }}/static/favicon.ico?v=qw2">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ staticCDNHost }}/static/favicon-32x32.png?v=qw2">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ staticCDNHost }}/static/favicon-16x16.png?v=qw2">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='%23000000' stroke='%232F3336' stroke-width='2.5'/%3E%3Cpath fill='none' stroke='%23FFFFFF' stroke-width='6.8' stroke-linecap='round' stroke-linejoin='round' d='M12 37 C17 17, 25 17, 31 31 C36 43, 44 43, 52 21'/%3E%3Cpath fill='none' stroke='%231D9BF0' stroke-width='4.6' stroke-linecap='round' d='M15 49.5 C24 45.5, 39 53.5, 49 48.5'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#000000">
+  <meta name="application-name" content="QuantWave">
+  <meta name="generator" content="quantwave">
   {% if noindex %}<meta name="robots" content="noindex{% if nofollow %}, nofollow{% endif %}">{% endif %}
-  <meta property="og:site_name" content="Bluesky Social">
+  <meta property="og:site_name" content="QuantWave">
   <meta property="og:logo" content="{{ favicon }}">
-  <meta name="twitter:site" content="@bluesky" />
+  <meta name="twitter:site" content="@quantwave" />
   <link type="application/activity+json" href="" />
 
   {% block html_head_extra -%}{%- endblock %}
@@ -139,8 +134,12 @@
 <body>
 {%- block body_all %}
   <div id="splash">
-    <!-- Bluesky SVG -->
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 57"><path fill="#006AFF" d="M13.873 3.805C21.21 9.332 29.103 20.537 32 26.55v15.882c0-.338-.13.044-.41.867-1.512 4.456-7.418 21.847-20.923 7.944-7.111-7.32-3.819-14.64 9.125-16.85-7.405 1.264-15.73-.825-18.014-9.015C1.12 23.022 0 8.51 0 6.55 0-3.268 8.579-.182 13.873 3.805ZM50.127 3.805C42.79 9.332 34.897 20.537 32 26.55v15.882c0-.338.13.044.41.867 1.512 4.456 7.418 21.847 20.923 7.944 7.111-7.32 3.819-14.64-9.125-16.85 7.405 1.264 15.73-.825 18.014-9.015C62.88 23.022 64 8.51 64 6.55c0-9.818-8.578-6.732-13.873-2.745Z"/></svg>
+    <!-- QuantWave SVG -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+      <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000" stroke="#2F3336" stroke-width="2.5"/>
+      <path fill="none" stroke="#FFFFFF" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round" d="M12 37 C17 17, 25 17, 31 31 C36 43, 44 43, 52 21"/>
+      <path fill="none" stroke="#1D9BF0" stroke-width="4.6" stroke-linecap="round" d="M15 49.5 C24 45.5, 39 53.5, 49 48.5"/>
+    </svg>
   </div>
   <div id="root">
   </div>
@@ -148,8 +147,8 @@
   <noscript>
     {% block noscript_extra %}{% endblock %}
     <div data-nosnippet>
-      <p lang="en">Enable JavaScript to use Bluesky.</p>
-      <p lang="en">Learn more about Bluesky at <a href="https://bsky.social">bsky.social</a> and <a href="https://atproto.com">atproto.com</a>.</p>
+      <p lang="en">Enable JavaScript to use QuantWave.</p>
+      <p lang="en">Powered by QuantOS and <a href="https://atproto.com">atproto.com</a>.</p>
     </div>
   </noscript>
 {% endblock -%}

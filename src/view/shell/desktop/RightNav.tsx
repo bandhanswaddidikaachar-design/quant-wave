@@ -2,19 +2,13 @@ import {useEffect, useState} from 'react'
 import {View} from 'react-native'
 import {useNavigation} from '@react-navigation/native'
 
-import {FEEDBACK_FORM_URL, HELP_DESK_URL} from '#/lib/constants'
+import {FEEDBACK_FORM_URL} from '#/lib/constants'
 import {useSession} from '#/state/session'
 import {DesktopFeeds} from '#/view/shell/desktop/Feeds'
 import {DesktopSearch} from '#/view/shell/desktop/Search'
 import {SidebarTrendingTopics} from '#/view/shell/desktop/SidebarTrendingTopics'
 import {SidebarWhoToFollow} from '#/view/shell/desktop/SidebarWhoToFollow'
-import {
-  atoms as a,
-  useGutters,
-  useLayoutBreakpoints,
-  useTheme,
-  web,
-} from '#/alf'
+import {atoms as a, useLayoutBreakpoints, useTheme, web} from '#/alf'
 import {AppLanguageDropdown} from '#/components/AppLanguageDropdown'
 import {CENTER_COLUMN_OFFSET} from '#/components/Layout'
 import {InlineLinkText} from '#/components/Link'
@@ -42,7 +36,6 @@ function useWebQueryParams() {
 export function DesktopRightNav({routeName}: {routeName: string}) {
   const t = useTheme()
   const {hasSession, currentAccount} = useSession()
-  const gutters = useGutters(['base', 0, 'base', 'wide'])
   const isSearchScreen = routeName === 'Search'
   const isMessagesRelatedScreen = routeName.startsWith('Messages')
   const webqueryParams = useWebQueryParams()
@@ -56,16 +49,15 @@ export function DesktopRightNav({routeName}: {routeName: string}) {
     return null
   }
 
-  const width = centerColumnOffset ? 250 : 320
+  const cardWidth = centerColumnOffset ? 250 : 300
 
   return (
     <View
+      testID="desktopRightNav"
       style={[
-        gutters,
-        a.gap_lg,
-        a.pr_2xs,
         web({
           position: 'fixed',
+          top: 0,
           left: '50%',
           transform: [
             {
@@ -73,74 +65,86 @@ export function DesktopRightNav({routeName}: {routeName: string}) {
             },
             ...a.scrollbar_offset.transform,
           ],
-          /**
-           * Compensate for the right padding above (2px) to retain intended width.
-           */
-          width: width + gutters.paddingLeft + 2,
+          width: cardWidth + 32,
+          paddingTop: 12,
+          paddingLeft: 24,
+          paddingRight: 8,
+          paddingBottom: 88,
+          boxSizing: 'border-box',
           maxHeight: '100vh',
           overflowY: 'auto',
           scrollbarWidth: 'none',
-          paddingBottom: 96,
         }),
       ]}>
-      {!isSearchScreen && <DesktopSearch />}
+      <View style={[a.w_full, a.gap_md]}>
+        {!isSearchScreen && <DesktopSearch />}
 
-      {showExploreScreenDuplicatedContent && <SidebarLiveEventFeedsBanner />}
-      {showExploreScreenDuplicatedContent && <SidebarTrendingTopics />}
-      <SidebarWhoToFollow />
+        {showExploreScreenDuplicatedContent && <SidebarLiveEventFeedsBanner />}
+        {showExploreScreenDuplicatedContent && <SidebarTrendingTopics />}
+        <SidebarWhoToFollow />
 
-      {hasSession && (
-        <>
-          <DesktopFeeds />
-          <ProgressGuideList />
-        </>
-      )}
-
-      <Text style={[a.text_xs, a.leading_snug, t.atoms.text_contrast_low]}>
         {hasSession && (
           <>
-            <InlineLinkText
-              to={FEEDBACK_FORM_URL({
-                email: currentAccount?.email,
-                handle: currentAccount?.handle,
-              })}
-              style={[a.text_xs, t.atoms.text_contrast_medium]}
-              label="Feedback">
-              Feedback
-            </InlineLinkText>
-            <Text style={[a.text_xs, t.atoms.text_contrast_low]}>{' · '}</Text>
+            <DesktopFeeds />
+            <ProgressGuideList />
           </>
         )}
-        <InlineLinkText
-          to="https://quantwave.in/privacy"
-          style={[a.text_xs, t.atoms.text_contrast_medium]}
-          label="Privacy">
-          Privacy
-        </InlineLinkText>
-        <Text style={[a.text_xs, t.atoms.text_contrast_low]}>{' · '}</Text>
-        <InlineLinkText
-          to="https://quantwave.in/terms"
-          style={[a.text_xs, t.atoms.text_contrast_medium]}
-          label="Terms">
-          Terms
-        </InlineLinkText>
-        <Text style={[a.text_xs, t.atoms.text_contrast_low]}>{' · '}</Text>
-        <InlineLinkText
-          label="Help"
-          to={HELP_DESK_URL}
-          style={[a.text_xs, t.atoms.text_contrast_medium]}>
-          Help
-        </InlineLinkText>
-        <Text style={[a.text_xs, t.atoms.text_contrast_low]}>
-          {' · © QuantWave'}
-        </Text>
-      </Text>
 
-      {!hasSession && leftNavMinimal && (
-        <View style={[a.w_full, {height: 32}]}>
-          <AppLanguageDropdown />
-        </View>
-      )}
+        <Text
+          style={[
+            a.w_full,
+            a.px_xs,
+            a.text_xs,
+            a.leading_snug,
+            t.atoms.text_contrast_low,
+          ]}>
+          {hasSession && (
+            <>
+              <InlineLinkText
+                to={FEEDBACK_FORM_URL({
+                  email: currentAccount?.email,
+                  handle: currentAccount?.handle,
+                })}
+                style={[a.text_xs, t.atoms.text_contrast_medium]}
+                label="Feedback">
+                Feedback
+              </InlineLinkText>
+              <Text style={[a.text_xs, t.atoms.text_contrast_low]}>
+                {' · '}
+              </Text>
+            </>
+          )}
+          <InlineLinkText
+            to="/privacy"
+            style={[a.text_xs, t.atoms.text_contrast_medium]}
+            label="Privacy">
+            Privacy
+          </InlineLinkText>
+          <Text style={[a.text_xs, t.atoms.text_contrast_low]}>{' · '}</Text>
+          <InlineLinkText
+            to="/terms"
+            style={[a.text_xs, t.atoms.text_contrast_medium]}
+            label="Terms">
+            Terms
+          </InlineLinkText>
+          <Text style={[a.text_xs, t.atoms.text_contrast_low]}>{' · '}</Text>
+          <InlineLinkText
+            label="Help"
+            to="/help"
+            style={[a.text_xs, t.atoms.text_contrast_medium]}>
+            Help
+          </InlineLinkText>
+          <Text style={[a.text_xs, t.atoms.text_contrast_low]}>
+            {' · © QuantWave'}
+          </Text>
+        </Text>
+
+        {!hasSession && leftNavMinimal && (
+          <View style={[a.w_full, {height: 32}]}>
+            <AppLanguageDropdown />
+          </View>
+        )}
+      </View>
     </View>
   )
 }

@@ -1,9 +1,11 @@
+import {useMemo} from 'react'
 import {ScrollView, StyleSheet, useWindowDimensions, View} from 'react-native'
 
-import {useColorSchemeStyle} from '#/lib/hooks/useColorSchemeStyle'
-import {usePalette} from '#/lib/hooks/usePalette'
 import {useWebMediaQueries} from '#/lib/hooks/useWebMediaQueries'
-import {atoms as a, BreakpointWidthContext} from '#/alf'
+import {getQuantWaveColors} from '#/lib/quantos/client'
+import {Logo} from '#/view/icons/Logo'
+import {Logotype} from '#/view/icons/Logotype'
+import {atoms as a, BreakpointWidthContext, useTheme} from '#/alf'
 import {CENTER_COLUMN_WIDTH} from '#/components/Layout'
 import {IS_NATIVE, IS_WEB} from '#/env'
 import {Text} from '../text/Text'
@@ -22,13 +24,18 @@ export const LoggedOutLayout = ({
 }>) => {
   const {isMobile, isTabletOrMobile} = useWebMediaQueries()
   const {width} = useWindowDimensions()
-  const pal = usePalette('default')
-  const sideBg = useColorSchemeStyle(pal.viewLight, pal.view)
-  const contentBg = useColorSchemeStyle(pal.view, {
-    backgroundColor: pal.colors.background,
-    borderColor: pal.colors.border,
+  const t = useTheme()
+  const isDark = t.scheme === 'dark'
+  const colors = useMemo(() => getQuantWaveColors(isDark), [isDark])
+
+  const sideBg = {
+    backgroundColor: isDark ? '#000000' : '#F7F9F9',
+  }
+  const contentBg = {
+    backgroundColor: colors.bg,
+    borderColor: colors.border,
     borderLeftWidth: 1,
-  })
+  }
 
   if (IS_NATIVE || isMobile) {
     const content = (
@@ -38,12 +45,24 @@ export const LoggedOutLayout = ({
           style={[
             scrollable && a.flex_1,
             a.pt_lg,
+            {backgroundColor: colors.bg},
             IS_NATIVE && [
               a.w_full,
               a.self_center,
               {maxWidth: CENTER_COLUMN_WIDTH},
             ],
           ]}>
+          <View
+            style={[
+              a.flex_row,
+              a.align_center,
+              a.gap_sm,
+              a.px_xl,
+              a.pb_sm,
+            ]}>
+            <Logo width={34} />
+            <Logotype width={124} fill={colors.text} />
+          </View>
           {children}
         </View>
       </BreakpointWidthContext>
@@ -52,7 +71,7 @@ export const LoggedOutLayout = ({
     if (scrollable) {
       return (
         <ScrollView
-          style={a.flex_1}
+          style={[a.flex_1, {backgroundColor: colors.bg}]}
           keyboardShouldPersistTaps="handled"
           keyboardDismissMode="none"
           contentContainerStyle={[a.flex_grow]}>
@@ -63,26 +82,35 @@ export const LoggedOutLayout = ({
       return content
     }
   }
+
   return (
-    <View style={styles.container}>
+    <View style={[styles.container, {backgroundColor: colors.bg}]}>
       <View style={[styles.side, sideBg]}>
+        <View style={styles.brandRow}>
+          <Logo width={44} />
+          <Logotype width={150} fill={colors.text} />
+        </View>
+        {leadin ? (
+          <Text
+            style={[
+              {color: colors.muted},
+              styles.leadinText,
+              isTabletOrMobile && styles.leadinTextSmall,
+            ]}>
+            {leadin}
+          </Text>
+        ) : null}
         <Text
           style={[
-            pal.textLight,
-            styles.leadinText,
-            isTabletOrMobile && styles.leadinTextSmall,
-          ]}>
-          {leadin}
-        </Text>
-        <Text
-          style={[
-            pal.link,
+            {color: colors.text},
             styles.titleText,
             isTabletOrMobile && styles.titleTextSmall,
           ]}>
           {title}
         </Text>
-        <Text type="2xl-medium" style={[pal.textLight, styles.descriptionText]}>
+        <Text
+          type="2xl-medium"
+          style={[{color: colors.muted}, styles.descriptionText]}>
           {description}
         </Text>
       </View>
@@ -126,6 +154,13 @@ const styles = StyleSheet.create({
     paddingBottom: 80,
     justifyContent: 'center',
   },
+  brandRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'flex-end',
+    gap: 12,
+    marginBottom: 24,
+  },
   content: {
     flex: 2,
     paddingHorizontal: 40,
@@ -147,8 +182,9 @@ const styles = StyleSheet.create({
     fontSize: 24,
   },
   titleText: {
-    fontSize: 58,
+    fontSize: 52,
     fontWeight: '800',
+    letterSpacing: -1,
     textAlign: 'right',
   },
   titleTextSmall: {
@@ -156,7 +192,7 @@ const styles = StyleSheet.create({
   },
   descriptionText: {
     maxWidth: 400,
-    marginTop: 10,
+    marginTop: 12,
     marginLeft: 'auto',
     textAlign: 'right',
   },

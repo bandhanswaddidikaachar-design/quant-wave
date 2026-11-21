@@ -5,10 +5,7 @@ import {
   useTrendingSettings,
   useTrendingSettingsApi,
 } from '#/state/preferences/trending'
-import {
-  DEFAULT_LIMIT,
-  useGetTrendsQuery,
-} from '#/state/queries/trending/useGetTrendsQuery'
+import {useGetTrendsQuery} from '#/state/queries/trending/useGetTrendsQuery'
 import {useTrendingConfig} from '#/state/service-config'
 import {atoms as a, useTheme} from '#/alf'
 import {Button, ButtonIcon} from '#/components/Button'
@@ -22,6 +19,8 @@ import {
 } from '#/components/TrendingTopics'
 import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
+
+const SIDEBAR_TRENDS_LIMIT = 5
 
 export function SidebarTrendingTopics() {
   const {enabled} = useTrendingConfig()
@@ -41,6 +40,7 @@ function Inner() {
     error,
     isLoading,
   } = useGetTrendsQuery({
+    limit: SIDEBAR_TRENDS_LIMIT,
     refetchOnWindowFocus: true,
   })
   const noTopics = !isLoading && !error && !trending?.trends?.length
@@ -58,7 +58,9 @@ function Inner() {
   return error || noTopics ? null : (
     <>
       <View
+        testID="sidebarTrendingTopicsCard"
         style={[
+          a.w_full,
           t.atoms.bg_contrast_25,
           a.rounded_lg,
           a.border,
@@ -72,7 +74,7 @@ function Inner() {
             a.justify_between,
             a.px_lg,
             a.pt_md,
-            a.pb_sm,
+            a.pb_xs,
           ]}>
           <Text style={[a.flex_1, a.text_xl, a.font_bold, t.atoms.text]}>
             What&apos;s happening
@@ -89,12 +91,12 @@ function Inner() {
           </Button>
         </View>
 
-        <View>
+        <View style={[a.w_full]}>
           {isLoading ? (
-            Array(DEFAULT_LIMIT)
+            Array(SIDEBAR_TRENDS_LIMIT)
               .fill(0)
               .map((_n, i) => (
-                <View key={i} style={[a.px_lg, a.py_sm, a.gap_xs]}>
+                <View key={i} style={[a.px_lg, a.py_xs, a.gap_xs]}>
                   <View
                     style={[
                       a.rounded_xs,
@@ -113,48 +115,50 @@ function Inner() {
               ))
           ) : !trending?.trends ? null : (
             <>
-              {trending.trends.slice(0, DEFAULT_LIMIT).map((topic, i) => {
-                const rank = i + 1
-                return (
-                  <TrendingTopicLink
-                    key={topic.link}
-                    topic={topic}
-                    metricContext="sidebar"
-                    rank={rank}
-                    recId={trending.recId}
-                    style={[a.w_full, a.px_lg, a.py_sm, a.justify_start]}
-                    hoverStyle={{backgroundColor: rowHoverBg}}
-                    onPress={() => {
-                      ax.metric('trendingTopic:click', {
-                        context: 'sidebar',
-                        feedUri: getTrendingTopicFeedUri(topic),
-                        rank,
-                        recId: trending.recId,
-                      })
-                    }}>
-                    <View style={[a.flex_1, a.gap_2xs]}>
-                      <Text
-                        style={[
-                          a.text_xs,
-                          a.leading_snug,
-                          t.atoms.text_contrast_low,
-                        ]}>
-                        {rank} · Trending
-                      </Text>
-                      <Text
-                        style={[
-                          a.text_md,
-                          a.font_bold,
-                          a.leading_snug,
-                          t.atoms.text,
-                        ]}
-                        numberOfLines={2}>
-                        {topic.displayName ?? topic.topic}
-                      </Text>
-                    </View>
-                  </TrendingTopicLink>
-                )
-              })}
+              {trending.trends
+                .slice(0, SIDEBAR_TRENDS_LIMIT)
+                .map((topic, i) => {
+                  const rank = i + 1
+                  return (
+                    <TrendingTopicLink
+                      key={topic.link}
+                      topic={topic}
+                      metricContext="sidebar"
+                      rank={rank}
+                      recId={trending.recId}
+                      style={[a.w_full, a.px_lg, a.py_xs, a.justify_start]}
+                      hoverStyle={{backgroundColor: rowHoverBg}}
+                      onPress={() => {
+                        ax.metric('trendingTopic:click', {
+                          context: 'sidebar',
+                          feedUri: getTrendingTopicFeedUri(topic),
+                          rank,
+                          recId: trending.recId,
+                        })
+                      }}>
+                      <View style={[a.flex_1, a.gap_2xs]}>
+                        <Text
+                          style={[
+                            a.text_xs,
+                            a.leading_snug,
+                            t.atoms.text_contrast_low,
+                          ]}>
+                          {rank} · Trending
+                        </Text>
+                        <Text
+                          style={[
+                            a.text_md,
+                            a.font_bold,
+                            a.leading_snug,
+                            t.atoms.text,
+                          ]}
+                          numberOfLines={1}>
+                          {topic.displayName ?? topic.topic}
+                        </Text>
+                      </View>
+                    </TrendingTopicLink>
+                  )
+                })}
             </>
           )}
         </View>
@@ -162,7 +166,7 @@ function Inner() {
         <Link
           label={l`See more trending topics`}
           to="/search"
-          style={[a.w_full, a.px_lg, a.py_md, a.justify_start]}
+          style={[a.w_full, a.px_lg, a.py_sm, a.justify_start]}
           hoverStyle={{backgroundColor: rowHoverBg}}>
           <Text
             style={[

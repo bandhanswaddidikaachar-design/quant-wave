@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import zlib from 'node:zlib'
 import {fileURLToPath} from 'node:url'
+import {handleQuantWavePds, isQuantWavePdsRoute} from './quantwave-pds.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const distDir = path.resolve(__dirname, '..', 'dist')
@@ -177,7 +178,8 @@ const server = http.createServer((req, res) => {
       JSON.stringify({
         ok: true,
         service: 'quant-wave',
-        engine: 'atproto-social-app-mit',
+        engine: 'atproto-sovereign-hybrid',
+        pds: true,
         port,
         distReady: fs.existsSync(path.join(distDir, 'index.html')),
         proxyRoutes: PROXY_ROUTES.map(r => ({
@@ -187,6 +189,12 @@ const server = http.createServer((req, res) => {
         })),
       }),
     )
+    return
+  }
+
+  // Sovereign QuantWave ATProto PDS + Public AppView Hybrid (/xrpc/*, /blob/*, /api/quantwave/*)
+  if (isQuantWavePdsRoute(urlPath)) {
+    void handleQuantWavePds(req, res)
     return
   }
 
@@ -248,6 +256,9 @@ const server = http.createServer((req, res) => {
 server.listen(port, host, () => {
   console.log(
     `[QuantWave] Live standalone ATProto web app running at http://localhost:${port}`,
+  )
+  console.log(
+    `[QuantWave] Sovereign PDS + Public AppView Hybrid active at /xrpc/*, /blob/*, /api/quantwave/*`,
   )
   console.log(
     `[QuantWave] Same-origin QuantOS proxy active: /api/quant-ai -> :${PROXY_ROUTES[0].targetPort}, /api/quant-router -> :${PROXY_ROUTES[1].targetPort}, /api/quant-pay -> :${PROXY_ROUTES[2].targetPort}`,

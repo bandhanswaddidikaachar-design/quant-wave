@@ -11,6 +11,23 @@ import {logger} from '#/geolocation/logger'
 import {type Geolocation} from '#/geolocation/types'
 import {device} from '#/storage'
 
+const LOCAL_DEFAULT_GEOLOCATION: Geolocation = {
+  countryCode: 'IN',
+  regionCode: undefined,
+  city: undefined,
+}
+
+function isLocalWebOrigin(): boolean {
+  if (typeof window === 'undefined') return false
+  const host = window.location?.hostname
+  return (
+    host === 'localhost' ||
+    host === '127.0.0.1' ||
+    host === '0.0.0.0' ||
+    host === '[::1]'
+  )
+}
+
 const events = new EventEmitter()
 const EVENT = 'geolocation-service-response-updated'
 const emitGeolocationServiceResponseUpdate = (data: Geolocation) => {
@@ -29,6 +46,7 @@ async function fetchGeolocationServiceData(
   url: string,
 ): Promise<Geolocation | undefined> {
   if (debug.enabled) return debug.resolve(debug.geolocation)
+  if (isLocalWebOrigin()) return LOCAL_DEFAULT_GEOLOCATION
   const res = await fetch(url)
   if (!res.ok) {
     throw new Error(`fetchGeolocationServiceData failed ${res.status}`)
@@ -122,7 +140,9 @@ export function useGeolocationServiceResponse() {
   const [config, setConfig] = useState(() => {
     const initial =
       device.get(['geolocationServiceResponse']) ||
-      FALLBACK_GEOLOCATION_SERVICE_RESPONSE
+      (isLocalWebOrigin()
+        ? LOCAL_DEFAULT_GEOLOCATION
+        : FALLBACK_GEOLOCATION_SERVICE_RESPONSE)
     return initial
   })
 

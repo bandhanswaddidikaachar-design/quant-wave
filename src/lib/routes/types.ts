@@ -139,6 +139,9 @@ export type CommonNavigatorParams = {
   CreatorStudio: undefined
   WaveSpaces: undefined
   QuantWavePro: undefined
+  Terms: undefined
+  Privacy: undefined
+  Help: undefined
 }
 
 export type BottomTabNavigatorParams = {

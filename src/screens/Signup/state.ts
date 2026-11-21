@@ -10,10 +10,13 @@ import {getAge} from '#/lib/strings/time'
 import {matchXrpcError} from '#/lib/xrpc-error'
 import {useSessionApi} from '#/state/session'
 import {useOnboardingDispatch} from '#/state/shell'
+import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {type AnalyticsContextType, useAnalytics} from '#/analytics'
 import {com} from '#/lexicons'
 
 export type ServiceDescription = com.atproto.server.describeServer.$OutputBody
+
+const DEFAULT_QUANTWAVE_DOMAIN = '.quantwave.in'
 
 export enum SignupStep {
   INFO,
@@ -27,7 +30,11 @@ type SubmitTask = {
 }
 
 type ErrorField =
-  'invite-code' | 'email' | 'handle' | 'password' | 'date-of-birth'
+  | 'invite-code'
+  | 'email'
+  | 'handle'
+  | 'password'
+  | 'date-of-birth'
 
 export type SignupState = {
   analytics?: AnalyticsContextType
@@ -85,7 +92,7 @@ export const initialState: SignupState = {
 
   serviceUrl: DEFAULT_SERVICE,
   serviceDescription: undefined,
-  userDomain: '',
+  userDomain: DEFAULT_QUANTWAVE_DOMAIN,
   dateOfBirth: undefined,
   email: '',
   password: '',
@@ -156,7 +163,8 @@ export function reducer(s: SignupState, a: SignupAction): SignupState {
       LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut)
 
       next.serviceDescription = a.value
-      next.userDomain = a.value?.availableUserDomains[0] ?? ''
+      next.userDomain =
+        a.value?.availableUserDomains?.[0] || DEFAULT_QUANTWAVE_DOMAIN
       next.isLoading = false
       break
     }
@@ -269,6 +277,7 @@ export function useSubmitSignup() {
   const {t: l} = useLingui()
   const {createAccount} = useSessionApi()
   const onboardingDispatch = useOnboardingDispatch()
+  const {setShowLoggedOut, clearRequestedAccount} = useLoggedOutViewControls()
 
   return useCallback(
     async (state: SignupState, dispatch: (action: SignupAction) => void) => {
@@ -329,15 +338,19 @@ export function useSubmitSignup() {
       dispatch({type: 'setIsLoading', value: true})
 
       const verificationCode = state.pendingSubmit?.verificationCode
+      const userDomain =
+        state.userDomain ||
+        state.serviceDescription?.availableUserDomains?.[0] ||
+        DEFAULT_QUANTWAVE_DOMAIN
       try {
         await createAccount(
           {
             service: state.serviceUrl,
             email: state.email,
-            handle: createFullHandle(state.handle, state.userDomain),
+            handle: createFullHandle(state.handle, userDomain),
             password: state.password,
             birthDate: dateOfBirth,
-            inviteCode: state.inviteCode.trim(),
+            inviteCode: state.inviteCode.trim() || undefined,
             verificationCode,
           },
           {
@@ -350,9 +363,12 @@ export function useSubmitSignup() {
           },
         )
 
+        clearRequestedAccount()
+        setShowLoggedOut(false)
+
         /*
          * Must happen last so that if the user has multiple tabs open and
-         * createAccount fails, one tab is not stuck in onboarding — Eric
+         * createAccount fails, one tab is not stuck in onboarding — Eric
          */
         onboardingDispatch({type: 'start'})
       } catch (err) {
@@ -398,6 +414,13 @@ export function useSubmitSignup() {
       }
       dispatch({type: 'setIsLoading', value: false})
     },
-    [l, ax, createAccount, onboardingDispatch],
+    [
+      l,
+      ax,
+      createAccount,
+      onboardingDispatch,
+      clearRequestedAccount,
+      setShowLoggedOut,
+    ],
   )
 }

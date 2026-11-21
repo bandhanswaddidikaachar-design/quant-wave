@@ -11,7 +11,12 @@ export const STAGING_SERVICE = 'https://staging.bsky.dev'
 export const BSKY_SERVICE = 'https://bsky.social'
 export const BSKY_SERVICE_DID = 'did:web:bsky.social'
 export const PUBLIC_BSKY_SERVICE = 'https://public.api.bsky.app'
-export const DEFAULT_SERVICE = BSKY_SERVICE
+export const QUANTWAVE_SERVICE =
+  Platform.OS === 'web' && typeof window !== 'undefined'
+    ? window.location.origin
+    : 'https://quantwave.in'
+export const QUANTWAVE_SERVICE_DID = 'did:web:quantwave.in'
+export const DEFAULT_SERVICE = QUANTWAVE_SERVICE
 const HELP_DESK_LANG = 'en-us'
 export const HELP_DESK_URL = `https://quantwave.in/help/${HELP_DESK_LANG}`
 export const CHAT_SERVICE = 'https://api.bsky.chat'

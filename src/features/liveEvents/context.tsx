@@ -18,11 +18,25 @@ import {useDevMode} from '#/storage/hooks/dev-mode'
 const qc = new QueryClient()
 const liveEventsQueryKey = ['live-events']
 
-export const DEFAULT_LIVE_EVENTS = {
+function isLocalWebOrigin(): boolean {
+  if (typeof window === 'undefined') return false
+  const host = window.location?.hostname
+  return (
+    host === 'localhost' ||
+    host === '127.0.0.1' ||
+    host === '0.0.0.0' ||
+    host === '[::1]'
+  )
+}
+
+export const DEFAULT_LIVE_EVENTS: LiveEventsWorkerResponse = {
   feeds: [],
 }
 
 async function fetchLiveEvents(): Promise<LiveEventsWorkerResponse | null> {
+  if (isLocalWebOrigin()) {
+    return DEFAULT_LIVE_EVENTS
+  }
   try {
     const res = await fetch(`${LIVE_EVENTS_URL}/config`)
     if (!res.ok) return null
@@ -49,7 +63,7 @@ export function Provider({children}: React.PropsWithChildren<{}>) {
       // keep this, prefectching handles initial load
       staleTime: 1000 * 15,
       queryKey: liveEventsQueryKey,
-      refetchInterval: 1000 * 60 * 5, // refetch every 5 minutes
+      refetchInterval: isLocalWebOrigin() ? false : 1000 * 60 * 5, // refetch every 5 minutes
       async queryFn() {
         return fetchLiveEvents()
       },
@@ -58,7 +72,7 @@ export function Provider({children}: React.PropsWithChildren<{}>) {
   )
 
   useOnAppStateChange(state => {
-    if (state === 'active') void refetch()
+    if (state === 'active' && !isLocalWebOrigin()) void refetch()
   })
 
   const ctx = useMemo(() => {

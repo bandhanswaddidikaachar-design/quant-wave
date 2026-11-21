@@ -4,6 +4,17 @@ import {useLanguagePrefs} from '#/state/preferences/languages'
 import {useServiceConfigQuery} from '#/state/queries/service-config'
 import {device} from '#/storage'
 
+function isLocalWebOrigin(): boolean {
+  if (typeof window === 'undefined') return false
+  const host = window.location?.hostname
+  return (
+    host === 'localhost' ||
+    host === '127.0.0.1' ||
+    host === '0.0.0.0' ||
+    host === '[::1]'
+  )
+}
+
 type TrendingContext = {
   enabled: boolean
 }
@@ -17,9 +28,10 @@ const CheckEmailConfirmedContext = createContext<boolean | null>(null)
 
 export function Provider({children}: {children: React.ReactNode}) {
   const langPrefs = useLanguagePrefs()
+  const isLocalWeb = isLocalWebOrigin()
   const {data: config, isLoading: isInitialLoad} = useServiceConfigQuery()
   const trending = useMemo<TrendingContext>(() => {
-    if (__DEV__) {
+    if (__DEV__ || isLocalWeb) {
       return {enabled: true}
     }
 
@@ -47,7 +59,7 @@ export function Provider({children}: {children: React.ReactNode}) {
     device.set(['trendingBetaEnabled'], enabled)
 
     return {enabled}
-  }, [isInitialLoad, config, langPrefs.contentLanguages])
+  }, [isInitialLoad, isLocalWeb, config, langPrefs.contentLanguages])
 
   // probably true, so default to true when loading
   // if the call fails, the query will set it to false for us
