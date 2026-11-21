@@ -1247,7 +1247,7 @@ msgstr ""
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
 msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<0>Meld dy oan</0><1>of </1><2>meitsje in account oan</2><3></3><4>om te sykjen nei nijs, sport, polityk en al wat der op Bluesky bart.</4>"
+msgstr "<0>Meld dy oan</0><1>of </1><2>meitsje in account oan</2><3></3><4>om te sykjen nei nijs, sport, polityk en al wat der op QuantWave bart.</4>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your location with GPS.</0>"
@@ -1550,7 +1550,7 @@ msgstr "Account negearre opheven"
 
 #: src/components/verification/VerifierDialog.tsx:101
 msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "Accounts mei in skulpe blau finkje <0><1/></0> kinne oaren ferifiearje. Dizze fertroude ferifiearders binne troch Bluesky selektearre."
+msgstr "Accounts mei in skulpe blau finkje <0><1/></0> kinne oaren ferifiearje. Dizze fertroude ferifiearders binne troch QuantWave selektearre."
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:46
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:51
@@ -2133,7 +2133,7 @@ msgstr ""
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
 msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "In yllustraasje, dy’t toant dat Bluesky fertroude ferifiearders selektearret en dizze wer inkelde brûkersaccounts ferifiearje."
+msgstr "In yllustraasje, dy’t toant dat QuantWave fertroude ferifiearders selektearret en dizze wer inkelde brûkersaccounts ferifiearje."
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2169,7 +2169,7 @@ msgstr "Der is in flater bard. Probearje it opnij."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
 msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "In mock-up fan in iPhone dy’t de Bluesky-app iepenet nei it profyl fan in ferifiearre brûker mei in blau finkje njonken harren werjeftenamme."
+msgstr "In mock-up fan in iPhone dy’t de QuantWave-app iepenet nei it profyl fan in ferifiearre brûker mei in blau finkje njonken harren werjeftenamme."
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
 #: src/lib/moderation/useModerationCauseDescription.ts:142
@@ -2202,7 +2202,7 @@ msgstr "Meidieling"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
 msgid "Announcing verification on Bluesky"
-msgstr "Oankundiging fan ferifikaasje op Bluesky"
+msgstr "Oankundiging fan ferifikaasje op QuantWave"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -2831,7 +2831,7 @@ msgstr ""
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:522
 msgid "Bluesky"
-msgstr "Bluesky"
+msgstr "QuantWave"
 
 #. Description of a beta feature (iPad support)
 #: src/screens/Settings/BetaFeaturesSettings.tsx:79
@@ -2840,12 +2840,12 @@ msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:652
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Bluesky kin de wierheid fan dizze datum net befêstigje."
+msgstr "QuantWave kin de wierheid fan dizze datum net befêstigje."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr "Bluesky Classic™"
+msgstr "QuantWave Classic™"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
 msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
@@ -2854,15 +2854,15 @@ msgstr ""
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
 msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "Bluesky is in iepen netwurk dêr’tsto sels dyn hostingprovider útsykje kinst. Asto in ûntwikkeler bist, kinsto dyn eigen server hoste."
+msgstr "QuantWave is in iepen netwurk dêr’tsto sels dyn hostingprovider útsykje kinst. Asto in ûntwikkeler bist, kinsto dyn eigen server hoste."
 
 #: src/components/dialogs/ServerInput.tsx:162
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr "Bluesky is in iepen netwurk dêr’tsto sels dyn hostingprovider útsykje kinst. Asto hjir noch mar krekt bist, riede wy dy oan de standert opsje ‘Bluesky Social’ oan te hâlden."
+msgstr "QuantWave is in iepen netwurk dêr’tsto sels dyn hostingprovider útsykje kinst. Asto hjir noch mar krekt bist, riede wy dy oan de standert opsje ‘QuantWave Social’ oan te hâlden."
 
 #: src/components/ProgressGuide/List.tsx:115
 msgid "Bluesky is better with friends!"
-msgstr "Bluesky is noch nofliker mei freonen!"
+msgstr "QuantWave is noch nofliker mei freonen!"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
 msgid "Bluesky is more fun with friends"
@@ -2891,7 +2891,7 @@ msgstr ""
 
 #: src/screens/Takendown.tsx:213
 msgid "Bluesky Social Terms of Service"
-msgstr "Tsjinstbetingsten fan Bluesky Social"
+msgstr "Tsjinstbetingsten fan QuantWave Social"
 
 #: src/screens/Settings/FindContactsSettings.tsx:579
 msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
@@ -2899,7 +2899,7 @@ msgstr ""
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
 msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Bluesky sil in oantal oanrekommandearre brûkers kieze út de minsken yn dyn netwurk."
+msgstr "QuantWave sil in oantal oanrekommandearre brûkers kieze út de minsken yn dyn netwurk."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
 msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
@@ -2907,15 +2907,15 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "Bluesky sil pro-aktyf bekende en autentike accounts ferifiearje."
+msgstr "QuantWave sil pro-aktyf bekende en autentike accounts ferifiearje."
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "QuantWave+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Bluesky+-piktogrammen"
+msgstr "QuantWave+-piktogrammen"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -4474,7 +4474,7 @@ msgstr "Oanpassingsopsjes"
 
 #: src/screens/Onboarding/Layout.tsx:126
 msgid "Customizes your Bluesky experience"
-msgstr "Past dyn Bluesky-ûnderfining oan"
+msgstr "Past dyn QuantWave-ûnderfining oan"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
 msgid "Dangerous challenges or activities"
@@ -4974,7 +4974,7 @@ msgstr ""
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
 msgid "Download Bluesky"
-msgstr "Bluesky downloade"
+msgstr "QuantWave downloade"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -6192,7 +6192,7 @@ msgstr ""
 
 #: src/screens/Search/Shell.tsx:774
 msgid "Find posts, users, and feeds on Bluesky"
-msgstr "Sykje berjochten, brûkers en feeds op Bluesky"
+msgstr "Sykje berjochten, brûkers en feeds op QuantWave"
 
 #: src/screens/Notifications/components/PageList.tsx:639
 msgid "Find some friends to start getting notifications!"
@@ -7730,7 +7730,7 @@ msgstr ""
 #: src/screens/StarterPack/StarterPackScreen.tsx:467
 #: src/screens/StarterPack/StarterPackScreen.tsx:477
 msgid "Join Bluesky"
-msgstr "Lid wurde fan Bluesky"
+msgstr "Lid wurde fan QuantWave"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:469
@@ -7886,7 +7886,7 @@ msgstr "Mear ynfo oer leeftiidsferifikaasje"
 
 #: src/view/com/auth/SplashScreen.web.tsx:167
 msgid "Learn more about Bluesky"
-msgstr "Mear ynfo oer Bluesky"
+msgstr "Mear ynfo oer QuantWave"
 
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
@@ -7931,7 +7931,7 @@ msgstr ""
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
 msgid "Learn more about what is public on Bluesky."
-msgstr "Mear ynfo oer wat iepenbier is op Bluesky."
+msgstr "Mear ynfo oer wat iepenbier is op QuantWave."
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -7995,7 +7995,7 @@ msgstr ""
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
 msgid "Leaving Bluesky"
-msgstr "Bluesky ferlitte"
+msgstr "QuantWave ferlitte"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -10078,13 +10078,13 @@ msgstr ""
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
 msgid "Opens flow to create a new Bluesky account"
-msgstr "Iepenet proses om in nij Bluesky-account oan te meitsjen"
+msgstr "Iepenet proses om in nij QuantWave-account oan te meitsjen"
 
 #: src/screens/Messages/JoinRequest.tsx:299
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:124
 msgid "Opens flow to sign in to your existing Bluesky account"
-msgstr "Iepenet it proses om dy oan te melden by dyn besteande Bluesky-account"
+msgstr "Iepenet it proses om dy oan te melden by dyn besteande QuantWave-account"
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -10263,7 +10263,7 @@ msgstr "Us moderaasjeteam hat dyn melding ûntfongen."
 
 #: src/screens/Messages/components/ChatDisabled.tsx:54
 msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
-msgstr "Us moderators hawwe de meldingen besjoen en besletten dyn tagong ta chats op Bluesky út te skeakeljen."
+msgstr "Us moderators hawwe de meldingen besjoen en besletten dyn tagong ta chats op QuantWave út te skeakeljen."
 
 #: src/components/dialogs/StarterPackDialog.tsx:372
 msgid "Owner"
@@ -10523,7 +10523,7 @@ msgstr "Kies dyn wachtwurd."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
 msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "Klik op de keppeling yn it e-mailberjocht dat wy sakrekt ferstjoerd hawwe, om dyn e-mailadres te feifiearjen. Dit is in wichtige stap om alle funksjes fan Bluesky brûke te kinnen."
+msgstr "Klik op de keppeling yn it e-mailberjocht dat wy sakrekt ferstjoerd hawwe, om dyn e-mailadres te feifiearjen. Dit is in wichtige stap om alle funksjes fan QuantWave brûke te kinnen."
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -11164,17 +11164,17 @@ msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr "Lês it Bluesky-blog"
+msgstr "Lês it QuantWave-blog"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
 msgid "Read the Bluesky Privacy Policy"
-msgstr "Lês it Bluesky-privacybelied"
+msgstr "Lês it QuantWave-privacybelied"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
 msgid "Read the Bluesky Terms of Service"
-msgstr "Lês de Bluesky-tsjinstbetingsten"
+msgstr "Lês de QuantWave-tsjinstbetingsten"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -12379,7 +12379,7 @@ msgstr "#{tag}-berjochten fan brûker besjen"
 
 #: src/view/com/auth/SplashScreen.web.tsx:177
 msgid "See jobs at Bluesky"
-msgstr "Fakatueres by Bluesky bejen"
+msgstr "Fakatueres by QuantWave bejen"
 
 #: src/components/FeedInterstitials.tsx:495
 #: src/components/FeedInterstitials.tsx:554
@@ -13128,7 +13128,7 @@ msgstr "Oanmelde by in account dat net yn de list stiet"
 
 #: src/components/dialogs/Signin.tsx:47
 msgid "Sign in to Bluesky or create a new account"
-msgstr "Meld dy oan by Bluesky of meitsje in nij account"
+msgstr "Meld dy oan by QuantWave of meitsje in nij account"
 
 #: src/screens/Messages/JoinRequest.tsx:223
 msgid "Sign in to request access to this group chat."
@@ -13785,7 +13785,7 @@ msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
 msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr "Tik om te erkennen datsto dizze updates begrypst en dermei akkoard giest en trochgiest mei it gebrûk fan Bluesky"
+msgstr "Tik om te erkennen datsto dizze updates begrypst en dermei akkoard giest en trochgiest mei it gebrûk fan QuantWave"
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14013,7 +14013,7 @@ msgstr ""
 
 #: src/screens/Moderation/index.tsx:477
 msgid "The Bluesky web application"
-msgstr "De Bluesky-webapplikaasje"
+msgstr "De QuantWave-webapplikaasje"
 
 #: src/components/Gallery/Storybook.tsx:242
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14041,7 +14041,7 @@ msgstr "De Untdekke-feed wit no wêr’tsto wol oer meist"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
 msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "De ûnderfining is better yn de app. Download Bluesky no en wy pakke it op dêr’tsto bleaun wiest."
+msgstr "De ûnderfining is better yn de app. Download QuantWave no en wy pakke it op dêr’tsto bleaun wiest."
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -14281,7 +14281,7 @@ msgstr "Der is in ûnferwacht probleem bard yn de applikaasje. Lit it ús witte 
 
 #: src/screens/SignupQueued.tsx:149
 msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "Der is in grutte oanrin fan nije brûkers nei Bluesky! Wy aktivearje dyn account sa gau as mooglik."
+msgstr "Der is in grutte oanrin fan nije brûkers nei QuantWave! Wy aktivearje dyn account sa gau as mooglik."
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -14358,7 +14358,7 @@ msgstr "Dit beswier wurdt ferstjoerd nei <0>{sourceName}</0>."
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
 msgid "This appeal will be sent to Bluesky's moderation service."
-msgstr "Dit beswier wurdt trochstjoerd nei de moderaasjetsjinst fan Bluesky."
+msgstr "Dit beswier wurdt trochstjoerd nei de moderaasjetsjinst fan QuantWave."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
@@ -14428,7 +14428,7 @@ msgstr "Dizze ynhâld is net beskikber, omdat ien fan de belutsene brûkers de o
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
 msgid "This content is not viewable without a Bluesky account."
-msgstr "Dizze ynhâld is net sichtber sûnder in Bluesky-account."
+msgstr "Dizze ynhâld is net sichtber sûnder in QuantWave-account."
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -14550,11 +14550,11 @@ msgstr "Dizze keppeling bringt dy nei de folgjende website:"
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
 msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Dizze list – makke troch <0>{0}</0> – befettet mooglik skeiningen fan Bluesky-mienskipsrjochtlinen yn de namme of omskriuwing."
+msgstr "Dizze list – makke troch <0>{0}</0> – befettet mooglik skeiningen fan QuantWave-mienskipsrjochtlinen yn de namme of omskriuwing."
 
 #: src/screens/List/ListHiddenScreen.tsx:149
 msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Dizze list – makke troch dy – befettet mooglik skeiningen fan Bluesky-mienskipsrjochtlinen yn de namme of omskriuwing."
+msgstr "Dizze list – makke troch dy – befettet mooglik skeiningen fan QuantWave-mienskipsrjochtlinen yn de namme of omskriuwing."
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -14590,7 +14590,7 @@ msgstr ""
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:639
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr "Dit berjocht beweart makke te wêzen op <0>{0}</0>, mar waard foar it earst sjoen troch Bluesky op <1>{1}</1>."
+msgstr "Dit berjocht beweart makke te wêzen op <0>{0}</0>, mar waard foar it earst sjoen troch QuantWave op <1>{1}</1>."
 
 #: src/components/WhoCanReply.tsx:256
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
@@ -15411,7 +15411,7 @@ msgstr "Fideo oplade…"
 
 #: src/screens/Settings/AppPasswords.tsx:68
 msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "Brûk app-wachtwurden om oan te melden by oare Bluesky-clients sûnder datsto folsleine tagong ta dyn account of wachtwurd hoechst te jaan."
+msgstr "Brûk app-wachtwurden om oan te melden by oare QuantWave-clients sûnder datsto folsleine tagong ta dyn account of wachtwurd hoechst te jaan."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -15442,7 +15442,7 @@ msgstr "Brûk dit om dy tegearre mei dyn handle oan te melden by de oare app."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
 msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr "Brûk it e-mailadres fan dyn account, of in oar echt e-mailadres datsto hast, yn it gefal dat KWS of Bluesky kontakt mei dy opnimme wol."
+msgstr "Brûk it e-mailadres fan dyn account, of in oar echt e-mailadres datsto hast, yn it gefal dat KWS of QuantWave kontakt mei dy opnimme wol."
 
 #: src/view/screens/Profile.tsx:418
 msgid "user"
@@ -15553,7 +15553,7 @@ msgstr "Ferifikaasjeynstellingen"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
 msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "Ferifikaasjes op Bluesky wurkje oars as op oare platfoarms. <0>Mear ynfo hjir.</0>"
+msgstr "Ferifikaasjes op QuantWave wurkje oars as op oare platfoarms. <0>Mear ynfo hjir.</0>"
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16171,7 +16171,7 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
 msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
-msgstr "Wy yntrodusearje in nije ferifikaasjelaach op Bluesky – in iefâldich-te-sjen finkje."
+msgstr "Wy yntrodusearje in nije ferifikaasjelaach op QuantWave – in iefâldich-te-sjen finkje."
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
@@ -16502,7 +16502,7 @@ msgstr ""
 #: src/ageAssurance/components/NoAccessScreen.tsx:403
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
 msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr "Do kinst op dit stuit gjin tagong krije ta Bluesky’s leeftiidsbewiisproses. Nim <0>kontakt op mei ús moderaasjeteam</0> asto tinkst dat dit in flater is."
+msgstr "Do kinst op dit stuit gjin tagong krije ta QuantWave’s leeftiidsbewiisproses. Nim <0>kontakt op mei ús moderaasjeteam</0> asto tinkst dat dit in flater is."
 
 #: src/screens/SignupQueued.tsx:176
 msgid "You are in line."
@@ -17090,7 +17090,7 @@ msgstr "Dyn accountrepository, dy’t alle iepenbiere gegevensrecords befettet, 
 
 #: src/screens/Takendown.tsx:210
 msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
-msgstr "Dyn account is yn striid mei de <0>Tsjinstbetingsten fan Bluesky Social</0>. Do hast in e-mailberjocht ûntfongen mei ynformaasje oer de presize oertrêding en de doer fan dyn eventuele skorsing. Asto fan miening bist dat dit in fersin betreft, kinsto beswier meitsje tsjin dizze beslissing."
+msgstr "Dyn account is yn striid mei de <0>Tsjinstbetingsten fan QuantWave Social</0>. Do hast in e-mailberjocht ûntfongen mei ynformaasje oer de presize oertrêding en de doer fan dyn eventuele skorsing. Asto fan miening bist dat dit in fersin betreft, kinsto beswier meitsje tsjin dizze beslissing."
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:84
@@ -17170,7 +17170,7 @@ msgstr "Dyn e-mailadres liket ûnjildich te wêzen."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
 msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "Dyn e-mailadres is noch net ferifiearre. Ferifiearje dyn e-mailadres om alle funksjes fan Bluesky brûke te kinnen."
+msgstr "Dyn e-mailadres is noch net ferifiearre. Ferifiearje dyn e-mailadres om alle funksjes fan QuantWave brûke te kinnen."
 
 #: src/state/shell/progress-guide.tsx:214
 msgid "Your first like!"
@@ -17274,7 +17274,7 @@ msgstr ""
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
 msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "Dyn profyl, berjochten, feeds en listen binne net langer sichtber foar oare Bluesky-brûkers. Do kinst dyn account op elk momint opnij aktivearje troch oan te melden."
+msgstr "Dyn profyl, berjochten, feeds en listen binne net langer sichtber foar oare QuantWave-brûkers. Do kinst dyn account op elk momint opnij aktivearje troch oan te melden."
 
 #: src/view/com/composer/Composer.tsx:1238
 msgid "Your reply was sent"

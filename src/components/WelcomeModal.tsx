@@ -84,9 +84,9 @@ export function WelcomeModal({control}: WelcomeModalProps) {
               maxHeight: 560,
               width: '90%',
               height: '88%',
-              backgroundColor: '#0B0B0E',
+              backgroundColor: '#000000',
               borderWidth: 1,
-              borderColor: '#27272A',
+              borderColor: '#2F3336',
             },
             a.rounded_lg,
             a.overflow_hidden,
@@ -103,8 +103,8 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                 a.p_0,
               ]}>
               <View style={[a.flex_row, a.align_center, a.gap_sm]}>
-                <Logo allowVariants={false} width={32} fill="sky" />
-                <Logotype width={120} fill="#FFFFFF" />
+                <Logo allowVariants={false} width={32} />
+                <Logotype width={120} fill="#E7E9EA" />
               </View>
             </View>
             <View
@@ -121,7 +121,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                   a.font_bold,
                   a.text_center,
                   {
-                    color: '#FFFFFF',
+                    color: '#E7E9EA',
                     lineHeight: 1.2,
                     letterSpacing: -0.6,
                   },
@@ -139,12 +139,16 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                   onPress={onPressCreateAccount}
                   label={l`Create account`}
                   size="large"
+                  variant="solid"
                   color="primary"
                   style={{
                     width: 220,
-                    backgroundColor: '#FF5A00',
+                    backgroundColor: '#EFF3F4',
+                  }}
+                  hoverStyle={{
+                    backgroundColor: '#D7DBDC',
                   }}>
-                  <ButtonText>
+                  <ButtonText style={{color: '#0F1419'}}>
                     <Trans>Create account</Trans>
                   </ButtonText>
                 </Button>
@@ -158,7 +162,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                   hoverStyle={[a.bg_transparent]}>
                   {({hovered}) => (
                     <ButtonText
-                      style={[hovered && [a.underline], {color: '#FF7328'}]}>
+                      style={[hovered && [a.underline], {color: '#1D9BF0'}]}>
                       <Trans>Explore the app</Trans>
                     </ButtonText>
                   )}
@@ -169,7 +173,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                   style={[
                     a.text_md,
                     a.text_center,
-                    {color: '#A1A1AA', lineHeight: 24},
+                    {color: '#71767B', lineHeight: 24},
                   ]}>
                   <Trans>Already have an account?</Trans>{' '}
                   <Pressable
@@ -183,7 +187,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                       style={[
                         a.font_medium,
                         {
-                          color: '#FF5A00',
+                          color: '#1D9BF0',
                           fontSize: undefined,
                         },
                         signInLinkHovered && a.underline,
@@ -218,7 +222,7 @@ export function WelcomeModal({control}: WelcomeModalProps) {
               <XIcon
                 size="md"
                 style={{
-                  color: '#A1A1AA',
+                  color: '#71767B',
                   opacity: hovered || pressed || focused ? 1 : 0.7,
                 }}
               />

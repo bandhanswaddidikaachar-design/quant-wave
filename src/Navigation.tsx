@@ -148,6 +148,11 @@ import {
 } from '#/screens/StarterPack/StarterPackScreen'
 import {Wizard} from '#/screens/StarterPack/Wizard'
 import TopicScreen from '#/screens/Topic'
+import {ArticlesScreen} from '#/screens/QuantWave/ArticlesScreen'
+import {CreatorStudioScreen} from '#/screens/QuantWave/CreatorStudioScreen'
+import {QuantWaveProScreen} from '#/screens/QuantWave/QuantWaveProScreen'
+import {QuantyScreen} from '#/screens/QuantWave/QuantyScreen'
+import {WaveSpacesScreen} from '#/screens/QuantWave/WaveSpacesScreen'
 import {VideoFeed} from '#/screens/VideoFeed'
 import {type Theme, useBreakpoints, useTheme} from '#/alf'
 import {
@@ -639,6 +644,31 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
           requireAuth: true,
           gestureEnabled: false,
         }}
+      />
+      <Stack.Screen
+        name="Quanty"
+        getComponent={() => QuantyScreen}
+        options={{title: bskyTitle('Quanty', unreadCountLabel)}}
+      />
+      <Stack.Screen
+        name="Articles"
+        getComponent={() => ArticlesScreen}
+        options={{title: bskyTitle('Articles', unreadCountLabel)}}
+      />
+      <Stack.Screen
+        name="CreatorStudio"
+        getComponent={() => CreatorStudioScreen}
+        options={{title: bskyTitle('Creator Studio', unreadCountLabel)}}
+      />
+      <Stack.Screen
+        name="WaveSpaces"
+        getComponent={() => WaveSpacesScreen}
+        options={{title: bskyTitle('WaveSpaces', unreadCountLabel)}}
+      />
+      <Stack.Screen
+        name="QuantWavePro"
+        getComponent={() => QuantWaveProScreen}
+        options={{title: bskyTitle('QuantWave Pro', unreadCountLabel)}}
       />
     </>
   )

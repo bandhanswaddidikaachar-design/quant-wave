@@ -63,13 +63,15 @@ export function ProgressGuideList({style}: {style?: StyleProp<ViewStyle>}) {
         style={[
           a.flex_col,
           a.gap_md,
-          a.rounded_md,
-          t.atoms.bg_contrast_50,
+          a.rounded_lg,
+          t.atoms.bg_contrast_25,
+          a.border,
+          t.atoms.border_contrast_low,
           a.p_lg,
           style,
         ]}>
         <View style={[a.flex_row, a.align_center, a.justify_between]}>
-          <Text style={[t.atoms.text, a.font_semi_bold, a.text_md]}>
+          <Text style={[t.atoms.text, a.font_bold, a.text_lg]}>
             <Trans>Follow 10 people to get started</Trans>
           </Text>
           <Button
@@ -112,7 +114,7 @@ export function ProgressGuideList({style}: {style?: StyleProp<ViewStyle>}) {
               current={guide.numFollows + 1}
               total={7 + 1}
               title={l`Follow 7 accounts`}
-              subtitle={l`Bluesky is better with friends!`}
+              subtitle="QuantWave is better with friends!"
             />
           </>
         )}

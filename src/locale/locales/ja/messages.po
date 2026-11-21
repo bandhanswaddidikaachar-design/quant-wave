@@ -228,7 +228,7 @@ msgstr "{0, plural, other {違反したルール：}}"
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:493
 msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
-msgstr "{0, plural, other {#人が}}このスターターパックでBlueskyに参加しました！"
+msgstr "{0, plural, other {#人が}}このスターターパックでQuantWaveに参加しました！"
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:351
@@ -977,11 +977,11 @@ msgstr "{policyLabel} – {duration}、現在は期限切れ"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
 msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr "{profileName}はBlueskyに{timeAgoString}前に参加しました"
+msgstr "{profileName}はQuantWaveに{timeAgoString}前に参加しました"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
 msgid "{profileName} joined Bluesky just now"
-msgstr "{profileName}はたった今Blueskyに参加しました"
+msgstr "{profileName}はたった今QuantWaveに参加しました"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
 msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
@@ -989,7 +989,7 @@ msgstr "{profileName}はスターターパックを使って{timeAgoString}前�
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
 msgid "{profileName} joined Bluesky using a Starter Pack just now"
-msgstr "{profileName}さんがたった今スターターパックを使ってBlueskyに参加しました"
+msgstr "{profileName}さんがたった今スターターパックを使ってQuantWaveに参加しました"
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1247,7 +1247,7 @@ msgstr "<0>{displayName}</0><1/><2>があなたを追加しました</2>"
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
 msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<4>ニュース、スポーツ、政治、ほか、Bluesky上で起こっているその他すべてのことを検索するためには</4><0>サインイン</0><1>するか</1><2>アカウントを作成</2><3>してください。</3>"
+msgstr "<4>ニュース、スポーツ、政治、ほか、QuantWave上で起こっているその他すべてのことを検索するためには</4><0>サインイン</0><1>するか</1><2>アカウントを作成</2><3>してください。</3>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your location with GPS.</0>"
@@ -1287,7 +1287,7 @@ msgstr "7日"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:27
 msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr "News、Booksky、Game Dev、Blacksky、そしてFountain PensといったBlueskyで見つけることのできる人気のフィードのコレクション"
+msgstr "News、Booksky、Game Dev、Blacksky、そしてFountain PensといったQuantWaveで見つけることのできる人気のフィードのコレクション"
 
 #: src/components/Gallery/Storybook.tsx:46
 msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
@@ -1365,7 +1365,7 @@ msgstr "参加する前に送られたメッセージへの返信"
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
 msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr "@esb.lol からの投稿のスクリーンショット。ユーザーがTwitchで配信中のコンテンツを表示しています。「こんにちは！Twitchでライブ中で、Blueskyの最新機能もテストしています！」"
+msgstr "@esb.lol からの投稿のスクリーンショット。ユーザーがTwitchで配信中のコンテンツを表示しています。「こんにちは！Twitchでライブ中で、QuantWaveの最新機能もテストしています！」"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1379,7 +1379,7 @@ msgstr "プロフィールページのスクリーンショットには、フォ
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
 msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
-msgstr "投稿ボタンの隣に虹色の花火のエフェクトで飾られた「下書き」と書かれた新しいボタンがある投稿作成画面のスクリーンショット。下には「ねえ、ニュースを聞いた？Blueskyに下書きが出来たって!!!」と投稿画面に書かれている。"
+msgstr "投稿ボタンの隣に虹色の花火のエフェクトで飾られた「下書き」と書かれた新しいボタンがある投稿作成画面のスクリーンショット。下には「ねえ、ニュースを聞いた？QuantWaveに下書きが出来たって!!!」と投稿画面に書かれている。"
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1550,7 +1550,7 @@ msgstr "アカウントのミュートを解除しました"
 
 #: src/components/verification/VerifierDialog.tsx:101
 msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "スカラップ状（帆立貝の形状）の青色のチェックマーク <0><1/></0> のあるアカウントは他のユーザを認証できます。これらの信頼できる認証者はBlueskyによって選択されています。"
+msgstr "スカラップ状（帆立貝の形状）の青色のチェックマーク <0><1/></0> のあるアカウントは他のユーザを認証できます。これらの信頼できる認証者はQuantWaveによって選択されています。"
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:46
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:51
@@ -2120,20 +2120,20 @@ msgstr "エラーが発生しました。{0}"
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
 msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr "連絡帳からBlueskyアプリに流れるユーザーのアバターを描いたイラスト"
+msgstr "連絡帳からQuantWaveアプリに流れるユーザーのアバターを描いたイラスト"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
 msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr "リポスト、いいね、そしてコメントのアイコンと一緒に並んだいくつかのBlueskyの投稿のイラスト"
+msgstr "リポスト、いいね、そしてコメントのアイコンと一緒に並んだいくつかのQuantWaveの投稿のイラスト"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
 msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
-msgstr "友達招待を表現する、紙飛行機が飛び出すBlueskyアプリのイラスト"
+msgstr "友達招待を表現する、紙飛行機が飛び出すQuantWaveアプリのイラスト"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
 msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "Blueskyが信頼された認証者を選択し、信頼された認証者が個々のユーザアカウントを認証することを示す図。"
+msgstr "QuantWaveが信頼された認証者を選択し、信頼された認証者が個々のユーザアカウントを認証することを示す図。"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2169,7 +2169,7 @@ msgstr "問題が発生しました。もう一度お試しください。"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
 msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "Blueskyアプリが表示されているiPhoneのモックアップで、認証されたユーザーのプロフィールを開くと、表示名の横に青色のチェックマークが表示されています。"
+msgstr "QuantWaveアプリが表示されているiPhoneのモックアップで、認証されたユーザーのプロフィールを開くと、表示名の横に青色のチェックマークが表示されています。"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
 #: src/lib/moderation/useModerationCauseDescription.ts:142
@@ -2202,7 +2202,7 @@ msgstr "お知らせ"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
 msgid "Announcing verification on Bluesky"
-msgstr "Blueskyでの認証のお知らせ"
+msgstr "QuantWaveでの認証のお知らせ"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -2831,91 +2831,91 @@ msgstr "bloomscrolling booksky"
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:522
 msgid "Bluesky"
-msgstr "Bluesky"
+msgstr "QuantWave"
 
 #. Description of a beta feature (iPad support)
 #: src/screens/Settings/BetaFeaturesSettings.tsx:79
 msgid "Bluesky adapts to your iPad’s screen in any orientation or window size."
-msgstr "BlueskyはiPadの画面にどの向きでも、どんなウィンドウサイズでも対応します。"
+msgstr "QuantWaveはiPadの画面にどの向きでも、どんなウィンドウサイズでも対応します。"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:652
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Blueskyでは、この投稿日時の信憑性を確認できません。"
+msgstr "QuantWaveでは、この投稿日時の信憑性を確認できません。"
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr "Bluesky Classic™"
+msgstr "QuantWave Classic™"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
 msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "Blueskyは、「ハッシュ」と呼ばれるエンコードされたデジタル指紋を作成し、一致するハッシュを探すことでお互いを見つけるのに役立てます。"
+msgstr "QuantWaveは、「ハッシュ」と呼ばれるエンコードされたデジタル指紋を作成し、一致するハッシュを探すことでお互いを見つけるのに役立てます。"
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
 msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "Bluesky は、ホスティング プロバイダーを選択できるオープン ネットワークです。あなたが開発者であれば、自分のサーバーをホストできます。"
+msgstr "QuantWave は、ホスティング プロバイダーを選択できるオープン ネットワークです。あなたが開発者であれば、自分のサーバーをホストできます。"
 
 #: src/components/dialogs/ServerInput.tsx:162
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr "Blueskyはオープンなネットワークで、自分自身でプロバイダーを選ぶことができます。初めて利用するのであれば、デフォルトのオプションであるBluesky Socialのままにしておくのをお勧めします。"
+msgstr "QuantWaveはオープンなネットワークで、自分自身でプロバイダーを選ぶことができます。初めて利用するのであれば、デフォルトのオプションであるQuantWave Socialのままにしておくのをお勧めします。"
 
 #: src/components/ProgressGuide/List.tsx:115
 msgid "Bluesky is better with friends!"
-msgstr "Blueskyは友達と一緒のほうが楽しい！"
+msgstr "QuantWaveは友達と一緒のほうが楽しい！"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
 msgid "Bluesky is more fun with friends"
-msgstr "Blueskyは友達と一緒のほうが楽しい"
+msgstr "QuantWaveは友達と一緒のほうが楽しい"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
 msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "Blueskyは友達と一緒だともっと楽しくなります！連絡先をインポートして、すでにここにいる人を確認してください。"
+msgstr "QuantWaveは友達と一緒だともっと楽しくなります！連絡先をインポートして、すでにここにいる人を確認してください。"
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
 msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "Blueskyは友達ともっと楽しいです。あなたの友達を招待しますか？<0/>"
+msgstr "QuantWaveは友達ともっと楽しいです。あなたの友達を招待しますか？<0/>"
 
 #: src/screens/ModerationInbox/Notice.tsx:90
 #: src/screens/ModerationInbox/Report.tsx:74
 msgid "Bluesky Moderation Service"
-msgstr "Blueskyモデレーションサービス"
+msgstr "QuantWaveモデレーションサービス"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:105
 msgid "Bluesky needs camera access to scan QR codes from other profiles."
-msgstr "他のプロフィールからQRコードをスキャンするには、Blueskyにカメラへのアクセス許可が必要です。"
+msgstr "他のプロフィールからQRコードをスキャンするには、QuantWaveにカメラへのアクセス許可が必要です。"
 
 #: src/components/dialogs/nuxs/IPadBetaAnnouncement.tsx:66
 msgid "Bluesky now makes full use of your iPad’s screen, in any orientation. It’s still in beta, so if something looks off, let us know in Settings → Beta features."
-msgstr "BlueskyはiPadの画面にどの向きでもフルに活用できるようになりました。 まだベータ版であるため、何かがオフになった場合は、設定 → ベータ版の機能でお知らせください。"
+msgstr "QuantWaveはiPadの画面にどの向きでもフルに活用できるようになりました。 まだベータ版であるため、何かがオフになった場合は、設定 → ベータ版の機能でお知らせください。"
 
 #: src/screens/Takendown.tsx:213
 msgid "Bluesky Social Terms of Service"
-msgstr "Bluesky Social利用規約"
+msgstr "QuantWave Social利用規約"
 
 #: src/screens/Settings/FindContactsSettings.tsx:579
 msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "Blueskyは連絡先を符号化したデータとして保存します。連絡先を削除するとすぐにこのデータが削除されます。"
+msgstr "QuantWaveは連絡先を符号化したデータとして保存します。連絡先を削除するとすぐにこのデータが削除されます。"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
 msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Blueskyはあなたのつながっているユーザーからおすすめのアカウントを選びます。"
+msgstr "QuantWaveはあなたのつながっているユーザーからおすすめのアカウントを選びます。"
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
 msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr "Blueskyはログアウトしたユーザーにあなたのアカウントを表示しません。他のアプリにも同様の対応を求めます。この設定はあなたのアカウントを非公開にするものではありません。"
+msgstr "QuantWaveはログアウトしたユーザーにあなたのアカウントを表示しません。他のアプリにも同様の対応を求めます。この設定はあなたのアカウントを非公開にするものではありません。"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "Blueskyは著名な本物のアカウントを積極的に認証します。"
+msgstr "QuantWaveは著名な本物のアカウントを積極的に認証します。"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "QuantWave+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Bluesky+アイコン"
+msgstr "QuantWave+アイコン"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -4474,7 +4474,7 @@ msgstr "カスタマイズオプション"
 
 #: src/screens/Onboarding/Layout.tsx:126
 msgid "Customizes your Bluesky experience"
-msgstr "Blueskyでの体験をカスタマイズ"
+msgstr "QuantWaveでの体験をカスタマイズ"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
 msgid "Dangerous challenges or activities"
@@ -4974,7 +4974,7 @@ msgstr "ダウンロード"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
 msgid "Download Bluesky"
-msgstr "Blueskyをダウンロード"
+msgstr "QuantWaveをダウンロード"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -5020,7 +5020,7 @@ msgstr "ドロップして画像を追加する"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
 msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr "お住まいの地域の法律により、現在Blueskyの一部の機能は大人であることを確認できるまで制限されています。"
+msgstr "お住まいの地域の法律により、現在QuantWaveの一部の機能は大人であることを確認できるまで制限されています。"
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -6192,7 +6192,7 @@ msgstr "知り合いを探す"
 
 #: src/screens/Search/Shell.tsx:774
 msgid "Find posts, users, and feeds on Bluesky"
-msgstr "Blueskyの投稿、ユーザー、フィードを検索"
+msgstr "QuantWaveの投稿、ユーザー、フィードを検索"
 
 #: src/screens/Notifications/components/PageList.tsx:639
 msgid "Find some friends to start getting notifications!"
@@ -6500,7 +6500,7 @@ msgstr "パスワードを忘れた？"
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:153
 msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
-msgstr "グループチャットを表現する四つのメッセージバブル。一つ目のメッセージ：「ニュース聞いた？Blueskyにグループチャットができたよ！」二つ目のメッセージ：「えっ、まじで」三つ目のメッセージ：「すごい、一つのチャットに50人！」四つ目のメッセージ：「招待リンクも送れるよ！」"
+msgstr "グループチャットを表現する四つのメッセージバブル。一つ目のメッセージ：「ニュース聞いた？QuantWaveにグループチャットができたよ！」二つ目のメッセージ：「えっ、まじで」三つ目のメッセージ：「すごい、一つのチャットに50人！」四つ目のメッセージ：「招待リンクも送れるよ！」"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -6999,7 +6999,7 @@ msgstr "なにか問題が発生しましたか？"
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
 msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr "不正利用防止のため、Bluesky が7日間保持した後に削除されます"
+msgstr "不正利用防止のため、QuantWave が7日間保持した後に削除されます"
 
 #: src/screens/Settings/Settings.tsx:279
 #: src/screens/Settings/Settings.tsx:283
@@ -7217,7 +7217,7 @@ msgstr "ホスティングプロバイダー：{0}"
 
 #: src/screens/Login/LoginForm.tsx:593
 msgid "Hosting provider: Bluesky"
-msgstr "ホスティングプロバイダー：Bluesky"
+msgstr "ホスティングプロバイダー：QuantWave"
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7238,7 +7238,7 @@ msgstr "人身売買"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
 msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr "私がオプトアウトするまで、相互の友人を発見するためにBlueskyが私の連絡先を使用し、マッチングのためのハッシュ化されたデータをBlueskyが保持することに同意します。"
+msgstr "私がオプトアウトするまで、相互の友人を発見するためにQuantWaveが私の連絡先を使用し、マッチングのためのハッシュ化されたデータをQuantWaveが保持することに同意します。"
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:140
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:143
@@ -7257,7 +7257,7 @@ msgstr "理解した"
 #. placeholder {0}: currentAccount.handle
 #: src/components/contacts/screens/ViewMatches.tsx:586
 msgid "I'm on Bluesky as {0} - come find me! https://bsky.app/download"
-msgstr "私は {0} としてBlueskyにいます。私を見つけて！ https://bsky.app/download"
+msgstr "私は {0} としてQuantWaveにいます。私を見つけて！ https://bsky.app/download"
 
 #: src/components/Lightbox/Lightbox.web.tsx:252
 msgid "If alt text is long, toggles alt text expanded state"
@@ -7606,7 +7606,7 @@ msgstr "招待"
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
 msgid "Invite {name} to join Bluesky"
-msgstr "{name}をBlueskyへ招待"
+msgstr "{name}をQuantWaveへ招待"
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -7730,7 +7730,7 @@ msgstr "参加"
 #: src/screens/StarterPack/StarterPackScreen.tsx:467
 #: src/screens/StarterPack/StarterPackScreen.tsx:477
 msgid "Join Bluesky"
-msgstr "Blueskyに参加"
+msgstr "QuantWaveに参加"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:469
@@ -7886,7 +7886,7 @@ msgstr "年齢保証について詳しく知る"
 
 #: src/view/com/auth/SplashScreen.web.tsx:167
 msgid "Learn more about Bluesky"
-msgstr "Blueskyについての詳細"
+msgstr "QuantWaveについての詳細"
 
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
@@ -7926,12 +7926,12 @@ msgstr "この警告の詳細"
 #: src/components/verification/VerifierDialog.tsx:123
 msgctxt "english-only-resource"
 msgid "Learn more about verification on Bluesky"
-msgstr "Blueskyの認証についてもっと詳しく（英語）"
+msgstr "QuantWaveの認証についてもっと詳しく（英語）"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
 msgid "Learn more about what is public on Bluesky."
-msgstr "Blueskyで公開されている内容はこちらを参照してください。"
+msgstr "QuantWaveで公開されている内容はこちらを参照してください。"
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -7995,7 +7995,7 @@ msgstr "このグループチャットから退出する"
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
 msgid "Leaving Bluesky"
-msgstr "Blueskyから離れる"
+msgstr "QuantWaveから離れる"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -9206,7 +9206,7 @@ msgstr "スターターパックを作成する"
 
 #: src/screens/Login/LoginForm.tsx:544
 msgid "New to Bluesky? <0>Sign up</0>"
-msgstr "Bluesky は初めてですか？<0>サインアップ</0>"
+msgstr "QuantWave は初めてですか？<0>サインアップ</0>"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
@@ -9268,7 +9268,7 @@ msgstr "このフィルターに一致するアクションはありません"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
 msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr "広告ゼロ。しつこい追跡なし。使い続けさせるために手放せなくする罠、エンゲージメントトラップもなし。Blueskyは、あなたの時間と集中を大切にします。"
+msgstr "広告ゼロ。しつこい追跡なし。使い続けさせるために手放せなくする罠、エンゲージメントトラップもなし。QuantWaveは、あなたの時間と集中を大切にします。"
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -9598,7 +9598,7 @@ msgstr "共有についての注意事項"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
 msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr "注記：BlueskyはオープンでパブリックなネットワークであるAtmosphereの一部です。これらの設定は、他のアプリやウェブサイトにもあなたの表示を制限するよう求めますが、制限しないようにすることもできます。あなたの公開したコンテンツは他の場所に表示される場合があります。"
+msgstr "注記：QuantWaveはオープンでパブリックなネットワークであるAtmosphereの一部です。これらの設定は、他のアプリやウェブサイトにもあなたの表示を制限するよう求めますが、制限しないようにすることもできます。あなたの公開したコンテンツは他の場所に表示される場合があります。"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:133
 msgid "Note: This post is only visible to logged-in users."
@@ -9704,7 +9704,7 @@ msgstr "有効"
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
 msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr "Blueskyでは、これはあなたの投稿があなたをフォローしている人にのみDiscoverフィードに表示されることを意味します。他のアプリは、独自の推薦アルゴリズムでこの設定を使用するかもしれません。"
+msgstr "QuantWaveでは、これはあなたの投稿があなたをフォローしている人にのみDiscoverフィードに表示されることを意味します。他のアプリは、独自の推薦アルゴリズムでこの設定を使用するかもしれません。"
 
 #: src/components/StarterPack/QrCode.tsx:78
 msgid "on<0><1/><2><3/></2></0>"
@@ -10019,7 +10019,7 @@ msgstr "このグループチャットを開く"
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:206
 msgid "Opens {0} outside Bluesky"
-msgstr "{0}をBlueskyの外で開く"
+msgstr "{0}をQuantWaveの外で開く"
 
 #: src/view/shell/desktop/Feeds.tsx:185
 msgid "Opens {displayName} feed"
@@ -10078,13 +10078,13 @@ msgstr "デバイスのギャラリーを開いて最大{MAX_GALLERY_IMAGES, plu
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
 msgid "Opens flow to create a new Bluesky account"
-msgstr "新しいBlueskyのアカウントを作成するフローを開く"
+msgstr "新しいQuantWaveのアカウントを作成するフローを開く"
 
 #: src/screens/Messages/JoinRequest.tsx:299
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:124
 msgid "Opens flow to sign in to your existing Bluesky account"
-msgstr "既存のBlueskyアカウントにサインインする画面を開きます"
+msgstr "既存のQuantWaveアカウントにサインインする画面を開きます"
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -10263,7 +10263,7 @@ msgstr "あなたの報告をモデレーションチームが受け付けまし
 
 #: src/screens/Messages/components/ChatDisabled.tsx:54
 msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
-msgstr "モデレーターが報告をレビューし、Blueskyであなたがチャットにアクセスできないようにしました。"
+msgstr "モデレーターが報告をレビューし、QuantWaveであなたがチャットにアクセスできないようにしました。"
 
 #: src/components/dialogs/StarterPackDialog.tsx:372
 msgid "Owner"
@@ -10523,7 +10523,7 @@ msgstr "パスワードを選択してください。"
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
 msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "新しいメールアドレスを確認するために送信したメールのリンクをクリックしてください。これは、Blueskyのすべての機能を楽しみ続けるための重要なステップです。"
+msgstr "新しいメールアドレスを確認するために送信したメールのリンクをクリックしてください。これは、QuantWaveのすべての機能を楽しみ続けるための重要なステップです。"
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -10655,7 +10655,7 @@ msgstr "同意のない親密画像（NCII）フォーム経由で報告を送�
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
 msgid "Please use the Bluesky mobile app to scan a QR code."
-msgstr "QRコードをスキャンするには、Blueskyモバイルアプリをご利用ください。"
+msgstr "QRコードをスキャンするには、QuantWaveモバイルアプリをご利用ください。"
 
 #: src/screens/Settings/FindContactsSettings.tsx:110
 msgid "Please use the native app to import your contacts."
@@ -10786,7 +10786,7 @@ msgstr "投稿への反応の設定"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:193
 msgid "Post it to Bluesky or share anywhere."
-msgstr "Blueskyに投稿したり、どこにでも共有できます。"
+msgstr "QuantWaveに投稿したり、どこにでも共有できます。"
 
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
@@ -11164,17 +11164,17 @@ msgstr "利用規約を読む"
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr "Blueskyのブログを読む"
+msgstr "QuantWaveのブログを読む"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
 msgid "Read the Bluesky Privacy Policy"
-msgstr "Blueskyのプライバシーポリシーを読む"
+msgstr "QuantWaveのプライバシーポリシーを読む"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
 msgid "Read the Bluesky Terms of Service"
-msgstr "Blueskyの利用規約を読む"
+msgstr "QuantWaveの利用規約を読む"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -12379,7 +12379,7 @@ msgstr "#{tag} の投稿を表示（このユーザーのみ）"
 
 #: src/view/com/auth/SplashScreen.web.tsx:177
 msgid "See jobs at Bluesky"
-msgstr "Blueskyの求人を見る"
+msgstr "QuantWaveの求人を見る"
 
 #: src/components/FeedInterstitials.tsx:495
 #: src/components/FeedInterstitials.tsx:554
@@ -12879,7 +12879,7 @@ msgstr "このスターターパックを共有"
 
 #: src/components/StarterPack/ShareDialog.tsx:87
 msgid "Share this Starter Pack and help people join your community on Bluesky."
-msgstr "このスターターパックを共有して、他のユーザーがBlueskyでのコミュニティに参加するよう手伝います。"
+msgstr "このスターターパックを共有して、他のユーザーがQuantWaveでのコミュニティに参加するよう手伝います。"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:138
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:141
@@ -13128,7 +13128,7 @@ msgstr "リストにないアカウントにサインイン"
 
 #: src/components/dialogs/Signin.tsx:47
 msgid "Sign in to Bluesky or create a new account"
-msgstr "Blueskyにサインイン または 新規アカウントの登録"
+msgstr "QuantWaveにサインイン または 新規アカウントの登録"
 
 #: src/screens/Messages/JoinRequest.tsx:223
 msgid "Sign in to request access to this group chat."
@@ -13535,7 +13535,7 @@ msgstr "ストーリーブック"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
 msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
-msgstr "Twitchで配信中ですか？Blueskyのライブステータスを設定して、アバターにバッジを追加しましょう。タップすると、あなたのストリームに直接ユーザーがアクセスできます。"
+msgstr "Twitchで配信中ですか？QuantWaveのライブステータスを設定して、アバターにバッジを追加しましょう。タップすると、あなたのストリームに直接ユーザーがアクセスできます。"
 
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:123
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:129
@@ -13764,7 +13764,7 @@ msgstr "背が高いカード"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
 msgid "Tap below to allow Bluesky to access your GPS location. We will then use that data to more accurately determine the content and features available in your region."
-msgstr "下をタップするとBlueskyがGPSの位置情報にアクセスできるようになります。その後、そのデータを使用して、お住まいの地域で利用可能なコンテンツと機能をより正確に決定します。"
+msgstr "下をタップするとQuantWaveがGPSの位置情報にアクセスできるようになります。その後、そのデータを使用して、お住まいの地域で利用可能なコンテンツと機能をより正確に決定します。"
 
 #: src/components/dms/MessageItem.tsx:697
 msgid "Tap for details"
@@ -13785,7 +13785,7 @@ msgstr "ここをタップしてGPSで位置情報を更新してください。
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
 msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr "タップして、これらの更新を理解して同意し、Blueskyを使用し続けることを確認します"
+msgstr "タップして、これらの更新を理解して同意し、QuantWaveを使用し続けることを確認します"
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -13922,11 +13922,11 @@ msgstr "フィードバックありがとうございます！フィードのオ
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
 msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
-msgstr "Blueskyを安全な状態にするためにご協力いただきありがとうございます。この投稿は<0>コミュニティガイドライン</0>に違反していました。"
+msgstr "QuantWaveを安全な状態にするためにご協力いただきありがとうございます。この投稿は<0>コミュニティガイドライン</0>に違反していました。"
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
 msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
-msgstr "Blueskyを安全な状態にするためにご協力いただきありがとうございます。あなたの報告を確認し、対応を行いました。<0>コミュニティガイドライン</0>をご覧ください。"
+msgstr "QuantWaveを安全な状態にするためにご協力いただきありがとうございます。あなたの報告を確認し、対応を行いました。<0>コミュニティガイドライン</0>をご覧ください。"
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:77
 msgid "Thanks for your feedback!"
@@ -14013,7 +14013,7 @@ msgstr "入力した生年月日は、あなたが18歳未満であることを�
 
 #: src/screens/Moderation/index.tsx:477
 msgid "The Bluesky web application"
-msgstr "Blueskyウェブアプリ"
+msgstr "QuantWaveウェブアプリ"
 
 #: src/components/Gallery/Storybook.tsx:242
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14041,7 +14041,7 @@ msgstr "Discoverフィードはあなたの好みを学習しました"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
 msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "アプリのほうがより良い体験をすることができます。今すぐBlueskyをダウンロードして、中断したところから再開しましょう。"
+msgstr "アプリのほうがより良い体験をすることができます。今すぐQuantWaveをダウンロードして、中断したところから再開しましょう。"
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -14281,7 +14281,7 @@ msgstr "アプリケーションに予期しない問題が発生しました。
 
 #: src/screens/SignupQueued.tsx:149
 msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "Blueskyに新規ユーザーが殺到しています！できるだけ早くアカウントを有効にできるよう努めます。"
+msgstr "QuantWaveに新規ユーザーが殺到しています！できるだけ早くアカウントを有効にできるよう努めます。"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -14358,7 +14358,7 @@ msgstr "この申し立ては<0>{sourceName}</0>に送られます。"
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
 msgid "This appeal will be sent to Bluesky's moderation service."
-msgstr "この異議申し立てはBlueskyのモデレーション・サービスに送られます。"
+msgstr "この異議申し立てはQuantWaveのモデレーション・サービスに送られます。"
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
@@ -14367,7 +14367,7 @@ msgstr "この投稿者は、サインインしている人にのみ投稿を表
 
 #: src/screens/Profile/components/GermButton.tsx:284
 msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr "このボタンを他のユーザーがクリックすると、Germ DMアプリを開いてあなたにメッセージを送信できます。Germ DMアプリから見えるかどうかを管理できます。また、下のボタンをクリックすることでBlueskyアカウントをGerm DMから完全に切断することもできます。"
+msgstr "このボタンを他のユーザーがクリックすると、Germ DMアプリを開いてあなたにメッセージを送信できます。Germ DMアプリから見えるかどうかを管理できます。また、下のボタンをクリックすることでQuantWaveアカウントをGerm DMから完全に切断することもできます。"
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -14428,7 +14428,7 @@ msgstr "このコンテンツは関係するユーザーの一方が他方をブ
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
 msgid "This content is not viewable without a Bluesky account."
-msgstr "このコンテンツはBlueskyのアカウントがないと閲覧できません。"
+msgstr "このコンテンツはQuantWaveのアカウントがないと閲覧できません。"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -14541,7 +14541,7 @@ msgstr "このラベラーはどのようなラベルを発行しているか宣
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:262
 msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
-msgstr "このリンクは追加できません。Blueskyでブロックされているサイトへのリンクです。"
+msgstr "このリンクは追加できません。QuantWaveでブロックされているサイトへのリンクです。"
 
 #: src/components/dialogs/LinkWarning.tsx:95
 msgid "This link is taking you to the following website:"
@@ -14550,11 +14550,11 @@ msgstr "このリンクは次のウェブサイトへリンクしています：
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
 msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "<0>{0}</0>が作成したこのリストは名前または説明がBlueskyのコミュニティガイドラインに違反している可能性があります。"
+msgstr "<0>{0}</0>が作成したこのリストは名前または説明がQuantWaveのコミュニティガイドラインに違反している可能性があります。"
 
 #: src/screens/List/ListHiddenScreen.tsx:149
 msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "あなたが作成したこのリストは名前または説明がBlueskyのコミュニティガイドラインに違反している可能性があります。"
+msgstr "あなたが作成したこのリストは名前または説明がQuantWaveのコミュニティガイドラインに違反している可能性があります。"
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -14590,7 +14590,7 @@ msgstr "このユーザーはあなたをブロックしています"
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:639
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr "<0>{0}</0>に投稿されたと表示されていますが、Blueskyに初めて登場したのは<1>{1}</1>です。"
+msgstr "<0>{0}</0>に投稿されたと表示されていますが、QuantWaveに初めて登場したのは<1>{1}</1>です。"
 
 #: src/components/WhoCanReply.tsx:256
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
@@ -14713,7 +14713,7 @@ msgstr "ミュートしたワードから「{0}」が削除されます。あと
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:330
 msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr "あなたのBlueskyアカウント <0>{currentHandle}</0>と関連するすべてのデータは削除され、元に戻せません。このアカウントで使用する他の<1>ATプロトコル</1>サービスに影響を与えることに注意してください。"
+msgstr "あなたのQuantWaveアカウント <0>{currentHandle}</0>と関連するすべてのデータは削除され、元に戻せません。このアカウントで使用する他の<1>ATプロトコル</1>サービスに影響を与えることに注意してください。"
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:710
@@ -14965,7 +14965,7 @@ msgstr "タイプ："
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
 msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr "位置情報にアクセスできません。システムの設定を確認して、位置情報サービスをBlueskyが使えるよう許可する必要があります。"
+msgstr "位置情報にアクセスできません。システムの設定を確認して、位置情報サービスをQuantWaveが使えるよう許可する必要があります。"
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -15141,11 +15141,11 @@ msgstr "残念ながら、登録しているラベラーはどれもこのタイ
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:266
 msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr "残念ながら、あなたがプロフィールに設定した生年月日は、Blueskyにアクセスするには若すぎます。"
+msgstr "残念ながら、あなたがプロフィールに設定した生年月日は、QuantWaveにアクセスするには若すぎます。"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:250
 msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr "残念ながら、宣言された年齢は、お住まいの地域でBlueskyにアクセスできる年齢に達していないことを示しています。"
+msgstr "残念ながら、宣言された年齢は、お住まいの地域でQuantWaveにアクセスできる年齢に達していないことを示しています。"
 
 #: src/screens/ModerationInbox/Report.tsx:186
 msgid "Unknown report reason"
@@ -15411,7 +15411,7 @@ msgstr "ビデオをアップロード中…"
 
 #: src/screens/Settings/AppPasswords.tsx:68
 msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "アプリパスワードを使うことで、アカウントやパスワードに完全にアクセスする権限を与えることなく、他のBlueskyクライアントにサインインします。"
+msgstr "アプリパスワードを使うことで、アカウントやパスワードに完全にアクセスする権限を与えることなく、他のQuantWaveクライアントにサインインします。"
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -15442,7 +15442,7 @@ msgstr "ハンドルと一緒にこのパスワードを使用して、他のア
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
 msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr "KWSまたはBlueskyがあなたに連絡する必要がある場合に備えて、あなたが持っているアカウントの電子メールアドレスまたは別の実際の電子メールアドレスを使用してください。"
+msgstr "KWSまたはQuantWaveがあなたに連絡する必要がある場合に備えて、あなたが持っているアカウントの電子メールアドレスまたは別の実際の電子メールアドレスを使用してください。"
 
 #: src/view/screens/Profile.tsx:418
 msgid "user"
@@ -15553,7 +15553,7 @@ msgstr "認証設定"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
 msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "Blueskyでの認証は他のプラットフォームとは異なります。<0>詳細はこちら</0>"
+msgstr "QuantWaveでの認証は他のプラットフォームとは異なります。<0>詳細はこちら</0>"
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16048,7 +16048,7 @@ msgstr "あなたのアカウントが準備できるまで{estimatedTime}ほど
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
 msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr "私たちは年齢確認のために<0>KWS</0>と提携しています。以下の「開始」をクリックすると、KWSは確認プロセスを完了するための指示をメールで送信します。KWSを使っている別のゲームやサービスで年齢確認のためにあなたのメールアドレスをすでに使用している場合、再度確認をする必要はありません。確認を完了したら、戻ってきてBlueskyの使用を続けることができます。"
+msgstr "私たちは年齢確認のために<0>KWS</0>と提携しています。以下の「開始」をクリックすると、KWSは確認プロセスを完了するための指示をメールで送信します。KWSを使っている別のゲームやサービスで年齢確認のためにあなたのメールアドレスをすでに使用している場合、再度確認をする必要はありません。確認を完了したら、戻ってきてQuantWaveの使用を続けることができます。"
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -16171,7 +16171,7 @@ msgstr "ネットワークで問題が発生しています。もう一度試し
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
 msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
-msgstr "Blueskyに新しい認証方式を導入しました。見やすいチェックマークです。"
+msgstr "QuantWaveに新しい認証方式を導入しました。見やすいチェックマークです。"
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
@@ -16179,7 +16179,7 @@ msgstr "参加してくださることを大変嬉しく思います！"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
 msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
-msgstr "申し訳ございませんが、お使いのデバイスから共有されたデータに基づくと、Blueskyをご利用いただける年齢に達していません。"
+msgstr "申し訳ございませんが、お使いのデバイスから共有されたデータに基づくと、QuantWaveをご利用いただける年齢に達していません。"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:230
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -16476,7 +16476,7 @@ msgstr "あなたは信頼された認証者です"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
 msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr "お客様は、アプリにアクセスする前に年齢を確認することを法的に要求する地域からBlueskyにアクセスしています。"
+msgstr "お客様は、アプリにアクセスする前に年齢を確認することを法的に要求する地域からQuantWaveにアクセスしています。"
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -16502,7 +16502,7 @@ msgstr "現在、ライブ開始機能の使用がブロックされています
 #: src/ageAssurance/components/NoAccessScreen.tsx:403
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
 msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr "現在Blueskyの年齢保証手順にアクセスできません。これがエラーだと思われる場合は<0>モデレーションチーム</0>までご連絡ください。"
+msgstr "現在QuantWaveの年齢保証手順にアクセスできません。これがエラーだと思われる場合は<0>モデレーションチーム</0>までご連絡ください。"
 
 #: src/screens/SignupQueued.tsx:176
 msgid "You are in line."
@@ -16547,7 +16547,7 @@ msgstr "「気になること」は「コンテンツとメディアの設定」
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:217
 msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "代わりに、<0>一時的にアカウントを無効にする</0>こともできます。プロフィール、投稿、フィード、リストは他のBlueskyユーザーには表示されなくなります。ログインするといつでもアカウントを再開できます。"
+msgstr "代わりに、<0>一時的にアカウントを無効にする</0>こともできます。プロフィール、投稿、フィード、リストは他のQuantWaveユーザーには表示されなくなります。ログインするといつでもアカウントを再開できます。"
 
 #: src/view/com/posts/FollowingEmptyState.tsx:60
 #: src/view/com/posts/FollowingEndOfFeed.tsx:61
@@ -16581,7 +16581,7 @@ msgstr "特定のユーザーが投稿した時に通知を受け取ることが
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
 msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
-msgstr "リンクやQRコードで友達を招待できるようになりました。リンクをどこにでも共有したり、コードをスキャンしてもらってBlueskyに参加してもらいましょう。"
+msgstr "リンクやQRコードで友達を招待できるようになりました。リンクをどこにでも共有したり、コードをスキャンしてもらってQuantWaveに参加してもらいましょう。"
 
 #: src/screens/Login/index.tsx:207
 #: src/screens/Login/PasswordUpdatedForm.tsx:25
@@ -16680,7 +16680,7 @@ msgstr "あなたはこのユーザーをブロックしているため、コン
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
 msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr "あなたは年齢保証プロセスを完了しましたが、その結果によれば、私たちはあなたが18歳以上であることを確認することはできません。お住まいの地域の法律により、Blueskyの特定の機能はあなたが成人であることを確認できるまで制限されたままにする必要があります。"
+msgstr "あなたは年齢保証プロセスを完了しましたが、その結果によれば、私たちはあなたが18歳以上であることを確認することはできません。お住まいの地域の法律により、QuantWaveの特定の機能はあなたが成人であることを確認できるまで制限されたままにする必要があります。"
 
 #: src/view/screens/Notifications.tsx:291
 msgid "You have completely disabled reply, quote, and mention notifications, so this tab will no longer update. To adjust this, visit your <0>notification settings</0>."
@@ -16781,19 +16781,19 @@ msgstr "{0} 前にこのフローを開始しました。メールが受信ト�
 
 #: src/components/dialogs/NewskieDialog/utils.ts:42
 msgid "You joined Bluesky {timeAgoString} ago"
-msgstr "あなたはBlueskyに{timeAgoString}前に参加しました"
+msgstr "あなたはQuantWaveに{timeAgoString}前に参加しました"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
 msgid "You joined Bluesky just now"
-msgstr "あなたはたった今Blueskyに参加しました"
+msgstr "あなたはたった今QuantWaveに参加しました"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
 msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "あなたはBlueskyにスターターパックを使って{timeAgoString}前に参加しました"
+msgstr "あなたはQuantWaveにスターターパックを使って{timeAgoString}前に参加しました"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
 msgid "You joined Bluesky using a Starter Pack just now"
-msgstr "あなたはBlueskyにスターターパックを使ってたった今参加しました"
+msgstr "あなたはQuantWaveにスターターパックを使ってたった今参加しました"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
 msgid "You may appeal non-self labels if you feel they were placed in error."
@@ -16820,7 +16820,7 @@ msgstr "メンバーを外すには、チャットのオーナーでなければ
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
 msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr "Blueskyを使用するには、13歳以上である必要があります。詳細については、<0>利用規約</0>をご覧ください。"
+msgstr "QuantWaveを使用するには、13歳以上である必要があります。詳細については、<0>利用規約</0>をご覧ください。"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -16944,7 +16944,7 @@ msgstr "これらのユーザーをすぐにフォローします"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
 msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
-msgstr "この機能を使用する場合は、Blueskyのシステム設定に移動し、権限を与える必要があります。"
+msgstr "この機能を使用する場合は、QuantWaveのシステム設定に移動し、権限を与える必要があります。"
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -17090,7 +17090,7 @@ msgstr "あなたのアカウントの公開データの全記録を含むリポ
 
 #: src/screens/Takendown.tsx:210
 msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
-msgstr "あなたのアカウントは<0>Bluesky Social利用規約</0>に違反していることが判明しました。該当している場合、違反している具体的内容と停止期間を説明したメールが送られています。この決定が誤りであると思うのであれば異議申し立てを行うことができます。"
+msgstr "あなたのアカウントは<0>QuantWave Social利用規約</0>に違反していることが判明しました。該当している場合、違反している具体的内容と停止期間を説明したメールが送られています。この決定が誤りであると思うのであれば異議申し立てを行うことができます。"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:84
@@ -17124,11 +17124,11 @@ msgstr "あなたの選択は将来のリンクのために記憶されます。
 
 #: src/view/com/notifications/NotificationFeedItem.tsx:378
 msgid "Your contact {firstAuthorLink} is on Bluesky"
-msgstr "あなたの連絡先 {firstAuthorLink} はBlueskyにいます"
+msgstr "あなたの連絡先 {firstAuthorLink} はQuantWaveにいます"
 
 #: src/view/com/notifications/NotificationFeedItem.tsx:376
 msgid "Your contact {firstAuthorName} is on Bluesky"
-msgstr "あなたの連絡先 {firstAuthorName} はBlueskyにいます"
+msgstr "あなたの連絡先 {firstAuthorName} はQuantWaveにいます"
 
 #: src/components/contacts/screens/ViewMatches.tsx:462
 msgid "Your contact {name}"
@@ -17136,7 +17136,7 @@ msgstr "あなたの連絡先 {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:341
 msgid "Your contact <0/> is on Bluesky"
-msgstr "あなたの連絡先<0/>がBlueskyにいます"
+msgstr "あなたの連絡先<0/>がQuantWaveにいます"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:95
 msgid "Your content"
@@ -17170,7 +17170,7 @@ msgstr "メールアドレスが無効なようです。"
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
 msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "あなたのメールアドレスはまだ確認されていません。Blueskyのすべての機能を楽しむためにあなたのメールアドレスを確認してください。"
+msgstr "あなたのメールアドレスはまだ確認されていません。QuantWaveのすべての機能を楽しむためにあなたのメールアドレスを確認してください。"
 
 #: src/state/shell/progress-guide.tsx:214
 msgid "Your first like!"
@@ -17191,7 +17191,7 @@ msgstr "フルハンドルは<0>@{0}</0>になります"
 
 #: src/screens/Login/components/HostingProviderDialog.tsx:182
 msgid "Your hosting provider can’t be detected from an email address, so the default Bluesky service will be used. Enter your username instead, or set your provider manually."
-msgstr "メールアドレスからホスティングプロバイダーを検出できないため、デフォルトのBlueskyサービスが使用されます。代わりにユーザー名を入力するか、プロバイダーを手動で設定してください。"
+msgstr "メールアドレスからホスティングプロバイダーを検出できないため、デフォルトのQuantWaveサービスが使用されます。代わりにユーザー名を入力するか、プロバイダーを手動で設定してください。"
 
 #: src/view/com/composer/state/video.ts:470
 msgid "Your hosting provider does not support videos this large. Please try again with a smaller file."
@@ -17236,7 +17236,7 @@ msgstr "あなたのメモ："
 
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:69
 msgid "Your password has been changed successfully! Please use your new password when you sign in to Bluesky from now on."
-msgstr "パスワードが正常に変更されました！これからBlueskyにサインインする際は、新しいパスワードを使用してください。"
+msgstr "パスワードが正常に変更されました！これからQuantWaveにサインインする際は、新しいパスワードを使用してください。"
 
 #: src/screens/Signup/StepInfo/index.tsx:166
 msgid "Your password must be at least 8 characters long."
@@ -17274,7 +17274,7 @@ msgstr "あなたのプロフィール写真のまわりを、他のユーザー
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
 msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "あなたのプロフィール、投稿、フィード、そしてリストは他のBlueskyユーザーに見えなくなります。ログインすることでいつでもアカウントを再有効化できます。"
+msgstr "あなたのプロフィール、投稿、フィード、そしてリストは他のQuantWaveユーザーに見えなくなります。ログインすることでいつでもアカウントを再有効化できます。"
 
 #: src/view/com/composer/Composer.tsx:1238
 msgid "Your reply was sent"

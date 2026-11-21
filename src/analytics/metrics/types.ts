@@ -205,6 +205,11 @@ export type Events = {
       | 'saved'
       | 'settings'
       | 'menu'
+      | 'quanty'
+      | 'articles'
+      | 'studio'
+      | 'spaces'
+      | 'pro'
     surface: 'bottomBar' | 'drawer' | 'drawerHeader' | 'topBar' | 'leftNav'
   }
   'deepLink:referrerReceived': {

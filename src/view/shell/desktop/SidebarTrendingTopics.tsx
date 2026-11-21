@@ -13,7 +13,6 @@ import {useTrendingConfig} from '#/state/service-config'
 import {atoms as a, useTheme} from '#/alf'
 import {Button, ButtonIcon} from '#/components/Button'
 import {DotGrid3x1_Stroke2_Corner0_Rounded as EllipsisIcon} from '#/components/icons/DotGrid'
-import {Trending3_Stroke2_Corner1_Rounded as TrendingIcon} from '#/components/icons/Trending'
 import {Link} from '#/components/Link'
 import * as Prompt from '#/components/Prompt'
 import {
@@ -35,11 +34,6 @@ function Inner() {
   const {t: l} = useLingui()
   const ax = useAnalytics()
 
-  const exploreTopicCount = ax.features.getValue(
-    ax.features.TrendingExploreTopicsCountValue,
-    DEFAULT_LIMIT,
-  )
-
   const trendingPrompt = Prompt.usePromptControl()
   const {setTrendingDisabled} = useTrendingSettingsApi()
   const {
@@ -56,35 +50,33 @@ function Inner() {
     setTrendingDisabled(true)
   }
 
+  const rowHoverBg =
+    t.scheme === 'dark'
+      ? 'rgba(255, 255, 255, 0.03)'
+      : 'rgba(15, 20, 25, 0.03)'
+
   return error || noTopics ? null : (
     <>
       <View
-        style={[a.p_lg, a.rounded_md, a.border, t.atoms.border_contrast_low]}>
-        <View style={[a.flex_row, a.align_center, a.gap_xs, a.pb_md]}>
-          <TrendingIcon width={16} height={16} fill={t.atoms.text.color} />
-          <Text style={[a.flex_1, a.text_md, a.font_semi_bold]}>
-            <Trans>Trending</Trans>
+        style={[
+          t.atoms.bg_contrast_25,
+          a.rounded_lg,
+          a.border,
+          t.atoms.border_contrast_low,
+          a.overflow_hidden,
+        ]}>
+        <View
+          style={[
+            a.flex_row,
+            a.align_center,
+            a.justify_between,
+            a.px_lg,
+            a.pt_md,
+            a.pb_sm,
+          ]}>
+          <Text style={[a.flex_1, a.text_xl, a.font_bold, t.atoms.text]}>
+            What&apos;s happening
           </Text>
-          {exploreTopicCount > DEFAULT_LIMIT ? (
-            <Link label={l`See more trending topics`} to="/search">
-              {({hovered, pressed}) => (
-                <Text
-                  style={[
-                    a.text_sm,
-                    a.font_medium,
-                    {
-                      color:
-                        hovered || pressed
-                          ? t.palette.contrast_800
-                          : t.palette.contrast_500,
-                    },
-                  ]}
-                  numberOfLines={1}>
-                  <Trans>See more</Trans>
-                </Text>
-              )}
-            </Link>
-          ) : null}
           <Button
             variant="ghost"
             size="tiny"
@@ -97,25 +89,24 @@ function Inner() {
           </Button>
         </View>
 
-        <View style={[a.gap_xs]}>
+        <View>
           {isLoading ? (
             Array(DEFAULT_LIMIT)
               .fill(0)
               .map((_n, i) => (
-                <View key={i} style={[a.flex_row, a.align_center, a.gap_sm]}>
-                  <Text
-                    style={[
-                      a.text_sm,
-                      t.atoms.text_contrast_low,
-                      {minWidth: 16},
-                    ]}>
-                    {i + 1}.
-                  </Text>
+                <View key={i} style={[a.px_lg, a.py_sm, a.gap_xs]}>
                   <View
                     style={[
                       a.rounded_xs,
                       t.atoms.bg_contrast_50,
-                      {height: 14, width: i % 2 === 0 ? 80 : 100},
+                      {height: 11, width: 72},
+                    ]}
+                  />
+                  <View
+                    style={[
+                      a.rounded_xs,
+                      t.atoms.bg_contrast_50,
+                      {height: 15, width: i % 2 === 0 ? 140 : 170},
                     ]}
                   />
                 </View>
@@ -131,6 +122,8 @@ function Inner() {
                     metricContext="sidebar"
                     rank={rank}
                     recId={trending.recId}
+                    style={[a.w_full, a.px_lg, a.py_sm, a.justify_start]}
+                    hoverStyle={{backgroundColor: rowHoverBg}}
                     onPress={() => {
                       ax.metric('trendingTopic:click', {
                         context: 'sidebar',
@@ -139,36 +132,48 @@ function Inner() {
                         recId: trending.recId,
                       })
                     }}>
-                    {({hovered}) => (
-                      <View style={[a.flex_1, a.flex_row, a.gap_xs]}>
-                        <Text
-                          style={[
-                            a.text_sm,
-                            a.leading_snug,
-                            t.atoms.text_contrast_low,
-                            {minWidth: 16},
-                          ]}>
-                          {rank}.
-                        </Text>
-                        <Text
-                          style={[
-                            a.flex_1,
-                            a.text_sm,
-                            a.leading_snug,
-                            hovered
-                              ? [t.atoms.text, a.underline]
-                              : t.atoms.text_contrast_medium,
-                          ]}>
-                          {topic.displayName ?? topic.topic}
-                        </Text>
-                      </View>
-                    )}
+                    <View style={[a.flex_1, a.gap_2xs]}>
+                      <Text
+                        style={[
+                          a.text_xs,
+                          a.leading_snug,
+                          t.atoms.text_contrast_low,
+                        ]}>
+                        {rank} · Trending
+                      </Text>
+                      <Text
+                        style={[
+                          a.text_md,
+                          a.font_bold,
+                          a.leading_snug,
+                          t.atoms.text,
+                        ]}
+                        numberOfLines={2}>
+                        {topic.displayName ?? topic.topic}
+                      </Text>
+                    </View>
                   </TrendingTopicLink>
                 )
               })}
             </>
           )}
         </View>
+
+        <Link
+          label={l`See more trending topics`}
+          to="/search"
+          style={[a.w_full, a.px_lg, a.py_md, a.justify_start]}
+          hoverStyle={{backgroundColor: rowHoverBg}}>
+          <Text
+            style={[
+              a.text_md,
+              a.font_normal,
+              {color: t.palette.primary_500},
+            ]}
+            numberOfLines={1}>
+            <Trans>See more</Trans>
+          </Text>
+        </Link>
       </View>
       <TrendingTopicsPrompt
         control={trendingPrompt}

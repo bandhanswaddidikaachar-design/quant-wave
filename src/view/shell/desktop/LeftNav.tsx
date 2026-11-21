@@ -36,12 +36,18 @@ import {useUnreadMessageCount} from '#/state/queries/messages/list-conversations
 import {useModerationInboxUnreadCountQuery} from '#/state/queries/moderation-inbox'
 import {useUnreadNotifications} from '#/state/queries/notifications/unread'
 import {useProfilesQuery} from '#/state/queries/profile'
-import {type SessionAccount, useSession, useSessionApi} from '#/state/session'
+import {
+  type SessionAccount,
+  useRequireAuth,
+  useSession,
+  useSessionApi,
+} from '#/state/session'
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {useCloseAllActiveElements} from '#/state/util'
 import {LoadingPlaceholder} from '#/view/com/util/LoadingPlaceholder'
 import {PressableWithHover} from '#/view/com/util/PressableWithHover'
 import {UserAvatar} from '#/view/com/util/UserAvatar'
+import {Logo} from '#/view/icons/Logo'
 import {NavSignupCard} from '#/view/shell/NavSignupCard'
 import {
   atoms as a,
@@ -53,7 +59,7 @@ import {
   web,
 } from '#/alf'
 import {BetaTag} from '#/components/BetaTag'
-import {Button, ButtonIcon, ButtonText} from '#/components/Button'
+import {Button, ButtonText} from '#/components/Button'
 import {type DialogControlProps} from '#/components/Dialog'
 import {ArrowBoxLeft_Stroke2_Corner0_Rounded as LeaveIcon} from '#/components/icons/Arrow'
 import {
@@ -70,12 +76,8 @@ import {
 } from '#/components/icons/BulletList'
 import {type Props as SVGIconProps} from '#/components/icons/common'
 import {DotGrid3x1_Stroke2_Corner0_Rounded as EllipsisIcon} from '#/components/icons/DotGrid'
-import {Earth_Stroke2_Corner0_Rounded as EarthIcon} from '#/components/icons/Earth'
 import {EditBig_Stroke2_Corner2_Rounded as EditBigIcon} from '#/components/icons/EditBig'
-import {
-  Hashtag_Filled_Corner0_Rounded as HashtagFilledIcon,
-  Hashtag_Stroke2_Corner0_Rounded as HashtagIcon,
-} from '#/components/icons/Hashtag'
+import {Growth_Stroke2_Corner0_Rounded as GrowthIcon} from '#/components/icons/Growth'
 import {
   HomeOpen_Filled_Corner0_Rounded as HomeFilledIcon,
   HomeOpen_Stroke2_Corner0_Rounded as HomeIcon,
@@ -88,15 +90,19 @@ import {
   Message_Stroke2_Corner0_Rounded as MessageIcon,
   Message_Stroke2_Corner0_Rounded_Filled as MessageFilledIcon,
 } from '#/components/icons/Message'
+import {Newspaper_Stroke2_Corner2_Rounded as NewspaperIcon} from '#/components/icons/Newspaper'
 import {PlusLarge_Stroke2_Corner0_Rounded as PlusIcon} from '#/components/icons/Plus'
 import {
   SettingsGear2_Filled_Corner0_Rounded as SettingsFilledIcon,
   SettingsGear2_Stroke2_Corner0_Rounded as SettingsIcon,
 } from '#/components/icons/Settings'
+import {Sparkle_Stroke2_Corner0_Rounded as SparkleIcon} from '#/components/icons/Sparkle'
+import {StreamingLive_Stroke2_Corner0_Rounded as StreamingLiveIcon} from '#/components/icons/StreamingLive'
 import {
   UserCircle_Filled_Corner0_Rounded as UserCircleFilledIcon,
   UserCircle_Stroke2_Corner0_Rounded as UserCircleIcon,
 } from '#/components/icons/UserCircle'
+import {Verified_Stroke2_Corner2_Rounded as VerifiedIcon} from '#/components/icons/Verified'
 import {
   CENTER_COLUMN_OFFSET,
   CENTER_COLUMN_WIDTH,
@@ -114,8 +120,8 @@ import {type app} from '#/lexicons'
 import {router} from '#/routes'
 import {getComposeButtonLayout} from './composeButtonLayout'
 
-const LARGE_ELEMENT_SIZE = 48
-const NAV_ICON_WIDTH = 28
+const LARGE_ELEMENT_SIZE = 44
+const NAV_ICON_WIDTH = 26
 const NAV_ITEM_TO_TAB: Partial<
   Record<Events['nav:click']['item'], SidebarTab>
 > = {
@@ -133,7 +139,68 @@ const NAV_ITEM_TO_TAB: Partial<
 
 export const LEFT_NAV_STANDARD_WIDTH = 240
 export const LEFT_NAV_MINIMAL_WIDTH = 80
-const LEFT_NAV_PWI_WIDTH = 245
+
+function BrandLogoHeader({
+  minimal,
+  onNavigateTab,
+}: {
+  minimal: boolean
+  onNavigateTab?: (tab: SidebarTab) => void
+}) {
+  const t = useTheme()
+  const navigation = useNavigation<NavigationProp>()
+  const navigationState = useNavigationState(state => state)
+  const currentRouteInfo = getCurrentRoute(navigationState)
+  const isHome = isTab(currentRouteInfo.name, 'Home')
+
+  const onPress = useCallback(
+    (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) {
+        return
+      }
+      e.preventDefault?.()
+      if (onNavigateTab) {
+        onNavigateTab('Home')
+        return
+      }
+      if (isHome) {
+        emitSoftReset()
+      } else {
+        const [screen, params] = router.matchPath('/')
+        // @ts-expect-error TODO: type matchPath well enough that it can be plugged into navigation.navigate directly
+        navigation.navigate(screen, params, {pop: true})
+      }
+    },
+    [isHome, navigation, onNavigateTab],
+  )
+
+  return (
+    <View
+      style={[
+        a.pb_xs,
+        minimal ? a.align_center : [a.align_start, {paddingLeft: 4}],
+      ]}>
+      <PressableWithHover
+        style={[
+          a.align_center,
+          a.justify_center,
+          a.rounded_full,
+          a.transition_color,
+          {width: 48, height: 48},
+        ]}
+        hoverStyle={t.atoms.bg_contrast_25}
+        // @ts-expect-error the function signature differs on web -prf
+        onPress={onPress}
+        href="/"
+        dataSet={{noUnderline: 1}}
+        role="link"
+        accessibilityLabel="QuantWave Home"
+        accessibilityHint="">
+        <Logo allowVariants={false} width={32} />
+      </PressableWithHover>
+    </View>
+  )
+}
 
 function ProfileCard({minimal}: {minimal: boolean}) {
   const {currentAccount, accounts} = useSession()
@@ -157,7 +224,7 @@ function ProfileCard({minimal}: {minimal: boolean}) {
   const {isActive: live} = useActorStatus(profile)
 
   return (
-    <View style={[a.pb_md, !minimal && [a.w_full, a.align_start]]}>
+    <View style={[a.pt_lg, !minimal && [a.w_full, a.align_start]]}>
       {!isLoading && profile ? (
         <Menu.Root>
           <Menu.Trigger label={l`Switch accounts`}>
@@ -175,24 +242,17 @@ function ProfileCard({minimal}: {minimal: boolean}) {
                     a.justify_between,
                     a.align_center,
                     a.flex_row,
-                    {gap: 6},
-                    !minimal && [a.pl_lg, a.pr_md],
+                    {gap: 10, paddingVertical: 8},
+                    !minimal && [a.px_sm],
                   ]}>
                   <View
                     style={[
                       !PlatformInfo.getIsReducedMotionEnabled() && [
                         a.transition_transform,
-                        {transitionDuration: '250ms'},
-                        !active && a.transition_delay_50ms,
+                        {transitionDuration: '200ms'},
                       ],
                       a.relative,
                       a.z_10,
-                      active && {
-                        transform: [
-                          {scale: !minimal ? 2 / 3 : 0.8},
-                          {translateX: !minimal ? -22 : 0},
-                        ],
-                      },
                     ]}>
                     <UserAvatar
                       avatar={profile.avatar}
@@ -203,16 +263,7 @@ function ProfileCard({minimal}: {minimal: boolean}) {
                   </View>
                   {!minimal && (
                     <>
-                      <View
-                        style={[
-                          a.flex_1,
-                          a.transition_opacity,
-                          !active && a.transition_delay_50ms,
-                          {
-                            marginLeft: tokens.space.xl * -1,
-                            opacity: active ? 1 : 0,
-                          },
-                        ]}>
+                      <View style={[a.flex_1]}>
                         <Text
                           emoji
                           style={[a.font_bold, a.text_sm, a.leading_snug]}
@@ -233,11 +284,7 @@ function ProfileCard({minimal}: {minimal: boolean}) {
                       </View>
                       <EllipsisIcon
                         aria-hidden={true}
-                        style={[
-                          t.atoms.text_contrast_medium,
-                          a.transition_opacity,
-                          {opacity: active ? 1 : 0},
-                        ]}
+                        style={[t.atoms.text_contrast_medium]}
                         size="sm"
                       />
                     </>
@@ -255,7 +302,7 @@ function ProfileCard({minimal}: {minimal: boolean}) {
         <LoadingPlaceholder
           width={LARGE_ELEMENT_SIZE}
           height={LARGE_ELEMENT_SIZE}
-          style={[a.rounded_full, !minimal && a.ml_lg]}
+          style={[a.rounded_full, !minimal && a.ml_sm]}
         />
       )}
       <Prompt.Basic
@@ -424,6 +471,7 @@ function SwitchMenuItemAvatar({
 
 interface NavItemProps {
   beta?: boolean
+  tag?: string
   count?: string
   exactMatch?: boolean
   hasNew?: boolean
@@ -439,6 +487,7 @@ interface NavItemProps {
 }
 function NavItem({
   beta,
+  tag,
   count,
   exactMatch = false,
   hasNew,
@@ -451,7 +500,11 @@ function NavItem({
 }: NavItemProps) {
   const t = useTheme()
   const {t: l} = useLingui()
-  const accessibilityLabel = beta ? l`${label}, Beta` : label
+  const accessibilityLabel = tag
+    ? `${label}, ${tag}`
+    : beta
+      ? `${label}, Beta`
+      : label
   const ax = useAnalytics()
   const {currentAccount} = useSession()
 
@@ -509,11 +562,13 @@ function NavItem({
       style={[
         a.flex_row,
         a.align_center,
-        a.p_md,
         a.rounded_full,
-        a.gap_sm,
+        a.gap_md,
         a.outline_inset_1,
         a.transition_color,
+        minimal
+          ? {padding: 11}
+          : {paddingVertical: 10, paddingHorizontal: 14, alignSelf: 'flex-start'},
       ]}
       hoverStyle={t.atoms.bg_contrast_25}
       // @ts-expect-error the function signature differs on web -prf
@@ -529,12 +584,20 @@ function NavItem({
           a.align_center,
           a.justify_center,
           {
-            width: 24,
-            height: 24,
+            width: 26,
+            height: 26,
           },
           a.z_10,
         ]}>
-        <Icon aria-hidden={true} width={NAV_ICON_WIDTH} style={t.atoms.text} />
+        <Icon
+          aria-hidden={true}
+          width={NAV_ICON_WIDTH}
+          style={
+            navItem === 'quanty' && isSelected
+              ? {color: '#1D9BF0'}
+              : t.atoms.text
+          }
+        />
         {typeof count === 'string' && count ? (
           <View
             style={[
@@ -561,7 +624,7 @@ function NavItem({
                 {
                   top: '-10%',
                   left: count.length === 1 ? 12 : 8,
-                  backgroundColor: t.palette.primary_500,
+                  backgroundColor: '#1D9BF0',
                   color: t.palette.white,
                   lineHeight: a.text_sm.fontSize,
                   paddingHorizontal: 4,
@@ -572,28 +635,59 @@ function NavItem({
               {count}
             </Text>
           </View>
-        ) : hasNew ? (
+        ) : hasNew || (minimal && tag) ? (
           <View
             style={[
               a.absolute,
               a.rounded_full,
               a.z_20,
               {
-                backgroundColor: t.palette.primary_500,
-                width: 8,
-                height: 8,
+                backgroundColor: '#1D9BF0',
+                width: 7,
+                height: 7,
                 right: -2,
-                top: -4,
+                top: -3,
               },
             ]}
           />
         ) : null}
       </View>
       {!minimal && (
-        <View style={[a.flex_row, a.align_center, a.gap_sm]}>
-          <Text style={[a.text_xl, isSelected ? a.font_bold : a.font_normal]}>
+        <View style={[a.flex_row, a.align_center, a.gap_xs]}>
+          <Text
+            numberOfLines={1}
+            style={[
+              {fontSize: 19, lineHeight: 24},
+              isSelected ? a.font_bold : a.font_normal,
+            ]}>
             {label}
           </Text>
+          {tag && (
+            <View
+              style={[
+                a.rounded_full,
+                {
+                  backgroundColor: 'rgba(29, 155, 240, 0.16)',
+                  borderWidth: 1,
+                  borderColor: 'rgba(29, 155, 240, 0.35)',
+                  paddingHorizontal: 6,
+                  paddingVertical: 1,
+                },
+              ]}>
+              <Text
+                style={[
+                  a.font_bold,
+                  {
+                    color: '#1D9BF0',
+                    fontSize: 10,
+                    lineHeight: 14,
+                    letterSpacing: 0.4,
+                  },
+                ]}>
+                {tag}
+              </Text>
+            </View>
+          )}
           {beta && <BetaTag />}
         </View>
       )}
@@ -602,10 +696,11 @@ function NavItem({
 }
 
 function ComposeBtn({minimal}: {minimal: boolean}) {
+  const t = useTheme()
   const {currentAccount} = useSession()
+  const requireAuth = useRequireAuth()
   const {getState} = useNavigation()
   const {openComposer} = useOpenComposer()
-  const {t: l} = useLingui()
   const [isFetchingHandle, setIsFetchingHandle] = useState(false)
   const fetchHandle = useFetchHandle()
 
@@ -641,24 +736,41 @@ function ComposeBtn({minimal}: {minimal: boolean}) {
     return undefined
   }
 
-  const onPressCompose = async () =>
-    openComposer({mention: await getProfileHandle(), logContext: 'Fab'})
+  const onPressCompose = () => {
+    requireAuth(async () => {
+      openComposer({mention: await getProfileHandle(), logContext: 'Fab'})
+    })
+  }
 
   const layout = getComposeButtonLayout({minimal, isNative: IS_NATIVE})
+  const isLight = t.name === 'light'
+  const pillBg = isLight ? '#0F1419' : '#EFF3F4'
+  const pillHoverBg = isLight ? '#272C30' : '#D7DBDC'
+  const pillTextColor = isLight ? '#FFFFFF' : '#0F1419'
 
   return (
     <View style={layout.container}>
       <Button
         disabled={isFetchingHandle}
-        label={l`Compose new post`}
-        onPress={() => void onPressCompose()}
+        label="Wave"
+        onPress={onPressCompose}
         size="large"
         color="primary"
-        style={layout.button}>
-        <ButtonIcon icon={EditBigIcon} size={minimal ? 'lg' : 'sm'} />
-        {!minimal && (
-          <ButtonText>
-            <Trans context="action">New post</Trans>
+        hoverStyle={{backgroundColor: pillHoverBg}}
+        style={[layout.button, {backgroundColor: pillBg}]}>
+        {minimal ? (
+          <EditBigIcon width={22} style={{color: pillTextColor}} />
+        ) : (
+          <ButtonText
+            style={[
+              a.font_bold,
+              {
+                color: pillTextColor,
+                fontSize: 17,
+                lineHeight: 20,
+              },
+            ]}>
+            Wave
           </ButtonText>
         )}
       </Button>
@@ -673,6 +785,7 @@ export function DesktopLeftNav({
   routeName: string
   onNavigateTab?: (tab: SidebarTab) => void
 }) {
+  const t = useTheme()
   const {hasSession, currentAccount} = useSession()
   const {i18n, t: l} = useLingui()
   const ax = useAnalytics()
@@ -703,9 +816,6 @@ export function DesktopLeftNav({
         : i18n.number(moderationInboxUnreadCount)
       : undefined
   const hasHomeBadge = useHomeBadge()
-  const isAtmosphereEnabled = ax.features.enabled(
-    ax.features.AtmosphereScreenEnable,
-  )
   const insets = useSafeAreaInsets()
 
   const leftNavMinimal = isMessagesRelatedScreen || leftNavMinimalBreakpoint
@@ -716,40 +826,46 @@ export function DesktopLeftNav({
 
   const content = (
     <>
-      {hasSession ? (
-        <ProfileCard minimal={leftNavMinimal} />
-      ) : !leftNavMinimal ? (
-        <View style={[a.pt_xl]}>
-          <NavSignupCard />
-        </View>
-      ) : null}
+      <BrandLogoHeader minimal={leftNavMinimal} onNavigateTab={onNavigateTab} />
+      <NavItem
+        label="Home"
+        href="/"
+        navItem="home"
+        onNavigateTab={onNavigateTab}
+        minimal={leftNavMinimal}
+        hasNew={hasSession && hasHomeBadge && isFollowingV2HomeDotEnabled(ax)}
+        icons={{
+          inactive: HomeIcon,
+          active: HomeFilledIcon,
+        }}
+      />
+      <NavItem
+        label="Explore"
+        href="/search"
+        navItem="search"
+        onNavigateTab={onNavigateTab}
+        minimal={leftNavMinimal}
+        icons={{
+          inactive: MagnifyingGlassIcon,
+          active: MagnifyingGlassFilledIcon,
+        }}
+      />
+      <NavItem
+        label="Quanty"
+        href="/quanty"
+        navItem="quanty"
+        tag="AI"
+        onNavigateTab={onNavigateTab}
+        minimal={leftNavMinimal}
+        icons={{
+          inactive: SparkleIcon,
+          active: SparkleIcon,
+        }}
+      />
       {hasSession && (
         <>
           <NavItem
-            label={l`Home`}
-            href="/"
-            navItem="home"
-            onNavigateTab={onNavigateTab}
-            minimal={leftNavMinimal}
-            hasNew={hasHomeBadge && isFollowingV2HomeDotEnabled(ax)}
-            icons={{
-              inactive: HomeIcon,
-              active: HomeFilledIcon,
-            }}
-          />
-          <NavItem
-            label={l`Explore`}
-            href="/search"
-            navItem="search"
-            onNavigateTab={onNavigateTab}
-            minimal={leftNavMinimal}
-            icons={{
-              inactive: MagnifyingGlassIcon,
-              active: MagnifyingGlassFilledIcon,
-            }}
-          />
-          <NavItem
-            label={l`Notifications`}
+            label="Notifications"
             href="/notifications"
             navItem="notifications"
             onNavigateTab={onNavigateTab}
@@ -758,7 +874,7 @@ export function DesktopLeftNav({
             icons={{inactive: BellIcon, active: BellFilledIcon}}
           />
           <NavItem
-            label={l`Chat`}
+            label="Chat"
             href="/messages"
             navItem="chat"
             onNavigateTab={onNavigateTab}
@@ -769,39 +885,8 @@ export function DesktopLeftNav({
             hasNew={!aa.flags.chatDisabled && numUnreadMessages.hasNew}
             icons={{inactive: MessageIcon, active: MessageFilledIcon}}
           />
-          {isAtmosphereEnabled && (
-            <NavItem
-              label={l`Atmosphere`}
-              href="/atmosphere"
-              navItem="atmosphere"
-              onNavigateTab={onNavigateTab}
-              exactMatch
-              minimal={leftNavMinimal}
-              beta
-              icons={{
-                inactive: EarthIcon,
-                active: EarthIcon,
-              }}
-            />
-          )}
           <NavItem
-            label={l`Feeds`}
-            href="/feeds"
-            navItem="feeds"
-            onNavigateTab={onNavigateTab}
-            minimal={leftNavMinimal}
-            icons={{inactive: HashtagIcon, active: HashtagFilledIcon}}
-          />
-          <NavItem
-            label={l`Lists`}
-            href="/lists"
-            navItem="lists"
-            onNavigateTab={onNavigateTab}
-            minimal={leftNavMinimal}
-            icons={{inactive: ListIcon, active: ListFilledIcon}}
-          />
-          <NavItem
-            label={l({message: 'Saved', context: 'link to bookmarks screen'})}
+            label="Bookmarks"
             href="/saved"
             navItem="saved"
             onNavigateTab={onNavigateTab}
@@ -809,7 +894,51 @@ export function DesktopLeftNav({
             icons={{inactive: BookmarkIcon, active: BookmarkFilledIcon}}
           />
           <NavItem
-            label={l`Profile`}
+            label="Lists"
+            href="/lists"
+            navItem="lists"
+            onNavigateTab={onNavigateTab}
+            minimal={leftNavMinimal}
+            icons={{inactive: ListIcon, active: ListFilledIcon}}
+          />
+        </>
+      )}
+      <NavItem
+        label="Articles"
+        href="/articles"
+        navItem="articles"
+        onNavigateTab={onNavigateTab}
+        minimal={leftNavMinimal}
+        icons={{inactive: NewspaperIcon, active: NewspaperIcon}}
+      />
+      <NavItem
+        label="Spaces"
+        href="/spaces"
+        navItem="spaces"
+        onNavigateTab={onNavigateTab}
+        minimal={leftNavMinimal}
+        icons={{inactive: StreamingLiveIcon, active: StreamingLiveIcon}}
+      />
+      <NavItem
+        label="Creator Studio"
+        href="/studio"
+        navItem="studio"
+        onNavigateTab={onNavigateTab}
+        minimal={leftNavMinimal}
+        icons={{inactive: GrowthIcon, active: GrowthIcon}}
+      />
+      <NavItem
+        label="QuantWave Pro"
+        href="/premium"
+        navItem="pro"
+        onNavigateTab={onNavigateTab}
+        minimal={leftNavMinimal}
+        icons={{inactive: VerifiedIcon, active: VerifiedIcon}}
+      />
+      {hasSession && (
+        <>
+          <NavItem
+            label="Profile"
             href={makeProfileLink(currentAccount!)}
             navItem="profile"
             onNavigateTab={onNavigateTab}
@@ -817,7 +946,7 @@ export function DesktopLeftNav({
             icons={{inactive: UserCircleIcon, active: UserCircleFilledIcon}}
           />
           <NavItem
-            label={l`Settings`}
+            label="Settings"
             href="/settings"
             navItem="settings"
             onNavigateTab={onNavigateTab}
@@ -825,9 +954,22 @@ export function DesktopLeftNav({
             count={numUnreadModerationInbox}
             icons={{inactive: SettingsIcon, active: SettingsFilledIcon}}
           />
-          <ComposeBtn minimal={leftNavMinimal} />
         </>
       )}
+      <ComposeBtn minimal={leftNavMinimal} />
+      {hasSession ? (
+        <ProfileCard minimal={leftNavMinimal} />
+      ) : !leftNavMinimal ? (
+        <View
+          style={[
+            a.mt_lg,
+            a.pt_md,
+            a.border_t,
+            t.atoms.border_contrast_low,
+          ]}>
+          <NavSignupCard />
+        </View>
+      ) : null}
     </>
   )
 
@@ -838,17 +980,16 @@ export function DesktopLeftNav({
       style={[
         a.fixed,
         a.top_0,
-        web(a.p_lg),
+        web([a.px_md, a.py_md]),
         styles.leftNav,
         native(a.bottom_0),
-        !hasSession && !leftNavMinimal && {width: LEFT_NAV_PWI_WIDTH},
         leftNavMinimal && [
           {width: LEFT_NAV_MINIMAL_WIDTH},
           !IS_NATIVE && a.h_full,
           a.align_center,
           web(a.overflow_x_hidden),
         ],
-        web({maxHeight: '100vh', overflowY: 'auto', scrollbarWidth: 'thin'}),
+        web({maxHeight: '100vh', overflowY: 'auto', scrollbarWidth: 'none'}),
         {
           transform: [
             {

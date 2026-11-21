@@ -8,7 +8,7 @@
       content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover"
     />
     <link rel="preconnect" href="https://public.api.bsky.app">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='%23FF5A00'/%3E%3Cpath fill='%23FFFFFF' d='M14 36.5C18.5 23 23.2 19 26.8 19c3.4 0 5.3 4.8 7.5 11.2 1.7 4.9 3.1 7.6 5.1 7.6 2.2 0 4.3-3.8 6.4-11.3a2.6 2.6 0 1 1 5 1.4C47.9 38.6 44.4 43 39.2 43c-4.7 0-7.5-4.3-9.8-11-1.4-4-2.4-6.4-3.6-6.4-1.6 0-4.1 3.7-6.9 12.6a2.6 2.6 0 1 1-4.9-1.7Z'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='%2316181C' stroke='%232F3336' stroke-width='2'/%3E%3Cpath fill='%23E7E9EA' d='M14 36.5C18.5 23 23.2 19 26.8 19c3.4 0 5.3 4.8 7.5 11.2 1.7 4.9 3.1 7.6 5.1 7.6 2.2 0 4.3-3.8 6.4-11.3a2.6 2.6 0 1 1 5 1.4C47.9 38.6 44.4 43 39.2 43c-4.7 0-7.5-4.3-9.8-11-1.4-4-2.4-6.4-3.6-6.4-1.6 0-4.1 3.7-6.9 12.6a2.6 2.6 0 1 1-4.9-1.7Z'/%3E%3Cpath fill='%231D9BF0' fill-opacity='0.92' d='M17.5 46.5c6.2-3.4 13.8-3.4 20 0 3.7 2 7.7 2.2 11.5.5a2 2 0 1 1 1.6 3.7c-5 2.2-10.3 2-15-.5-5-2.7-11.2-2.7-16.2 0a2 2 0 1 1-1.9-3.7Z'/%3E%3C/svg%3E">
     <title>QuantWave</title>
     <meta name="description" content="QuantWave — Open real-time social network powered by ATProto and QuantOS." />
 
@@ -44,9 +44,9 @@
       }
       :root {
         color-scheme: dark;
-        --text: #FFFFFF;
+        --text: #E7E9EA;
         --background: #000000;
-        --backgroundLight: #18181B;
+        --backgroundLight: #16181C;
       }
       html,
       body,
@@ -61,27 +61,27 @@
       html.theme--light #root {
         color-scheme: light;
         background-color: #FFFFFF;
-        --text: #09090B;
+        --text: #0F1419;
         --background: #FFFFFF;
-        --backgroundLight: #E4E4E7;
+        --backgroundLight: #F7F9F9;
       }
       html.theme--dark,
       html.theme--dark body,
       html.theme--dark #root {
         color-scheme: dark;
         background-color: #000000;
-        --text: #FFFFFF;
+        --text: #E7E9EA;
         --background: #000000;
-        --backgroundLight: #18181B;
+        --backgroundLight: #16181C;
       }
       html.theme--dim,
       html.theme--dim body,
       html.theme--dim #root {
         color-scheme: dark;
-        background-color: #0E0F13;
-        --text: #FFFFFF;
-        --background: #0E0F13;
-        --backgroundLight: #1C1E26;
+        background-color: #15202B;
+        --text: #F7F9F9;
+        --background: #15202B;
+        --backgroundLight: #1E2732;
       }
       #splash {
         display: flex;
@@ -117,7 +117,7 @@
         action=""
         style="
           background-color: #000000;
-          color: #ffffff;
+          color: #E7E9EA;
           position: fixed;
           top: 0;
           left: 0;
@@ -143,11 +143,11 @@
               <button
                 type="submit"
                 style="
-                  background-color: #FF5A00;
+                  background-color: #EFF3F4;
                   border-radius: 100px;
                   border: none;
                   box-shadow: none;
-                  color: #fff;
+                  color: #0F1419;
                   cursor: pointer;
                   font-weight: bold;
                   line-height: 20px;
@@ -164,15 +164,9 @@
 
     <div id="splash">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-        <defs>
-          <linearGradient id="qw-splash" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#FF7A1A"/>
-            <stop offset="1" stop-color="#FF3D00"/>
-          </linearGradient>
-        </defs>
-        <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#qw-splash)"/>
-        <path fill="#FFFFFF" d="M14 36.5C18.5 23 23.2 19 26.8 19c3.4 0 5.3 4.8 7.5 11.2 1.7 4.9 3.1 7.6 5.1 7.6 2.2 0 4.3-3.8 6.4-11.3a2.6 2.6 0 1 1 5 1.4C47.9 38.6 44.4 43 39.2 43c-4.7 0-7.5-4.3-9.8-11-1.4-4-2.4-6.4-3.6-6.4-1.6 0-4.1 3.7-6.9 12.6a2.6 2.6 0 1 1-4.9-1.7Z"/>
-        <path fill="#FFFFFF" fill-opacity="0.45" d="M17.5 46.5c6.2-3.4 13.8-3.4 20 0 3.7 2 7.7 2.2 11.5.5a2 2 0 1 1 1.6 3.7c-5 2.2-10.3 2-15-.5-5-2.7-11.2-2.7-16.2 0a2 2 0 1 1-1.9-3.7Z"/>
+        <rect x="2" y="2" width="60" height="60" rx="16" fill="#16181C" stroke="#2F3336" stroke-width="2"/>
+        <path fill="#E7E9EA" d="M14 36.5C18.5 23 23.2 19 26.8 19c3.4 0 5.3 4.8 7.5 11.2 1.7 4.9 3.1 7.6 5.1 7.6 2.2 0 4.3-3.8 6.4-11.3a2.6 2.6 0 1 1 5 1.4C47.9 38.6 44.4 43 39.2 43c-4.7 0-7.5-4.3-9.8-11-1.4-4-2.4-6.4-3.6-6.4-1.6 0-4.1 3.7-6.9 12.6a2.6 2.6 0 1 1-4.9-1.7Z"/>
+        <path fill="#1D9BF0" fill-opacity="0.92" d="M17.5 46.5c6.2-3.4 13.8-3.4 20 0 3.7 2 7.7 2.2 11.5.5a2 2 0 1 1 1.6 3.7c-5 2.2-10.3 2-15-.5-5-2.7-11.2-2.7-16.2 0a2 2 0 1 1-1.9-3.7Z"/>
       </svg>
     </div>
     <div id="root"></div>

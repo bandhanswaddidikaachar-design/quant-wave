@@ -5,12 +5,11 @@
  */
 
 import {useEffect, useRef, useState} from 'react'
-import Svg, {Path} from 'react-native-svg'
+import Svg, {Defs, LinearGradient, Path, Rect, Stop} from 'react-native-svg'
 
 import {atoms as a, flattenToCSS} from '#/alf'
 
-const size = 100
-const ratio = 57 / 64
+const size = 96
 
 export function Splash({
   isReady,
@@ -83,11 +82,37 @@ export function Splash({
           ])}>
           <Svg
             fill="none"
-            viewBox="0 0 64 57"
-            style={[a.relative, {width: size, height: size * ratio, top: -50}]}>
+            viewBox="0 0 64 64"
+            accessibilityLabel="QuantWave"
+            style={[a.relative, {width: size, height: size, top: -50}]}>
+            <Defs>
+              <LinearGradient
+                id="quantwave-splash-bg"
+                x1="0"
+                y1="0"
+                x2="1"
+                y2="1">
+                <Stop offset="0" stopColor="#16181C" stopOpacity="1" />
+                <Stop offset="1" stopColor="#000000" stopOpacity="1" />
+              </LinearGradient>
+            </Defs>
+            <Rect
+              x="2"
+              y="2"
+              width="60"
+              height="60"
+              rx="16"
+              fill="url(#quantwave-splash-bg)"
+              stroke="#2F3336"
+              strokeWidth="1.5"
+            />
             <Path
-              fill="#006AFF"
-              d="M13.873 3.805C21.21 9.332 29.103 20.537 32 26.55v15.882c0-.338-.13.044-.41.867-1.512 4.456-7.418 21.847-20.923 7.944-7.111-7.32-3.819-14.64 9.125-16.85-7.405 1.264-15.73-.825-18.014-9.015C1.12 23.022 0 8.51 0 6.55 0-3.268 8.579-.182 13.873 3.805ZM50.127 3.805C42.79 9.332 34.897 20.537 32 26.55v15.882c0-.338.13.044.41.867 1.512 4.456 7.418 21.847 20.923 7.944 7.111-7.32 3.819-14.64-9.125-16.85 7.405 1.264 15.73-.825 18.014-9.015C62.88 23.022 64 8.51 64 6.55c0-9.818-8.578-6.732-13.873-2.745Z"
+              fill="#FFFFFF"
+              d="M14 36.5C18.5 23 23.2 19 26.8 19c3.4 0 5.3 4.8 7.5 11.2 1.7 4.9 3.1 7.6 5.1 7.6 2.2 0 4.3-3.8 6.4-11.3a2.6 2.6 0 1 1 5 1.4C47.9 38.6 44.4 43 39.2 43c-4.7 0-7.5-4.3-9.8-11-1.4-4-2.4-6.4-3.6-6.4-1.6 0-4.1 3.7-6.9 12.6a2.6 2.6 0 1 1-4.9-1.7Z"
+            />
+            <Path
+              fill="#1D9BF0"
+              d="M17.5 46.5c6.2-3.4 13.8-3.4 20 0 3.7 2 7.7 2.2 11.5.5a2 2 0 1 1 1.6 3.7c-5 2.2-10.3 2-15-.5-5-2.7-11.2-2.7-16.2 0a2 2 0 1 1-1.9-3.7Z"
             />
           </Svg>
         </div>

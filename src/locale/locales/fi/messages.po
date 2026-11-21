@@ -2831,7 +2831,7 @@ msgstr ""
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:522
 msgid "Bluesky"
-msgstr "Bluesky"
+msgstr "QuantWave"
 
 #. Description of a beta feature (iPad support)
 #: src/screens/Settings/BetaFeaturesSettings.tsx:79
@@ -2840,7 +2840,7 @@ msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:652
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Bluesky ei voi vahvistaa väitetyn päivämäärän oikeellisuutta."
+msgstr "QuantWave ei voi vahvistaa väitetyn päivämäärän oikeellisuutta."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
@@ -2854,7 +2854,7 @@ msgstr ""
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
 msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "Bluesky on avoin verkosto, jossa voit valita hostauspalveluntarjoajasi. Jos olet kehittäjä, voit hostata omaa palvelintasi."
+msgstr "QuantWave on avoin verkosto, jossa voit valita hostauspalveluntarjoajasi. Jos olet kehittäjä, voit hostata omaa palvelintasi."
 
 #: src/components/dialogs/ServerInput.tsx:162
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
@@ -2862,7 +2862,7 @@ msgstr ""
 
 #: src/components/ProgressGuide/List.tsx:115
 msgid "Bluesky is better with friends!"
-msgstr "Bluesky on parempi kavereiden kanssa!"
+msgstr "QuantWave on parempi kavereiden kanssa!"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
 msgid "Bluesky is more fun with friends"
@@ -2899,7 +2899,7 @@ msgstr ""
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
 msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Bluesky valitsee joukon suositeltuja tilejä verkostosi käyttäjistä."
+msgstr "QuantWave valitsee joukon suositeltuja tilejä verkostosi käyttäjistä."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
 msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
@@ -2911,11 +2911,11 @@ msgstr ""
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "QuantWave+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Bluesky+-kuvakkeet"
+msgstr "QuantWave+-kuvakkeet"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -4974,7 +4974,7 @@ msgstr ""
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
 msgid "Download Bluesky"
-msgstr "Lataa Bluesky"
+msgstr "Lataa QuantWave"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -10078,13 +10078,13 @@ msgstr ""
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
 msgid "Opens flow to create a new Bluesky account"
-msgstr "Avaa vaiheet uuden Bluesky-tilin luomiseksi"
+msgstr "Avaa vaiheet uuden QuantWave-tilin luomiseksi"
 
 #: src/screens/Messages/JoinRequest.tsx:299
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:124
 msgid "Opens flow to sign in to your existing Bluesky account"
-msgstr "Avaa vaiheet olemassa olevaan Bluesky-tiliisi kirjautumiseksi"
+msgstr "Avaa vaiheet olemassa olevaan QuantWave-tiliisi kirjautumiseksi"
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -14041,7 +14041,7 @@ msgstr "Discover-syöte tietää nyt, mistä pidät"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
 msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "Kokemus on parempi sovelluksessa. Lataa Bluesky nyt, niin jatkamme siitä, mihin jäit."
+msgstr "Kokemus on parempi sovelluksessa. Lataa QuantWave nyt, niin jatkamme siitä, mihin jäit."
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -14428,7 +14428,7 @@ msgstr "Tämä sisältö ei ole saatavilla, koska toinen käyttäjistä on estä
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
 msgid "This content is not viewable without a Bluesky account."
-msgstr "Tämä sisältö ei ole nähtävissä ilman Bluesky-tiliä."
+msgstr "Tämä sisältö ei ole nähtävissä ilman QuantWave-tiliä."
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -15411,7 +15411,7 @@ msgstr "Ladataan videota palveluun…"
 
 #: src/screens/Settings/AppPasswords.tsx:68
 msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "Käytä sovellussalasanoja kirjautuaksesi muihin Bluesky-sovelluksiin antamatta niille täyttä pääsyä tiliisi tai salasanaasi."
+msgstr "Käytä sovellussalasanoja kirjautuaksesi muihin QuantWave-sovelluksiin antamatta niille täyttä pääsyä tiliisi tai salasanaasi."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"

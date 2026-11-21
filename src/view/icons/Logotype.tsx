@@ -24,7 +24,7 @@ export function Logotype({
         lineHeight: Math.round(fontSize * 1.15),
       }}>
       Quant
-      <Text style={{color: '#FF5A00'}}>Wave</Text>
+      <Text style={{color: '#1D9BF0'}}>Wave</Text>
     </Text>
   )
 }

@@ -258,7 +258,7 @@ export function TabBar({
     function getScaleX(index: number) {
       const textWidth = textLayoutsValue[index].width
       const itemWidth = layoutsValue[index].width
-      const minIndicatorWidth = 45
+      const minIndicatorWidth = 56
       const maxIndicatorWidth = itemWidth - 2 * CONTENT_PADDING
       const indicatorWidth = Math.min(
         Math.max(minIndicatorWidth, textWidth),
@@ -373,8 +373,9 @@ export function TabBar({
                   left: 0,
                   bottom: 0,
                   right: 0,
-                  borderBottomWidth: 2,
-                  borderColor: t.palette.primary_500,
+                  height: 4,
+                  borderRadius: 9999,
+                  backgroundColor: t.palette.primary_500,
                 },
               ]}
             />
@@ -461,7 +462,7 @@ function TabBarItem({
                 styles.itemText,
                 t.atoms.text,
                 a.text_md,
-                a.font_semi_bold,
+                a.font_bold,
               ]}
               onLayout={handleTextLayout}>
               {item}
@@ -518,7 +519,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     flexGrow: 1,
     paddingBottom: 10,
-    borderBottomWidth: 3,
+    borderBottomWidth: 4,
     borderBottomColor: 'transparent',
   },
   itemText: {

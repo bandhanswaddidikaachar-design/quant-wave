@@ -1287,7 +1287,7 @@ msgstr "7 napig"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:27
 msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr "A Bluesky néhány hírfolyamát ábrázoló illusztráció. Az alábbi hírfolyamok vannak megjelenítve: News, Booksky, Game Dev, Blacksky és Fountain Pens"
+msgstr "A QuantWave néhány hírfolyamát ábrázoló illusztráció. Az alábbi hírfolyamok vannak megjelenítve: News, Booksky, Game Dev, Blacksky és Fountain Pens"
 
 #: src/components/Gallery/Storybook.tsx:46
 msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
@@ -1365,7 +1365,7 @@ msgstr "Válasz egy olyan üzenetre, amely a csatlakozásod előttről származi
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
 msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr "@esb.lol bejegyzése, amelyen látszik, hogy a felhasználó épp élő adást közvetít. Az angol nyelvű bejegyzés lefordított szövege: „Üdv! Épp a Twitchen élőzöm és a Bluesky legújabb funkcióját próbálom ki!”"
+msgstr "@esb.lol bejegyzése, amelyen látszik, hogy a felhasználó épp élő adást közvetít. Az angol nyelvű bejegyzés lefordított szövege: „Üdv! Épp a Twitchen élőzöm és a QuantWave legújabb funkcióját próbálom ki!”"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1550,7 +1550,7 @@ msgstr "Fiók némítása feloldva"
 
 #: src/components/verification/VerifierDialog.tsx:101
 msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "Másokat hitelesíteni csak a <0><1/></0> recés pipával rendelkező fiókok képesek. Ezeket a megbízható hitelesítőket a Bluesky jelöli ki."
+msgstr "Másokat hitelesíteni csak a <0><1/></0> recés pipával rendelkező fiókok képesek. Ezeket a megbízható hitelesítőket a QuantWave jelöli ki."
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:46
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:51
@@ -2120,20 +2120,20 @@ msgstr "Hiba történt. {0}"
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
 msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr "Egy telefonkönyvből a Bluesky alkalmazásba áramló profilképeket ábrázoló kép"
+msgstr "Egy telefonkönyvből a QuantWave alkalmazásba áramló profilképeket ábrázoló kép"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
 msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr "Illusztráció, amely számos Bluesky-bejegyzést ábrázol megosztási-, kedvelési- és hozzászólási ikonok között"
+msgstr "Illusztráció, amely számos QuantWave-bejegyzést ábrázol megosztási-, kedvelési- és hozzászólási ikonok között"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
 msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
-msgstr "A Bluesky alkalmazás egy mobiltelefon képernyőjén, amelyből egy meghívót tartalmazó papírrepülő száll ki"
+msgstr "A QuantWave alkalmazás egy mobiltelefon képernyőjén, amelyből egy meghívót tartalmazó papírrepülő száll ki"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
 msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "A megbízható hitelesítőket a Bluesky jelöli ki, akik ezután képesek más személyeket hitelesíteni."
+msgstr "A megbízható hitelesítőket a QuantWave jelöli ki, akik ezután képesek más személyeket hitelesíteni."
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2169,7 +2169,7 @@ msgstr "Hiba történt. Próbáld újra."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
 msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "Egy kék pipával rendelkező felhasználó, az iPhone-os Bluesky alkalmazásban megjelenítve."
+msgstr "Egy kék pipával rendelkező felhasználó, az iPhone-os QuantWave alkalmazásban megjelenítve."
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
 #: src/lib/moderation/useModerationCauseDescription.ts:142
@@ -2831,7 +2831,7 @@ msgstr "bloomscrolling booksky"
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:522
 msgid "Bluesky"
-msgstr "Bluesky"
+msgstr "QuantWave"
 
 #. Description of a beta feature (iPad support)
 #: src/screens/Settings/BetaFeaturesSettings.tsx:79
@@ -2840,46 +2840,46 @@ msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:652
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "A Bluesky nem tudja megerősíteni a létrehozás dátumát."
+msgstr "A QuantWave nem tudja megerősíteni a létrehozás dátumát."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr "Klasszikus Bluesky"
+msgstr "Klasszikus QuantWave"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
 msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "A Bluesky segít felkutatni az ismerőseidet! Minden importált névjegyedből képesek vagyunk létrehozni egy titkosított kivonatot – egyfajta digitális ujjlenyomatot – majd megkeresni az adatbázisban már szereplő kivonatokat."
+msgstr "A QuantWave segít felkutatni az ismerőseidet! Minden importált névjegyedből képesek vagyunk létrehozni egy titkosított kivonatot – egyfajta digitális ujjlenyomatot – majd megkeresni az adatbázisban már szereplő kivonatokat."
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
 msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "A Bluesky egy nyílt hálózat, ahol saját szolgáltatót választhatsz. Ha fejlesztő vagy, saját kiszolgálót is üzemeltethetsz."
+msgstr "A QuantWave egy nyílt hálózat, ahol saját szolgáltatót választhatsz. Ha fejlesztő vagy, saját kiszolgálót is üzemeltethetsz."
 
 #: src/components/dialogs/ServerInput.tsx:162
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr "A Bluesky egy nyílt hálózat, ahol saját szolgáltatót választhatsz. Ha kezdő felhasználó vagy, akkor az alapértelmezett Bluesky Social lehetőséget javasoljuk."
+msgstr "A QuantWave egy nyílt hálózat, ahol saját szolgáltatót választhatsz. Ha kezdő felhasználó vagy, akkor az alapértelmezett QuantWave Social lehetőséget javasoljuk."
 
 #: src/components/ProgressGuide/List.tsx:115
 msgid "Bluesky is better with friends!"
-msgstr "A Bluesky ismerősökkel még jobb!"
+msgstr "A QuantWave ismerősökkel még jobb!"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
 msgid "Bluesky is more fun with friends"
-msgstr "A Bluesky ismerősökkel még mókásabb"
+msgstr "A QuantWave ismerősökkel még mókásabb"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
 msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "A Bluesky ismerősökkel még mókásabb! Importáld a névjegyeidet, hogy könnyebben megtalálhasd a barátaidat!"
+msgstr "A QuantWave ismerősökkel még mókásabb! Importáld a névjegyeidet, hogy könnyebben megtalálhasd a barátaidat!"
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
 msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "A Bluesky ismerősökkel még mókásabb. Szeretnél meghívni valakit? <0/>"
+msgstr "A QuantWave ismerősökkel még mókásabb. Szeretnél meghívni valakit? <0/>"
 
 #: src/screens/ModerationInbox/Notice.tsx:90
 #: src/screens/ModerationInbox/Report.tsx:74
 msgid "Bluesky Moderation Service"
-msgstr "Bluesky-moderálásiszolgáltatás"
+msgstr "QuantWave-moderálásiszolgáltatás"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:105
 msgid "Bluesky needs camera access to scan QR codes from other profiles."
@@ -2891,31 +2891,31 @@ msgstr ""
 
 #: src/screens/Takendown.tsx:213
 msgid "Bluesky Social Terms of Service"
-msgstr "A Bluesky felhasználási feltételei"
+msgstr "A QuantWave felhasználási feltételei"
 
 #: src/screens/Settings/FindContactsSettings.tsx:579
 msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "A Bluesky titkosítva tárolja a névjegyeidet. Ha törölsz egy névjegyet, akkor a Bluesky ugyancsak azonnal törli azt."
+msgstr "A QuantWave titkosítva tárolja a névjegyeidet. Ha törölsz egy névjegyet, akkor a QuantWave ugyancsak azonnal törli azt."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
 msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "A Bluesky egy javasolt felhasználócsoportot fog kijelölni a hálózatodon."
+msgstr "A QuantWave egy javasolt felhasználócsoportot fog kijelölni a hálózatodon."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
 msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr "A Bluesky nem fogja megjeleníteni a fiókod tartalmat kijelentkezett felhasználók számára és más alkalmazásokat is megkér erre, de lehetséges, hogy ezt azok nem fogják tiszteletben tartani. Ettől a fiókod nem lesz privát."
+msgstr "A QuantWave nem fogja megjeleníteni a fiókod tartalmat kijelentkezett felhasználók számára és más alkalmazásokat is megkér erre, de lehetséges, hogy ezt azok nem fogják tiszteletben tartani. Ettől a fiókod nem lesz privát."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "A Bluesky mostantól hitelesíti a jelentős és megbízható fiókokat."
+msgstr "A QuantWave mostantól hitelesíti a jelentős és megbízható fiókokat."
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "QuantWave+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Bluesky+-ikonok"
+msgstr "QuantWave+-ikonok"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -2931,7 +2931,7 @@ msgstr "Könyvek"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:214
 msgid "Breaking site rules"
-msgstr "A Bluesky szabályzatának megszegése"
+msgstr "A QuantWave szabályzatának megszegése"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:200
 msgid "Bring up to 50 friends together in one chat."
@@ -3797,7 +3797,7 @@ msgstr "Közösségi irányelvek"
 
 #: src/screens/Onboarding/StepFinished/index.tsx:335
 msgid "Complete onboarding and start using your account"
-msgstr "Regisztrációs varázsló befejezése és a Bluesky használatának megkezdése"
+msgstr "Regisztrációs varázsló befejezése és a QuantWave használatának megkezdése"
 
 #: src/screens/Signup/index.tsx:195
 msgid "Complete the challenge"
@@ -4974,7 +4974,7 @@ msgstr "Letöltés"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
 msgid "Download Bluesky"
-msgstr "A Bluesky letöltése"
+msgstr "A QuantWave letöltése"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -5020,7 +5020,7 @@ msgstr "A csatoláshoz húzd ide a képet."
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
 msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr "Helyi törvények miatt a Bluesky bizonyos funkciói jelenleg korlátozás alatt állnak, amíg be nem bizonyítod, hogy felnőtt vagy."
+msgstr "Helyi törvények miatt a QuantWave bizonyos funkciói jelenleg korlátozás alatt állnak, amíg be nem bizonyítod, hogy felnőtt vagy."
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -6205,7 +6205,7 @@ msgstr "Ismerősök felkutatása"
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:136
 msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
-msgstr "A Bluesky – a telefonszámod hitelesítése után – képes segíteni az ismerőseid felkutatásában, a készülékeden és az adatbázisunkban található névjegyek összehasonlításával. A folyamat végén Te döntheted el, hogy kiket kívánsz bejelölni. <0>További információ</0>"
+msgstr "A QuantWave – a telefonszámod hitelesítése után – képes segíteni az ismerőseid felkutatásában, a készülékeden és az adatbázisunkban található névjegyek összehasonlításával. A folyamat végén Te döntheted el, hogy kiket kívánsz bejelölni. <0>További információ</0>"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
 msgid "Find your people"
@@ -6999,7 +6999,7 @@ msgstr "Problémába ütköztél?"
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
 msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr "A visszaélések elkerülése érdekében a Bluesky 7 napig megtartja, majd törli ezeket az adatokat"
+msgstr "A visszaélések elkerülése érdekében a QuantWave 7 napig megtartja, majd törli ezeket az adatokat"
 
 #: src/screens/Settings/Settings.tsx:279
 #: src/screens/Settings/Settings.tsx:283
@@ -7217,7 +7217,7 @@ msgstr "Tárhelyszolgáltató: {0}"
 
 #: src/screens/Login/LoginForm.tsx:593
 msgid "Hosting provider: Bluesky"
-msgstr "Tárhelyszolgáltató: Bluesky"
+msgstr "Tárhelyszolgáltató: QuantWave"
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7238,7 +7238,7 @@ msgstr "Embercsempészet"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
 msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr "Beleegyezem abba, hogy a Bluesky ismerősfelkutatás céljából felhasználja a névjegyeimből előállított titkosított kivonatokat, és hogy ezeket az adatokat későbbi ismerősfelkutatásokhoz is megtartsa, amíg ezt az engedélyt vissza nem vonom."
+msgstr "Beleegyezem abba, hogy a QuantWave ismerősfelkutatás céljából felhasználja a névjegyeimből előállított titkosított kivonatokat, és hogy ezeket az adatokat későbbi ismerősfelkutatásokhoz is megtartsa, amíg ezt az engedélyt vissza nem vonom."
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:140
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:143
@@ -7931,7 +7931,7 @@ msgstr "További információ a Blueskyos hitelesítésől"
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
 msgid "Learn more about what is public on Bluesky."
-msgstr "További információ a Bluesky-tartalmak nyilvánosságáról."
+msgstr "További információ a QuantWave-tartalmak nyilvánosságáról."
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -7995,7 +7995,7 @@ msgstr "Csoportbeszélgetés elhagyása"
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
 msgid "Leaving Bluesky"
-msgstr "A Bluesky elhagyása"
+msgstr "A QuantWave elhagyása"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -9268,7 +9268,7 @@ msgstr "Nincsenek találatok erre a szűrőre"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
 msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr "Ilyen egy közösségi oldal hirdetések, magánéletsértő nyomonkövetés és visszarángatás nélkül. A Bluesky tiszteletben tartja az idődet és a figyelmedet."
+msgstr "Ilyen egy közösségi oldal hirdetések, magánéletsértő nyomonkövetés és visszarángatás nélkül. A QuantWave tiszteletben tartja az idődet és a figyelmedet."
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -9598,7 +9598,7 @@ msgstr "Korlátozott láthatóság"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
 msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr "Megjegyzés: A Bluesky az Atmosphere nyílt, nyilvános hálózatának részét képezi. Ezek a beállítások korlátozott láthatóságúnak jelölik meg a fiókod tartalmát, de más alkalmazásoktól nem tudják elvárni a tiszteletben tartását, ezáltal a nyilvános tartalmaid megjelenhetnek más felületeken."
+msgstr "Megjegyzés: A QuantWave az Atmosphere nyílt, nyilvános hálózatának részét képezi. Ezek a beállítások korlátozott láthatóságúnak jelölik meg a fiókod tartalmát, de más alkalmazásoktól nem tudják elvárni a tiszteletben tartását, ezáltal a nyilvános tartalmaid megjelenhetnek más felületeken."
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:133
 msgid "Note: This post is only visible to logged-in users."
@@ -9704,7 +9704,7 @@ msgstr "Be"
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
 msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr "A lehetőség engedélyezésével a Bluesky csak a Téged követő személyeknek fogja megjeleníteni a bejegyzéseidet a Felfedezés hírfolyamban. Lehetséges, hogy ezt a beállítást más alkalmazások is figyelembe veszik a saját algoritmusalapú ajánlórendszereikben."
+msgstr "A lehetőség engedélyezésével a QuantWave csak a Téged követő személyeknek fogja megjeleníteni a bejegyzéseidet a Felfedezés hírfolyamban. Lehetséges, hogy ezt a beállítást más alkalmazások is figyelembe veszik a saját algoritmusalapú ajánlórendszereikben."
 
 #: src/components/StarterPack/QrCode.tsx:78
 msgid "on<0><1/><2><3/></2></0>"
@@ -10019,7 +10019,7 @@ msgstr "Csoportbeszélgetés megnyitása"
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:206
 msgid "Opens {0} outside Bluesky"
-msgstr "A(z) {0} megnyitása és a Bluesky elhagyása"
+msgstr "A(z) {0} megnyitása és a QuantWave elhagyása"
 
 #: src/view/shell/desktop/Feeds.tsx:185
 msgid "Opens {displayName} feed"
@@ -10523,7 +10523,7 @@ msgstr "Válassz egy jelszót."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
 msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "Kérjük, kattints a tőlünk kapott e-mailben található hivatkozásra a címed visszaigazolásához. Ez fontos, ha továbbra is használni kívánod a Bluesky összes funkcióját."
+msgstr "Kérjük, kattints a tőlünk kapott e-mailben található hivatkozásra a címed visszaigazolásához. Ez fontos, ha továbbra is használni kívánod a QuantWave összes funkcióját."
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -10655,7 +10655,7 @@ msgstr "Ezt a jelentést a „Beleegyezés nélkül kibocsátott, intim terület
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
 msgid "Please use the Bluesky mobile app to scan a QR code."
-msgstr "A QR-kódolvasáshoz a mobiltelefonos Bluesky alkalmazás szükséges."
+msgstr "A QR-kódolvasáshoz a mobiltelefonos QuantWave alkalmazás szükséges."
 
 #: src/screens/Settings/FindContactsSettings.tsx:110
 msgid "Please use the native app to import your contacts."
@@ -11164,17 +11164,17 @@ msgstr "A felhasználási feltételek megtekintése"
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr "A Bluesky blog megnyitása (angolul)"
+msgstr "A QuantWave blog megnyitása (angolul)"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
 msgid "Read the Bluesky Privacy Policy"
-msgstr "A Bluesky adatvédelmi irányelveinek megtekintése"
+msgstr "A QuantWave adatvédelmi irányelveinek megtekintése"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
 msgid "Read the Bluesky Terms of Service"
-msgstr "A Bluesky felhasználói feltételeinek megtekintése"
+msgstr "A QuantWave felhasználói feltételeinek megtekintése"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -13128,7 +13128,7 @@ msgstr "Bejelentkezés egy másik felhasználói fiókba"
 
 #: src/components/dialogs/Signin.tsx:47
 msgid "Sign in to Bluesky or create a new account"
-msgstr "Jelentkezz be vagy hozz létre egy Bluesky-fiókot."
+msgstr "Jelentkezz be vagy hozz létre egy QuantWave-fiókot."
 
 #: src/screens/Messages/JoinRequest.tsx:223
 msgid "Sign in to request access to this group chat."
@@ -13924,11 +13924,11 @@ msgstr "Köszönjük! A hírfolyam üzemeltetője megkapta a visszajelzést."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
 msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
-msgstr "Köszönjük, hogy segítettél a Bluesky biztonságának megőrzésében! Ez a bejegyzés megszegte a <0>közösségi irányelveket</0>."
+msgstr "Köszönjük, hogy segítettél a QuantWave biztonságának megőrzésében! Ez a bejegyzés megszegte a <0>közösségi irányelveket</0>."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
 msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
-msgstr "Köszönjük, hogy segítettél a Bluesky biztonságának megőrzésében! Átvizsgáltuk a jelentést és megtettük a szükséges lépéseket. <0>A közösségi irányelvek megtekintése</0>."
+msgstr "Köszönjük, hogy segítettél a QuantWave biztonságának megőrzésében! Átvizsgáltuk a jelentést és megtettük a szükséges lépéseket. <0>A közösségi irányelvek megtekintése</0>."
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:77
 msgid "Thanks for your feedback!"
@@ -14011,11 +14011,11 @@ msgstr "A válaszlánc szerzője elrejtette ezt a választ."
 
 #: src/components/dialogs/BirthDateSettings.tsx:169
 msgid "The birthdate you've entered means you are under 18 years old. Certain content and features may be unavailable to you."
-msgstr "A megadott születési dátum szerint még nem vagy felnőttkorú. Ez azt jelenti, hogy a Bluesky bizonyos tartalmai és funkciói nem lesznek elérhetőek Számodra."
+msgstr "A megadott születési dátum szerint még nem vagy felnőttkorú. Ez azt jelenti, hogy a QuantWave bizonyos tartalmai és funkciói nem lesznek elérhetőek Számodra."
 
 #: src/screens/Moderation/index.tsx:477
 msgid "The Bluesky web application"
-msgstr "A Bluesky webalkalmazás"
+msgstr "A QuantWave webalkalmazás"
 
 #: src/components/Gallery/Storybook.tsx:242
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14360,7 +14360,7 @@ msgstr "A fellebbezés címzettje: <0>{sourceName}</0>."
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
 msgid "This appeal will be sent to Bluesky's moderation service."
-msgstr "Ez a fellebbezés a Bluesky moderálási szolgáltatásához lesz elküldve."
+msgstr "Ez a fellebbezés a QuantWave moderálási szolgáltatásához lesz elküldve."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
@@ -14369,7 +14369,7 @@ msgstr "Ez a szerző csak a bejelentkezett felhasználók számára kívánja me
 
 #: src/screens/Profile/components/GermButton.tsx:284
 msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr "Ezzel a gombbal mások megnyithatják a Germ DM-profilodat üzenetküldés céljából. Az elérhetőség láthatósága a Germ DM-alkalmazásban kezelheő. Ha szét kívánod választani a Bluesky- és Germ DM-fiókjaidat, azt az alábbi gombbal teheted meg."
+msgstr "Ezzel a gombbal mások megnyithatják a Germ DM-profilodat üzenetküldés céljából. Az elérhetőség láthatósága a Germ DM-alkalmazásban kezelheő. Ha szét kívánod választani a QuantWave- és Germ DM-fiókjaidat, azt az alábbi gombbal teheted meg."
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -14552,11 +14552,11 @@ msgstr "Ez a hivatkozás az alábbi honlapra mutat:"
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
 msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Ennek a(z) <0>{0}</0> által létrehozott listának a címe vagy leírása lehetséges, hogy megsérti a Bluesky közösségi irányelveit."
+msgstr "Ennek a(z) <0>{0}</0> által létrehozott listának a címe vagy leírása lehetséges, hogy megsérti a QuantWave közösségi irányelveit."
 
 #: src/screens/List/ListHiddenScreen.tsx:149
 msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Ennek az Általad létrehozott listának a címe vagy leírása lehetséges, hogy megsérti a Bluesky közösségi irányelveit."
+msgstr "Ennek az Általad létrehozott listának a címe vagy leírása lehetséges, hogy megsérti a QuantWave közösségi irányelveit."
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -14715,7 +14715,7 @@ msgstr "Ezzel a(z) „{0}” kifejezés el lesz távolítva az elnémított szav
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:330
 msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr "Ez véglegesen törölni fogja a(z) <0>{currentHandle}</0> Bluesky-fiókot és minden hozzá tartozó adatot. Ez a fiókot használó többi <1>AT Protokoll</1>-szolgáltatást is érinti."
+msgstr "Ez véglegesen törölni fogja a(z) <0>{currentHandle}</0> QuantWave-fiókot és minden hozzá tartozó adatot. Ez a fiókot használó többi <1>AT Protokoll</1>-szolgáltatást is érinti."
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:710
@@ -14967,7 +14967,7 @@ msgstr "Típus:"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
 msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr "Nincs hozzáférésünk a tartózkodási helyedhez. Engedélyezned kell a Bluesky helyelérését a rendszerbeállításokban."
+msgstr "Nincs hozzáférésünk a tartózkodási helyedhez. Engedélyezned kell a QuantWave helyelérését a rendszerbeállításokban."
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -15143,11 +15143,11 @@ msgstr "A feljegyzőid közül egyik sem támogatja ezt a jelentési típust."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:266
 msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr "A megadott születési dátum szerint sajnos túl fiatal vagy a Bluesky használatához."
+msgstr "A megadott születési dátum szerint sajnos túl fiatal vagy a QuantWave használatához."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:250
 msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr "A saját állításod szerint ebben a régióban sajnos még túl fiatal vagy a Bluesky használatához."
+msgstr "A saját állításod szerint ebben a régióban sajnos még túl fiatal vagy a QuantWave használatához."
 
 #: src/screens/ModerationInbox/Report.tsx:186
 msgid "Unknown report reason"
@@ -15413,7 +15413,7 @@ msgstr "Videó feltöltése folyamatban…"
 
 #: src/screens/Settings/AppPasswords.tsx:68
 msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "Egy alkalmazásjelszó használatával bármely egyéb Bluesky-kliensbe bejelentkezhetsz, anélkül hogy teljes hozzáférést biztosítanál a fiókodhoz vagy a valódi jelszavadhoz."
+msgstr "Egy alkalmazásjelszó használatával bármely egyéb QuantWave-kliensbe bejelentkezhetsz, anélkül hogy teljes hozzáférést biztosítanál a fiókodhoz vagy a valódi jelszavadhoz."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -15555,7 +15555,7 @@ msgstr "Hitelesítési beállítások"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
 msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "A Bluesky a megszokottól eltérően kezeli a hitelesítéseket. <0>További információ</0>."
+msgstr "A QuantWave a megszokottól eltérően kezeli a hitelesítéseket. <0>További információ</0>."
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16050,7 +16050,7 @@ msgstr "A fiókod elkészültéig becsült hátralévő idő: {estimatedTime}"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
 msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr "Az életkor-ellenőrzést a <0>Kids Web Services</0> segítségével végezzük. Amikor az Indítás gombra kattintasz, a KWS e-mailben osztja meg Veled a folyamat teljesítéséhez szükséges utasításokat (angol nyelven). Amennyiben ezzel az e-mail-címmel már igazoltad magadat a KWS-en keresztül, akkor nem kell ismét megtenned. A folyamat befejeztével visszatérhetsz a Bluesky böngészéséhez."
+msgstr "Az életkor-ellenőrzést a <0>Kids Web Services</0> segítségével végezzük. Amikor az Indítás gombra kattintasz, a KWS e-mailben osztja meg Veled a folyamat teljesítéséhez szükséges utasításokat (angol nyelven). Amennyiben ezzel az e-mail-címmel már igazoltad magadat a KWS-en keresztül, akkor nem kell ismét megtenned. A folyamat befejeztével visszatérhetsz a QuantWave böngészéséhez."
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -16181,7 +16181,7 @@ msgstr "Örvendünk, hogy megismerhetünk!"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
 msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
-msgstr "Sajnáljuk, de az eszközöd által átadott életkoradatok szerint még nem vagy elég idős a Bluesky használatához."
+msgstr "Sajnáljuk, de az eszközöd által átadott életkoradatok szerint még nem vagy elég idős a QuantWave használatához."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:230
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -16478,7 +16478,7 @@ msgstr "Megbítzható hitelesítő vagy"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
 msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr "A helyi törvények szerint a Bluesky haszálata előtt igazolnod kell az életkorodat."
+msgstr "A helyi törvények szerint a QuantWave haszálata előtt igazolnod kell az életkorodat."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -16682,7 +16682,7 @@ msgstr "Letiltottad ezt a felhasználót, ezért nem tekintheted meg a tartalmai
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
 msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr "Ugyan teljesítetted az életkor-igazolási folyamatot, de az eredmények alapján nem lehetünk biztosak abban, hogy valóban betöltötted-e 18. életévedet. A régiós törvények szerint emiatt a Bluesky bizonyos funkciói továbbra is korlátozva maradnak, amíg nem tudod bizonyítani felnőttlétedet."
+msgstr "Ugyan teljesítetted az életkor-igazolási folyamatot, de az eredmények alapján nem lehetünk biztosak abban, hogy valóban betöltötted-e 18. életévedet. A régiós törvények szerint emiatt a QuantWave bizonyos funkciói továbbra is korlátozva maradnak, amíg nem tudod bizonyítani felnőttlétedet."
 
 #: src/view/screens/Notifications.tsx:291
 msgid "You have completely disabled reply, quote, and mention notifications, so this tab will no longer update. To adjust this, visit your <0>notification settings</0>."
@@ -16822,7 +16822,7 @@ msgstr "Tagokat csak a csoport tulajdonosa távolíthat el."
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
 msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr "A Bluesky használatához be kell töltened a 13. életévedet. További információért olvasd el a <0>felhasználási feltételeket</0>."
+msgstr "A QuantWave használatához be kell töltened a 13. életévedet. További információért olvasd el a <0>felhasználási feltételeket</0>."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -16993,7 +16993,7 @@ msgstr "Elrejtettél egy szót vagy címkét ebben a bejegyzésben."
 
 #: src/components/contacts/screens/GetContacts.tsx:315
 msgid "You've denied access to your contacts"
-msgstr "A Bluesky jelenleg nem férhet hozzá a névjegyeidhez"
+msgstr "A QuantWave jelenleg nem férhet hozzá a névjegyeidhez"
 
 #: src/state/shell/progress-guide.tsx:235
 msgid "You've found some people to follow"
@@ -17092,7 +17092,7 @@ msgstr "A fiókod adattára, ami az összes nyilvános adatodat tartalmazza, let
 
 #: src/screens/Takendown.tsx:210
 msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
-msgstr "A fiókod megsértette a <0>Bluesky Social felhasználási feltételeit</0>. Küldtünk Számodra egy e-mailt a felfüggesztésed okáról és (adott esetben) hosszáról. Ha úgy gondolod, hogy a felfüggesztés tévedésből történt, lehetőséged van fellebbezni azt."
+msgstr "A fiókod megsértette a <0>QuantWave Social felhasználási feltételeit</0>. Küldtünk Számodra egy e-mailt a felfüggesztésed okáról és (adott esetben) hosszáról. Ha úgy gondolod, hogy a felfüggesztés tévedésből történt, lehetőséged van fellebbezni azt."
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:84
@@ -17172,7 +17172,7 @@ msgstr "Az e-mail-címed érvénytelen."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
 msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "A Bluesky teljes funkcionalitásának kihasználásához az e-mail-címed visszaigazolása szükséges."
+msgstr "A QuantWave teljes funkcionalitásának kihasználásához az e-mail-címed visszaigazolása szükséges."
 
 #: src/state/shell/progress-guide.tsx:214
 msgid "Your first like!"
@@ -17276,7 +17276,7 @@ msgstr "A saját profilképed más fiókok profilképeivel körülvéve, többr�
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
 msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "A profilod, bejegyzéseid, hírfolyamaid és listáid mostantól el vannak rejtve a többi Bluesky-felhasználó elől. A fiókod újraaktiválásához jelentkezz be."
+msgstr "A profilod, bejegyzéseid, hírfolyamaid és listáid mostantól el vannak rejtve a többi QuantWave-felhasználó elől. A fiókod újraaktiválásához jelentkezz be."
 
 #: src/view/com/composer/Composer.tsx:1238
 msgid "Your reply was sent"

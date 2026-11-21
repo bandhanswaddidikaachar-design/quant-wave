@@ -31,6 +31,7 @@ import {IS_WEB} from '#/env'
 const Context = createContext<{
   inputRef: React.RefObject<React.ComponentRef<typeof TextInput> | null> | null
   isInvalid: boolean
+  pill: boolean
   hovered: boolean
   onHoverIn: () => void
   onHoverOut: () => void
@@ -40,6 +41,7 @@ const Context = createContext<{
 }>({
   inputRef: null,
   isInvalid: false,
+  pill: false,
   hovered: false,
   onHoverIn: () => {},
   onHoverOut: () => {},
@@ -54,10 +56,15 @@ export function useTextFieldContext() {
 }
 
 export type RootProps = React.PropsWithChildren<
-  {isInvalid?: boolean} & TextStyleProp
+  {isInvalid?: boolean; pill?: boolean} & TextStyleProp
 >
 
-export function Root({children, isInvalid = false, style}: RootProps) {
+export function Root({
+  children,
+  isInvalid = false,
+  pill = false,
+  style,
+}: RootProps) {
   const inputRef = useRef<React.ComponentRef<typeof TextInput>>(null)
   const {
     state: hovered,
@@ -76,6 +83,7 @@ export function Root({children, isInvalid = false, style}: RootProps) {
       onFocus,
       onBlur,
       isInvalid,
+      pill,
     }),
     [
       inputRef,
@@ -86,6 +94,7 @@ export function Root({children, isInvalid = false, style}: RootProps) {
       onFocus,
       onBlur,
       isInvalid,
+      pill,
     ],
   )
 
@@ -285,7 +294,7 @@ export function createInput(Component: typeof TextInput) {
             a.z_10,
             a.absolute,
             a.inset_0,
-            {borderRadius: 10},
+            {borderRadius: ctx.pill ? 999 : 10},
             t.atoms.bg_contrast_50,
             {borderColor: 'transparent', borderWidth: 1},
             ctx.hovered ? chromeHover : {},

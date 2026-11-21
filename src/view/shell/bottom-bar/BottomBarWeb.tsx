@@ -43,13 +43,20 @@ import {
   Message_Stroke2_Corner0_Rounded as Message,
   Message_Stroke2_Corner0_Rounded_Filled as MessageFilled,
 } from '#/components/icons/Message'
+import {Sparkle_Stroke2_Corner0_Rounded as Sparkle} from '#/components/icons/Sparkle'
 import {Text} from '#/components/Typography'
 import {useAgeAssurance} from '#/ageAssurance'
 import {useAnalytics} from '#/analytics'
 import {isFollowingV2HomeDotEnabled} from '#/features/followingV2/eligibility'
 import {styles} from './BottomBarStyles'
 
-type NavItemValue = 'home' | 'search' | 'chat' | 'notifications' | 'profile'
+type NavItemValue =
+  | 'home'
+  | 'search'
+  | 'quanty'
+  | 'chat'
+  | 'notifications'
+  | 'profile'
 
 export function BottomBarWeb() {
   const {_} = useLingui()
@@ -79,7 +86,6 @@ export function BottomBarWeb() {
   const showCreateAccount = useCallback(() => {
     closeAllActiveElements()
     requestSwitchToAccount({requestedAccount: 'new'})
-    // setShowLoggedOut(true)
   }, [requestSwitchToAccount, closeAllActiveElements])
 
   const onLongPressProfile = useCallback(() => {
@@ -132,140 +138,176 @@ export function BottomBarWeb() {
                 )
               }}
             </NavItem>
-
-            {hasSession && (
-              <>
-                <NavItem
-                  routeName="Messages"
-                  href="/messages"
-                  navItem="chat"
-                  notificationCount={
-                    aa.flags.chatDisabled
-                      ? undefined
-                      : unreadMessageCount.numUnread
-                  }
-                  hasNew={
-                    aa.flags.chatDisabled ? false : unreadMessageCount.hasNew
-                  }>
-                  {({isActive}) => {
-                    const Icon = isActive ? MessageFilled : Message
-                    return (
-                      <Icon
-                        aria-hidden={true}
-                        width={iconWidth - 1}
-                        style={[
-                          styles.ctrlIcon,
-                          t.atoms.text,
-                          styles.messagesIcon,
-                        ]}
-                      />
-                    )
-                  }}
-                </NavItem>
-                <NavItem
-                  routeName="Notifications"
-                  href="/notifications"
-                  navItem="notifications"
-                  notificationCount={notificationCountStr}>
-                  {({isActive}) => {
-                    const Icon = isActive ? BellFilled : Bell
-                    return (
-                      <Icon
-                        aria-hidden={true}
-                        width={iconWidth}
-                        style={[styles.ctrlIcon, t.atoms.text, styles.bellIcon]}
-                      />
-                    )
-                  }}
-                </NavItem>
-                <NavItem
-                  routeName="Profile"
-                  href={
-                    currentAccount
-                      ? makeProfileLink({
-                          did: currentAccount.did,
-                          handle: currentAccount.handle,
-                        })
-                      : '/'
-                  }
-                  navItem="profile"
-                  onLongPress={onLongPressProfile}>
-                  {({isActive}) => (
-                    <View style={styles.ctrlIconSizingWrapper}>
-                      <View
-                        style={[
-                          styles.ctrlIcon,
-                          isLabeler
-                            ? styles.profileIconSquare
-                            : styles.profileIcon,
-                          isActive && [
-                            isLabeler
-                              ? styles.onProfileSquare
-                              : styles.onProfile,
-                            {borderColor: t.atoms.text.color},
-                          ],
-                        ]}>
-                        <UserAvatar
-                          avatar={profile?.avatar}
-                          size={iconWidth - 3}
-                          type={
-                            profile?.associated?.labeler ? 'labeler' : 'user'
-                          }
-                        />
-                      </View>
-                    </View>
-                  )}
-                </NavItem>
-              </>
-            )}
+            <NavItem routeName="Quanty" href="/quanty" navItem="quanty">
+              {({isActive}) => (
+                <Sparkle
+                  aria-hidden={true}
+                  width={iconWidth}
+                  style={[
+                    styles.ctrlIcon,
+                    isActive ? {color: '#1D9BF0'} : t.atoms.text,
+                  ]}
+                />
+              )}
+            </NavItem>
+            <NavItem
+              routeName="Messages"
+              href="/messages"
+              navItem="chat"
+              notificationCount={
+                aa.flags.chatDisabled
+                  ? undefined
+                  : unreadMessageCount.numUnread
+              }
+              hasNew={
+                aa.flags.chatDisabled ? false : unreadMessageCount.hasNew
+              }>
+              {({isActive}) => {
+                const Icon = isActive ? MessageFilled : Message
+                return (
+                  <Icon
+                    aria-hidden={true}
+                    width={iconWidth - 1}
+                    style={[
+                      styles.ctrlIcon,
+                      t.atoms.text,
+                      styles.messagesIcon,
+                    ]}
+                  />
+                )
+              }}
+            </NavItem>
+            <NavItem
+              routeName="Notifications"
+              href="/notifications"
+              navItem="notifications"
+              notificationCount={notificationCountStr}>
+              {({isActive}) => {
+                const Icon = isActive ? BellFilled : Bell
+                return (
+                  <Icon
+                    aria-hidden={true}
+                    width={iconWidth}
+                    style={[styles.ctrlIcon, t.atoms.text, styles.bellIcon]}
+                  />
+                )
+              }}
+            </NavItem>
+            <NavItem
+              routeName="Profile"
+              href={
+                currentAccount
+                  ? makeProfileLink({
+                      did: currentAccount.did,
+                      handle: currentAccount.handle,
+                    })
+                  : '/'
+              }
+              navItem="profile"
+              onLongPress={onLongPressProfile}>
+              {({isActive}) => (
+                <View style={styles.ctrlIconSizingWrapper}>
+                  <View
+                    style={[
+                      styles.ctrlIcon,
+                      isLabeler
+                        ? styles.profileIconSquare
+                        : styles.profileIcon,
+                      isActive && [
+                        isLabeler
+                          ? styles.onProfileSquare
+                          : styles.onProfile,
+                        {borderColor: t.atoms.text.color},
+                      ],
+                    ]}>
+                    <UserAvatar
+                      avatar={profile?.avatar}
+                      size={iconWidth - 3}
+                      type={
+                        profile?.associated?.labeler ? 'labeler' : 'user'
+                      }
+                    />
+                  </View>
+                </View>
+              )}
+            </NavItem>
           </>
         ) : (
-          <>
-            <View
-              style={[
-                a.w_full,
-                a.flex_row,
-                a.align_center,
-                a.justify_between,
-                a.gap_sm,
-                {
-                  paddingTop: 14,
-                  paddingBottom: 14,
-                  paddingLeft: 14,
-                  paddingRight: 6,
-                },
-              ]}>
-              <View style={[a.flex_row, a.align_center, a.gap_md]}>
-                <Logo allowVariants={false} width={32} />
-                <View style={{paddingTop: 4}}>
-                  <Logotype width={80} fill={t.atoms.text.color} />
-                </View>
+          <View
+            style={[
+              a.w_full,
+              a.flex_row,
+              a.align_center,
+              a.justify_between,
+              a.gap_sm,
+              {
+                paddingTop: 12,
+                paddingBottom: 12,
+                paddingLeft: 12,
+                paddingRight: 10,
+              },
+            ]}>
+            <View style={[a.flex_row, a.align_center, a.gap_sm]}>
+              <Logo allowVariants={false} width={28} />
+              <View style={{paddingTop: 3}}>
+                <Logotype width={76} fill={t.atoms.text.color} />
               </View>
-
-              <View style={[a.flex_row, a.flex_wrap, a.gap_sm]}>
-                <Button
-                  onPress={showCreateAccount}
-                  label={_(msg`Create account`)}
-                  size="small"
-                  variant="solid"
-                  color="primary">
-                  <ButtonText>
-                    <Trans>Create account</Trans>
-                  </ButtonText>
-                </Button>
-                <Button
-                  onPress={showSignIn}
-                  label={_(msg`Sign in`)}
-                  size="small"
-                  variant="solid"
-                  color="secondary">
-                  <ButtonText>
-                    <Trans>Sign in</Trans>
-                  </ButtonText>
-                </Button>
-              </View>
+              <Link
+                href="/quanty"
+                navigationAction="navigate"
+                aria-role="link"
+                aria-label="Open Quanty AI"
+                accessible={true}
+                onBeforePress={() =>
+                  ax.metric('nav:click', {
+                    item: 'quanty',
+                    surface: 'bottomBar',
+                  })
+                }
+                style={[
+                  a.flex_row,
+                  a.align_center,
+                  a.justify_center,
+                  a.rounded_full,
+                  {
+                    width: 34,
+                    height: 34,
+                    backgroundColor: 'rgba(29, 155, 240, 0.14)',
+                    borderWidth: 1,
+                    borderColor: 'rgba(29, 155, 240, 0.35)',
+                  },
+                ]}>
+                <Sparkle
+                  aria-hidden={true}
+                  width={18}
+                  style={{color: '#1D9BF0'}}
+                />
+              </Link>
             </View>
-          </>
+
+            <View style={[a.flex_row, a.flex_wrap, a.gap_xs]}>
+              <Button
+                onPress={showCreateAccount}
+                label={_(msg`Create account`)}
+                size="small"
+                variant="solid"
+                color="primary">
+                <ButtonText>
+                  <Trans>Create account</Trans>
+                </ButtonText>
+              </Button>
+              <Button
+                onPress={showSignIn}
+                label={_(msg`Sign in`)}
+                size="small"
+                variant="solid"
+                color="secondary">
+                <ButtonText>
+                  <Trans>Sign in</Trans>
+                </ButtonText>
+              </Button>
+            </View>
+          </View>
         )}
       </Animated.View>
     </>

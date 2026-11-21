@@ -977,7 +977,7 @@ msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
 msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr "Ο/Η {profileName} έγινε μέλος στο Bluesky πριν από {timeAgoString}"
+msgstr "Ο/Η {profileName} έγινε μέλος στο QuantWave πριν από {timeAgoString}"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
 msgid "{profileName} joined Bluesky just now"
@@ -1247,7 +1247,7 @@ msgstr ""
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
 msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<0>Συνδεθείτε</0><1> ή </1><2>δημιουργήστε έναν λογαριασμό</2><3> </3><4>για να αναζητήσετε ειδήσεις, αθλητικά, πολιτικά και οτιδήποτε άλλο συμβαίνει στο Bluesky.</4>"
+msgstr "<0>Συνδεθείτε</0><1> ή </1><2>δημιουργήστε έναν λογαριασμό</2><3> </3><4>για να αναζητήσετε ειδήσεις, αθλητικά, πολιτικά και οτιδήποτε άλλο συμβαίνει στο QuantWave.</4>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your location with GPS.</0>"
@@ -1287,7 +1287,7 @@ msgstr "7 ημέρες"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:27
 msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr "Μια συλλογή από δημοφιλείς ροές που μπορείτε να βρείτε στο Bluesky, συμπεριλαμβανομένου News, Booksky, Game Dev, Blacksky, και Fountain Pens"
+msgstr "Μια συλλογή από δημοφιλείς ροές που μπορείτε να βρείτε στο QuantWave, συμπεριλαμβανομένου News, Booksky, Game Dev, Blacksky, και Fountain Pens"
 
 #: src/components/Gallery/Storybook.tsx:46
 msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
@@ -1550,7 +1550,7 @@ msgstr "Άρση σίγασης λογαριασμού"
 
 #: src/components/verification/VerifierDialog.tsx:101
 msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "Λογαριασμοί με ένα μπλε κυματοειδές τικ <0><1/></0> μπορούν να επαληθεύσουν άλλους. Αυτοί οι αξιόπιστοι επαληθευτές επιλέγονται από το Bluesky."
+msgstr "Λογαριασμοί με ένα μπλε κυματοειδές τικ <0><1/></0> μπορούν να επαληθεύσουν άλλους. Αυτοί οι αξιόπιστοι επαληθευτές επιλέγονται από το QuantWave."
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:46
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:51
@@ -2202,7 +2202,7 @@ msgstr "Ανακοίνωση"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
 msgid "Announcing verification on Bluesky"
-msgstr "Ανακοινώνουμε την επαλήθευση στο Bluesky"
+msgstr "Ανακοινώνουμε την επαλήθευση στο QuantWave"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -2831,7 +2831,7 @@ msgstr ""
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:522
 msgid "Bluesky"
-msgstr "Bluesky"
+msgstr "QuantWave"
 
 #. Description of a beta feature (iPad support)
 #: src/screens/Settings/BetaFeaturesSettings.tsx:79
@@ -2840,41 +2840,41 @@ msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:652
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Το Bluesky δεν μπορεί να επιβεβαιώσει την αυθεντικότητα της ημερομηνίας που δηλώθηκε."
+msgstr "Το QuantWave δεν μπορεί να επιβεβαιώσει την αυθεντικότητα της ημερομηνίας που δηλώθηκε."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr "Bluesky Classic™"
+msgstr "QuantWave Classic™"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
 msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "Το Bluesky βοηθά τους φίλους να βρουν ο ένας τον άλλο δημιουργώντας ένα κωδικοποιημένο ψηφιακό δακτυλικό αποτύπωμα, που ονομάζεται \"hash\", και στη συνέχεια ψάχνει για την αντιστοιχία hashes."
+msgstr "Το QuantWave βοηθά τους φίλους να βρουν ο ένας τον άλλο δημιουργώντας ένα κωδικοποιημένο ψηφιακό δακτυλικό αποτύπωμα, που ονομάζεται \"hash\", και στη συνέχεια ψάχνει για την αντιστοιχία hashes."
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
 msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr "Το Bluesky είναι ένα ανοιχτό δίκτυο όπου μπορείτε να επιλέξετε τον πάροχο φιλοξενίας σας. Αν είστε προγραμματιστής, μπορείτε να φιλοξενήσετε τον δικό σας διακομιστή."
+msgstr "Το QuantWave είναι ένα ανοιχτό δίκτυο όπου μπορείτε να επιλέξετε τον πάροχο φιλοξενίας σας. Αν είστε προγραμματιστής, μπορείτε να φιλοξενήσετε τον δικό σας διακομιστή."
 
 #: src/components/dialogs/ServerInput.tsx:162
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr "Bluesky είναι ένα ανοικτό δίκτυο όπου μπορείτε να επιλέξετε το δικό σας πάροχο. Αν είστε νέοι εδώ, σας συνιστούμε να μείνετε με την προεπιλεγμένη επιλογή Bluesky Social."
+msgstr "QuantWave είναι ένα ανοικτό δίκτυο όπου μπορείτε να επιλέξετε το δικό σας πάροχο. Αν είστε νέοι εδώ, σας συνιστούμε να μείνετε με την προεπιλεγμένη επιλογή QuantWave Social."
 
 #: src/components/ProgressGuide/List.tsx:115
 msgid "Bluesky is better with friends!"
-msgstr "Το Bluesky είναι καλύτερο με φίλους!"
+msgstr "Το QuantWave είναι καλύτερο με φίλους!"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
 msgid "Bluesky is more fun with friends"
-msgstr "Το Bluesky είναι πιο διασκεδαστικό με φίλους"
+msgstr "Το QuantWave είναι πιο διασκεδαστικό με φίλους"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
 msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "Το Bluesky είναι πιο διασκεδαστικό με φίλους! Εισαγάγετε τις επαφές σας για να δείτε ποιος είναι ήδη εδώ."
+msgstr "Το QuantWave είναι πιο διασκεδαστικό με φίλους! Εισαγάγετε τις επαφές σας για να δείτε ποιος είναι ήδη εδώ."
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
 msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "Το Bluesky είναι πιο διασκεδαστικό με φίλους. Θέλετε να προσκαλέσετε κάποιους από τους δικούς σας; <0/>"
+msgstr "Το QuantWave είναι πιο διασκεδαστικό με φίλους. Θέλετε να προσκαλέσετε κάποιους από τους δικούς σας; <0/>"
 
 #: src/screens/ModerationInbox/Notice.tsx:90
 #: src/screens/ModerationInbox/Report.tsx:74
@@ -2895,11 +2895,11 @@ msgstr ""
 
 #: src/screens/Settings/FindContactsSettings.tsx:579
 msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "Το Bluesky αποθηκεύει τις επαφές σας ως κωδικοποιημένα δεδομένα. Η αφαίρεση των επαφών σας θα διαγράψει αμέσως αυτά τα δεδομένα."
+msgstr "Το QuantWave αποθηκεύει τις επαφές σας ως κωδικοποιημένα δεδομένα. Η αφαίρεση των επαφών σας θα διαγράψει αμέσως αυτά τα δεδομένα."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
 msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Το Bluesky θα επιλέξει μια σειρά από προτεινόμενους λογαριασμούς από άτομα στο δίκτυό σας."
+msgstr "Το QuantWave θα επιλέξει μια σειρά από προτεινόμενους λογαριασμούς από άτομα στο δίκτυό σας."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
 msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
@@ -2907,15 +2907,15 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "Το Bluesky θα επαληθεύσει προληπτικά τους αξιοσημείωτους και αυθεντικούς λογαριασμούς."
+msgstr "Το QuantWave θα επαληθεύσει προληπτικά τους αξιοσημείωτους και αυθεντικούς λογαριασμούς."
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr "Bluesky+"
+msgstr "QuantWave+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr "Εικονίδια Bluesky+"
+msgstr "Εικονίδια QuantWave+"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -4974,7 +4974,7 @@ msgstr ""
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
 msgid "Download Bluesky"
-msgstr "Κατεβάστε το Bluesky"
+msgstr "Κατεβάστε το QuantWave"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -7730,7 +7730,7 @@ msgstr ""
 #: src/screens/StarterPack/StarterPackScreen.tsx:467
 #: src/screens/StarterPack/StarterPackScreen.tsx:477
 msgid "Join Bluesky"
-msgstr "Εγγραφείτε στο Bluesky"
+msgstr "Εγγραφείτε στο QuantWave"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:469
@@ -7886,7 +7886,7 @@ msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:167
 msgid "Learn more about Bluesky"
-msgstr "Μάθετε περισσότερα για το Bluesky"
+msgstr "Μάθετε περισσότερα για το QuantWave"
 
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
@@ -7931,7 +7931,7 @@ msgstr ""
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
 msgid "Learn more about what is public on Bluesky."
-msgstr "Μάθετε περισσότερα για το τι είναι δημόσιο στο Bluesky."
+msgstr "Μάθετε περισσότερα για το τι είναι δημόσιο στο QuantWave."
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -7995,7 +7995,7 @@ msgstr ""
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
 msgid "Leaving Bluesky"
-msgstr "Αποχώρηση από το Bluesky"
+msgstr "Αποχώρηση από το QuantWave"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -10078,7 +10078,7 @@ msgstr ""
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
 msgid "Opens flow to create a new Bluesky account"
-msgstr "Ανοίγει τη διαδικασία για να δημιουργήσετε ένα νέο λογαριασμό Bluesky"
+msgstr "Ανοίγει τη διαδικασία για να δημιουργήσετε ένα νέο λογαριασμό QuantWave"
 
 #: src/screens/Messages/JoinRequest.tsx:299
 #: src/view/com/auth/NativeSplashScreen.tsx:170
@@ -10263,7 +10263,7 @@ msgstr ""
 
 #: src/screens/Messages/components/ChatDisabled.tsx:54
 msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
-msgstr "Οι διαχειριστές μας έχουν εξετάσει τις αναφορές και αποφάσισαν να απενεργοποιήσουν την πρόσβαση σας στις συνομιλίες στο Bluesky."
+msgstr "Οι διαχειριστές μας έχουν εξετάσει τις αναφορές και αποφάσισαν να απενεργοποιήσουν την πρόσβαση σας στις συνομιλίες στο QuantWave."
 
 #: src/components/dialogs/StarterPackDialog.tsx:372
 msgid "Owner"
@@ -11164,17 +11164,17 @@ msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr "Διαβάστε το blog του Bluesky"
+msgstr "Διαβάστε το blog του QuantWave"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
 msgid "Read the Bluesky Privacy Policy"
-msgstr "Διαβάστε την Πολιτική Απορρήτου του Bluesky"
+msgstr "Διαβάστε την Πολιτική Απορρήτου του QuantWave"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
 msgid "Read the Bluesky Terms of Service"
-msgstr "Διαβάστε τους Όρους Χρήσης του Bluesky"
+msgstr "Διαβάστε τους Όρους Χρήσης του QuantWave"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -12379,7 +12379,7 @@ msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:177
 msgid "See jobs at Bluesky"
-msgstr "Δείτε θέσεις εργασίας στο Bluesky"
+msgstr "Δείτε θέσεις εργασίας στο QuantWave"
 
 #: src/components/FeedInterstitials.tsx:495
 #: src/components/FeedInterstitials.tsx:554
@@ -14041,7 +14041,7 @@ msgstr "Η ροή Ανακαλύψτε ξέρει πλέον τι σας αρέ�
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
 msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "Η εμπειρία είναι καλύτερη στην εφαρμογή. Κατεβάστε το Bluesky τώρα και θα συνεχίσουμε από εκεί που σταματήσαμε."
+msgstr "Η εμπειρία είναι καλύτερη στην εφαρμογή. Κατεβάστε το QuantWave τώρα και θα συνεχίσουμε από εκεί που σταματήσαμε."
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -14281,7 +14281,7 @@ msgstr "Παρουσιάστηκε ένα απροσδόκητο πρόβλημ�
 
 #: src/screens/SignupQueued.tsx:149
 msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "Υπήρξε μια έξαρση νέων χρηστών στο Bluesky! Θα ενεργοποιήσουμε τον λογαριασμό σας το συντομότερο δυνατόν."
+msgstr "Υπήρξε μια έξαρση νέων χρηστών στο QuantWave! Θα ενεργοποιήσουμε τον λογαριασμό σας το συντομότερο δυνατόν."
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -14358,7 +14358,7 @@ msgstr "Αυτή η ένσταση θα σταλεί στο <0>{sourceName}</0>.
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
 msgid "This appeal will be sent to Bluesky's moderation service."
-msgstr "Αυτή η ένσταση θα σταλεί στην υπηρεσία διαχείρισης του Bluesky."
+msgstr "Αυτή η ένσταση θα σταλεί στην υπηρεσία διαχείρισης του QuantWave."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
@@ -14428,7 +14428,7 @@ msgstr "Αυτό το περιεχόμενο δεν είναι διαθέσιμ�
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
 msgid "This content is not viewable without a Bluesky account."
-msgstr "Αυτό το περιεχόμενο δεν είναι ορατό χωρίς λογαριασμό Bluesky."
+msgstr "Αυτό το περιεχόμενο δεν είναι ορατό χωρίς λογαριασμό QuantWave."
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -15411,7 +15411,7 @@ msgstr "Ανεβάζω βίντεο..."
 
 #: src/screens/Settings/AppPasswords.tsx:68
 msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "Χρησιμοποιήστε κωδικούς πρόσβασης εφαρμογής για να συνδεθείτε σε άλλους πελάτες Bluesky χωρίς να δώσετε πλήρη πρόσβαση στον λογαριασμό ή τον κωδικό πρόσβασής σας."
+msgstr "Χρησιμοποιήστε κωδικούς πρόσβασης εφαρμογής για να συνδεθείτε σε άλλους πελάτες QuantWave χωρίς να δώσετε πλήρη πρόσβαση στον λογαριασμό ή τον κωδικό πρόσβασής σας."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -17274,7 +17274,7 @@ msgstr ""
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
 msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "Το προφίλ, οι αναρτήσεις, οι ροές και οι λίστες σας δεν θα είναι πλέον ορατές σε άλλους χρήστες του Bluesky. πορείτε να ενεργοποιήσετε τον λογαριασμό σας ανά πάσα στιγμή πραγματοποιώντας είσοδο."
+msgstr "Το προφίλ, οι αναρτήσεις, οι ροές και οι λίστες σας δεν θα είναι πλέον ορατές σε άλλους χρήστες του QuantWave. πορείτε να ενεργοποιήσετε τον λογαριασμό σας ανά πάσα στιγμή πραγματοποιώντας είσοδο."
 
 #: src/view/com/composer/Composer.tsx:1238
 msgid "Your reply was sent"

@@ -21,7 +21,7 @@ import {
   type ViewStyle,
 } from 'react-native'
 
-import {atoms as a, flatten, select, useTheme} from '#/alf'
+import {atoms as a, flatten, useTheme} from '#/alf'
 import {type Props as SVGIconProps} from '#/components/icons/common'
 import {Text} from '#/components/Typography'
 
@@ -246,24 +246,58 @@ export const Button = forwardRef<React.ComponentRef<typeof View>, ButtonProps>(
        */
       if (variant === 'solid') {
         if (color === 'primary') {
-          if (!disabled) {
-            baseStyles.push({
-              backgroundColor: t.palette.primary_500,
-            })
-            hoverStyles.push({
-              backgroundColor: t.palette.primary_600,
-            })
+          if (t.scheme === 'dark') {
+            if (!disabled) {
+              baseStyles.push({
+                backgroundColor: '#EFF3F4',
+              })
+              hoverStyles.push({
+                backgroundColor: '#D7DBDC',
+              })
+            } else {
+              baseStyles.push({
+                backgroundColor: '#787A7A',
+              })
+            }
           } else {
-            baseStyles.push({
-              backgroundColor: t.palette.primary_200,
-            })
+            if (!disabled) {
+              baseStyles.push({
+                backgroundColor: '#0F1419',
+              })
+              hoverStyles.push({
+                backgroundColor: '#272C30',
+              })
+            } else {
+              baseStyles.push({
+                backgroundColor: '#878A8C',
+              })
+            }
           }
         } else if (color === 'secondary') {
-          if (!disabled) {
-            baseStyles.push(t.atoms.bg_contrast_50)
-            hoverStyles.push(t.atoms.bg_contrast_100)
+          if (t.scheme === 'dark') {
+            if (!disabled) {
+              baseStyles.push({
+                backgroundColor: 'transparent',
+                borderWidth: 1,
+                borderColor: t.palette.contrast_300,
+              })
+              hoverStyles.push({
+                backgroundColor: 'rgba(239, 243, 244, 0.1)',
+              })
+            } else {
+              baseStyles.push({
+                backgroundColor: 'transparent',
+                borderWidth: 1,
+                borderColor: t.palette.contrast_100,
+              })
+            }
           } else {
-            baseStyles.push(t.atoms.bg_contrast_50)
+            if (!disabled) {
+              baseStyles.push(t.atoms.bg_contrast_50)
+              hoverStyles.push(t.atoms.bg_contrast_100)
+            } else {
+              baseStyles.push(t.atoms.bg_contrast_50)
+            }
           }
         } else if (color === 'secondary_inverted') {
           if (!disabled) {
@@ -625,20 +659,14 @@ export function useSharedButtonTextStyles() {
      */
     if (variant === 'solid') {
       if (color === 'primary') {
-        if (!disabled) {
-          baseStyles.push({color: t.palette.white})
-        } else {
-          baseStyles.push({
-            color: select(t.name, {
-              light: t.palette.white,
-              dim: t.atoms.text_inverted.color,
-              dark: t.atoms.text_inverted.color,
-            }),
-          })
-        }
+        baseStyles.push({
+          color: t.scheme === 'dark' ? '#0F1419' : '#FFFFFF',
+        })
       } else if (color === 'secondary') {
         if (!disabled) {
-          baseStyles.push(t.atoms.text_contrast_medium)
+          baseStyles.push(
+            t.scheme === 'dark' ? t.atoms.text : t.atoms.text_contrast_medium,
+          )
         } else {
           baseStyles.push({
             color: t.palette.contrast_300,
@@ -687,16 +715,16 @@ export function useSharedButtonTextStyles() {
         if (variant === 'outline') {
           if (!disabled) {
             baseStyles.push({
-              color: t.palette.primary_600,
+              color: t.palette.primary_500,
             })
           } else {
-            baseStyles.push({color: t.palette.primary_600, opacity: 0.5})
+            baseStyles.push({color: t.palette.primary_500, opacity: 0.5})
           }
         } else if (variant === 'ghost') {
           if (!disabled) {
-            baseStyles.push({color: t.palette.primary_600})
+            baseStyles.push({color: t.palette.primary_500})
           } else {
-            baseStyles.push({color: t.palette.primary_600, opacity: 0.5})
+            baseStyles.push({color: t.palette.primary_500, opacity: 0.5})
           }
         }
       } else if (color === 'secondary') {
@@ -777,14 +805,16 @@ export function useSharedButtonTextStyles() {
        */
     }
 
+    const isBoldCta = color === 'primary' || color === 'secondary_inverted'
+
     if (size === 'large') {
-      baseStyles.push(a.text_md, a.font_medium)
+      baseStyles.push(a.text_md, isBoldCta ? a.font_bold : a.font_medium)
     } else if (size === 'medium') {
-      baseStyles.push(a.text_sm, a.font_medium)
+      baseStyles.push(a.text_sm, isBoldCta ? a.font_bold : a.font_medium)
     } else if (size === 'small') {
-      baseStyles.push(a.text_sm, a.font_medium)
+      baseStyles.push(a.text_sm, isBoldCta ? a.font_bold : a.font_medium)
     } else if (size === 'tiny') {
-      baseStyles.push(a.text_xs, a.font_semi_bold)
+      baseStyles.push(a.text_xs, isBoldCta ? a.font_bold : a.font_semi_bold)
     }
 
     return flatten(baseStyles)

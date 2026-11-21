@@ -787,7 +787,7 @@ let SearchScreenInner = ({
             style={t.atoms.text_contrast_medium as StyleProp<ViewStyle>}
           />
           <Text style={[t.atoms.text_contrast_medium, a.text_md]}>
-            Find posts, users, and feeds on QuantWave
+            Find waves, people, and feeds on QuantWave
           </Text>
         </View>
       </View>

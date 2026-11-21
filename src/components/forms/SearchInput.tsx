@@ -44,7 +44,7 @@ export function SearchInput({
 
   return (
     <View style={[a.w_full, a.relative]}>
-      <TextField.Root>
+      <TextField.Root pill>
         <TextField.Icon icon={MagnifyingGlassIcon} />
         <TextField.Input
           /*

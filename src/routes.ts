@@ -95,4 +95,10 @@ export const router = new Router<AllNavigatableRoutes>({
   VideoFeed: '/video-feed',
   Bookmarks: '/saved',
   FindContactsFlow: '/find-contacts',
+  // QuantWave flagship modules
+  Quanty: '/quanty',
+  Articles: '/articles',
+  CreatorStudio: '/studio',
+  WaveSpaces: '/spaces',
+  QuantWavePro: '/premium',
 })

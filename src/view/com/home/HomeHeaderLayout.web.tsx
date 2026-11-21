@@ -9,7 +9,14 @@ import {useShellHeaderLayout} from '#/state/shell/shell-layout'
 import {HomeHeaderLayoutMobile} from '#/view/com/home/HomeHeaderLayoutMobile'
 import {Logo} from '#/view/icons/Logo'
 import {useLogoVariant} from '#/view/icons/useLogoVariant'
-import {atoms as a, useBreakpoints, useGutters, useTheme} from '#/alf'
+import {
+  atoms as a,
+  select,
+  useBreakpoints,
+  useGutters,
+  useTheme,
+  web,
+} from '#/alf'
 import {ButtonIcon} from '#/components/Button'
 import {Hashtag_Stroke2_Corner0_Rounded as FeedsIcon} from '#/components/icons/Hashtag'
 import * as Layout from '#/components/Layout'
@@ -43,6 +50,12 @@ function HomeHeaderLayoutDesktopAndTablet({
   const logoVariant = useLogoVariant()
   const gutters = useGutters([0, 'base'])
 
+  const stickyBg = select(t.name, {
+    dark: 'rgba(0, 0, 0, 0.65)',
+    dim: 'rgba(21, 32, 43, 0.75)',
+    light: 'rgba(255, 255, 255, 0.85)',
+  })
+
   return (
     <>
       {hasSession && (
@@ -72,7 +85,13 @@ function HomeHeaderLayoutDesktopAndTablet({
       )}
       {tabBarAnchor}
       <Layout.Center
-        style={[a.sticky, a.z_10, a.align_center, t.atoms.bg, {top: 0}]}
+        style={[
+          a.sticky,
+          a.z_10,
+          a.align_center,
+          {top: 0, backgroundColor: stickyBg},
+          web({backdropFilter: 'blur(12px)'}),
+        ]}
         onLayout={onLayout}>
         {children}
       </Layout.Center>

@@ -27,14 +27,14 @@ msgstr "“{0}”"
 #. placeholder {1}: info.creatorHandle
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:434
 msgid "“{0}” feed by @{1} on Bluesky"
-msgstr "“{0}” feed by @{1} on Bluesky"
+msgstr "“{0}” feed by @{1} on QuantWave"
 
 #. Prefilled subject line when sharing a list to email or Reddit
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:392
 msgid "“{0}” list by @{1} on Bluesky"
-msgstr "“{0}” list by @{1} on Bluesky"
+msgstr "“{0}” list by @{1} on QuantWave"
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
 #: src/components/InterestTabs.tsx:333
@@ -96,7 +96,7 @@ msgstr "(no text)"
 #. A reply summary in chat
 #: src/components/dms/replyPreview.ts:104
 msgid "(quoted post)"
-msgstr "(quoted post)"
+msgstr "(quoted Wave)"
 
 #. Number of people subscribed to a publication.
 #. placeholder {0}: view.subscriptionCount
@@ -144,7 +144,7 @@ msgstr ""
 #. placeholder {0}: labels.length
 #: src/components/moderation/PostAlerts.tsx:153
 msgid "{0, plural, one {# label applied to your post} other {# labels applied to your post}}"
-msgstr "{0, plural, one {# label applied to your post} other {# labels applied to your post}}"
+msgstr "{0, plural, one {# label applied to your Wave} other {# labels applied to your Wave}}"
 
 #. placeholder {0}: labels.length
 #: src/components/moderation/PostAlerts.tsx:160
@@ -191,7 +191,7 @@ msgstr ""
 #. placeholder {0}: quoteCount ?? 0
 #: src/screens/Post/PostRepostedBy.tsx:36
 msgid "{0, plural, one {# repost} other {# reposts}}"
-msgstr ""
+msgstr "{0, plural, one {# rewave} other {# rewaves}}"
 
 #. placeholder {0}: diff.value
 #: src/lib/hooks/useTimeAgo.ts:139
@@ -223,7 +223,7 @@ msgstr ""
 #. placeholder {0}: draft.meta.replyCount
 #: src/view/com/composer/drafts/DraftItem.tsx:144
 msgid "{0, plural, one {1 more post} other {# more posts}}"
-msgstr ""
+msgstr "{0, plural, one {1 more Wave} other {# more Waves}}"
 
 #. placeholder {0}: 8 - items.length
 #: src/screens/StarterPack/Wizard/index.tsx:611
@@ -245,12 +245,12 @@ msgstr ""
 #. placeholder {0}: content.count
 #: src/components/NewPostsPill/index.tsx:169
 msgid "{0, plural, one {Load # new post} other {Load # new posts}}"
-msgstr "{0, plural, one {Load # new post} other {Load # new posts}}"
+msgstr "{0, plural, one {Load # new Wave} other {Load # new Waves}}"
 
 #. placeholder {0}: profile.postsCount || 0
 #: src/screens/Profile/Header/Metrics.tsx:59
 msgid "{0, plural, one {post} other {posts}}"
-msgstr ""
+msgstr "{0, plural, one {Wave} other {Waves}}"
 
 #. placeholder {0}: policies.length
 #: src/screens/ModerationInbox/Notice.tsx:260
@@ -261,7 +261,7 @@ msgstr "{0, plural, one {Rule violated:} other {Rules violated:}}"
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
 msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
-msgstr "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
+msgstr "{0, plural, other {# people have}} joined QuantWave via this Starter Pack!"
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:351
@@ -640,7 +640,7 @@ msgstr "{count, plural, one {Show # more link} other {Show # more links}}"
 
 #: src/features/followingV2/home/PrependPill.tsx:75
 msgid "{count, plural, one {Show # new post} other {Show # new posts}}"
-msgstr "{count, plural, one {Show # new post} other {Show # new posts}}"
+msgstr "{count, plural, one {Show # new Wave} other {Show # new Waves}}"
 
 #. Displayed when there are more requests to join a group chat than have been loaded
 #: src/screens/Messages/JoinRequests.tsx:431
@@ -693,7 +693,7 @@ msgstr "{formatted} ago"
 #: src/components/interstitials/FeedTrendingTopics.tsx:254
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:213
 msgid "{formattedPostCount} {postCount, plural, one {post} other {posts}}"
-msgstr "{formattedPostCount} {postCount, plural, one {post} other {posts}}"
+msgstr "{formattedPostCount} {postCount, plural, one {Wave} other {Waves}}"
 
 #: src/components/dms/components/GroupChatProfileCard.tsx:35
 #: src/components/dms/InitiateChatFlow.tsx:1146
@@ -814,19 +814,19 @@ msgstr "{name} and {others, plural, one {# other} other {# others}} liked your c
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:88
 msgid "{name} and {others, plural, one {# other} other {# others}} liked your post"
-msgstr "{name} and {others, plural, one {# other} other {# others}} liked your post"
+msgstr "{name} and {others, plural, one {# other} other {# others}} liked your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:189
 msgid "{name} and {others, plural, one {# other} other {# others}} liked your repost"
-msgstr "{name} and {others, plural, one {# other} other {# others}} liked your repost"
+msgstr "{name} and {others, plural, one {# other} other {# others}} liked your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:138
 msgid "{name} and {others, plural, one {# other} other {# others}} reposted your post"
-msgstr "{name} and {others, plural, one {# other} other {# others}} reposted your post"
+msgstr "{name} and {others, plural, one {# other} other {# others}} rewaved your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:240
 msgid "{name} and {others, plural, one {# other} other {# others}} reposted your repost"
-msgstr "{name} and {others, plural, one {# other} other {# others}} reposted your repost"
+msgstr "{name} and {others, plural, one {# other} other {# others}} rewaved your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:126
 msgid "{name} and {secondName} followed you"
@@ -838,19 +838,19 @@ msgstr "{name} and {secondName} liked your custom feed"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:86
 msgid "{name} and {secondName} liked your post"
-msgstr "{name} and {secondName} liked your post"
+msgstr "{name} and {secondName} liked your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:187
 msgid "{name} and {secondName} liked your repost"
-msgstr "{name} and {secondName} liked your repost"
+msgstr "{name} and {secondName} liked your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:136
 msgid "{name} and {secondName} reposted your post"
-msgstr "{name} and {secondName} reposted your post"
+msgstr "{name} and {secondName} rewaved your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:238
 msgid "{name} and {secondName} reposted your repost"
-msgstr "{name} and {secondName} reposted your repost"
+msgstr "{name} and {secondName} rewaved your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:196
 msgid "{name} followed you back"
@@ -862,11 +862,11 @@ msgstr "{name} followed you back via starter pack {starterPackName}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:352
 msgid "{name} liked {count} of your {count, plural, one {post} other {posts}}"
-msgstr "{name} liked {count} of your {count, plural, one {post} other {posts}}"
+msgstr "{name} liked {count} of your {count, plural, one {Wave} other {Waves}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:415
 msgid "{name} liked {count} of your {count, plural, one {repost} other {reposts}}"
-msgstr "{name} liked {count} of your {count, plural, one {repost} other {reposts}}"
+msgstr "{name} liked {count} of your {count, plural, one {rewave} other {rewaves}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:490
 msgid "{name} liked your custom feed"
@@ -874,11 +874,11 @@ msgstr "{name} liked your custom feed"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:92
 msgid "{name} liked your post"
-msgstr "{name} liked your post"
+msgstr "{name} liked your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:193
 msgid "{name} liked your repost"
-msgstr "{name} liked your repost"
+msgstr "{name} liked your rewave"
 
 #. placeholder {0}: reaction.value
 #: src/components/dms/getReactionInfo.ts:70
@@ -891,19 +891,19 @@ msgstr "{name} removed their verification from your account"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:383
 msgid "{name} reposted {count} of your {count, plural, one {post} other {posts}}"
-msgstr "{name} reposted {count} of your {count, plural, one {post} other {posts}}"
+msgstr "{name} rewaved {count} of your {count, plural, one {Wave} other {Waves}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:447
 msgid "{name} reposted {count} of your {count, plural, one {repost} other {reposts}}"
-msgstr "{name} reposted {count} of your {count, plural, one {repost} other {reposts}}"
+msgstr "{name} rewaved {count} of your {count, plural, one {rewave} other {rewaves}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:142
 msgid "{name} reposted your post"
-msgstr "{name} reposted your post"
+msgstr "{name} rewaved your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:244
 msgid "{name} reposted your repost"
-msgstr "{name} reposted your repost"
+msgstr "{name} rewaved your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:233
 msgid "{name} verified you"
@@ -950,19 +950,19 @@ msgstr "{policyLabel} – {duration}, now expired"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
 msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr ""
+msgstr "{profileName} joined QuantWave {timeAgoString} ago"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
 msgid "{profileName} joined Bluesky just now"
-msgstr "{profileName} joined Bluesky just now"
+msgstr "{profileName} joined QuantWave just now"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
 msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
+msgstr "{profileName} joined QuantWave using a Starter Pack {timeAgoString} ago"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
 msgid "{profileName} joined Bluesky using a Starter Pack just now"
-msgstr "{profileName} joined Bluesky using a Starter Pack just now"
+msgstr "{profileName} joined QuantWave using a Starter Pack just now"
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1033,7 +1033,7 @@ msgstr ""
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:617
 msgid "@{0} on Bluesky"
-msgstr "@{0} on Bluesky"
+msgstr "@{0} on QuantWave"
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
 msgid "@{displayedHandle}"
@@ -1062,19 +1062,19 @@ msgstr "<0/> and <1/> liked your custom feed"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:96
 msgid "<0/> and <1/> liked your post"
-msgstr "<0/> and <1/> liked your post"
+msgstr "<0/> and <1/> liked your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:197
 msgid "<0/> and <1/> liked your repost"
-msgstr "<0/> and <1/> liked your repost"
+msgstr "<0/> and <1/> liked your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:146
 msgid "<0/> and <1/> reposted your post"
-msgstr "<0/> and <1/> reposted your post"
+msgstr "<0/> and <1/> rewaved your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:248
 msgid "<0/> and <1/> reposted your repost"
-msgstr "<0/> and <1/> reposted your repost"
+msgstr "<0/> and <1/> rewaved your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:157
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> followed you"
@@ -1086,19 +1086,19 @@ msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked y
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:101
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your post"
-msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your post"
+msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:202
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your repost"
-msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your repost"
+msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:151
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your post"
-msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your post"
+msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> rewaved your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:253
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your repost"
-msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your repost"
+msgstr "<0/> and <1>{others, plural, one {# other} other {# others}}</1> rewaved your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:79
 msgid "<0/> followed you"
@@ -1110,11 +1110,11 @@ msgstr "<0/> followed you back! 🎉"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:358
 msgid "<0/> liked {count} of your {count, plural, one {post} other {posts}}"
-msgstr "<0/> liked {count} of your {count, plural, one {post} other {posts}}"
+msgstr "<0/> liked {count} of your {count, plural, one {Wave} other {Waves}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:421
 msgid "<0/> liked {count} of your {count, plural, one {repost} other {reposts}}"
-msgstr "<0/> liked {count} of your {count, plural, one {repost} other {reposts}}"
+msgstr "<0/> liked {count} of your {count, plural, one {rewave} other {rewaves}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:512
 msgid "<0/> liked your custom feed"
@@ -1122,11 +1122,11 @@ msgstr "<0/> liked your custom feed"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:109
 msgid "<0/> liked your post"
-msgstr "<0/> liked your post"
+msgstr "<0/> liked your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:210
 msgid "<0/> liked your repost"
-msgstr "<0/> liked your repost"
+msgstr "<0/> liked your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:275
 msgid "<0/> removed their verification from your account"
@@ -1134,19 +1134,19 @@ msgstr "<0/> removed their verification from your account"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:389
 msgid "<0/> reposted {count} of your {count, plural, one {post} other {posts}}"
-msgstr "<0/> reposted {count} of your {count, plural, one {post} other {posts}}"
+msgstr "<0/> rewaved {count} of your {count, plural, one {Wave} other {Waves}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:453
 msgid "<0/> reposted {count} of your {count, plural, one {repost} other {reposts}}"
-msgstr "<0/> reposted {count} of your {count, plural, one {repost} other {reposts}}"
+msgstr "<0/> rewaved {count} of your {count, plural, one {rewave} other {rewaves}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:159
 msgid "<0/> reposted your post"
-msgstr "<0/> reposted your post"
+msgstr "<0/> rewaved your Wave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:261
 msgid "<0/> reposted your repost"
-msgstr "<0/> reposted your repost"
+msgstr "<0/> rewaved your rewave"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:310
 msgid "<0/> signed up with your starter pack"
@@ -1196,7 +1196,7 @@ msgstr ""
 #. placeholder {1}: post.repostCount
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:429
 msgid "<0>{0}</0> {1, plural, one {repost} other {reposts}}"
-msgstr ""
+msgstr "<0>{0}</0> {1, plural, one {rewave} other {rewaves}}"
 
 #. Save count display, the <0> tags enclose the number of saves in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.bookmarkCount)
@@ -1243,7 +1243,7 @@ msgstr "<0>{displayName}</0><1/><2> added you</2>"
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
 msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr ""
+msgstr "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on QuantWave.</4>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your approximate location via GPS.</0>"
@@ -1283,7 +1283,7 @@ msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:27
 msgid "A collection of popular feeds you can find on Bluesky, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
-msgstr ""
+msgstr "A collection of popular feeds you can find on QuantWave, including News, Booksky, Game Dev, Blacksky, and Fountain Pens"
 
 #: src/components/Gallery/Storybook.tsx:46
 msgid "A horizontal strip of any content. Each item keeps its own width and height, and the strip is as tall as the tallest one."
@@ -1306,7 +1306,7 @@ msgstr "A label was added to your content"
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:70
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:89
 msgid "A label was added to your post"
-msgstr "A label was added to your post"
+msgstr "A label was added to your Wave"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:112
 msgid "A label was removed from your account"
@@ -1318,7 +1318,7 @@ msgstr "A label was removed from your content"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:114
 msgid "A label was removed from your post"
-msgstr "A label was removed from your post"
+msgstr "A label was removed from your Wave"
 
 #: src/components/Gallery/Storybook.tsx:422
 msgid "A little more content than the first card."
@@ -1335,7 +1335,7 @@ msgstr "A moderator reviewed your appeal and reversed the original decision."
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:45
 msgid "A moderator reviewed your appeal and reversed the original decision. Your post has been restored and is visible again."
-msgstr "A moderator reviewed your appeal and reversed the original decision. Your post has been restored and is visible again."
+msgstr "A moderator reviewed your appeal and reversed the original decision. Your Wave has been restored and is visible again."
 
 #: src/components/contacts/screens/PhoneInput.tsx:103
 msgid "A network error occurred. Please check your internet connection"
@@ -1370,12 +1370,12 @@ msgstr "A reply to a message sent before you joined"
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
 msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr ""
+msgstr "A screenshot of a Wave from @esb.lol, showing the user is currently livestreaming content on Twitch. The Wave reads: \"Hello! I'm live on Twitch, and I'm testing QuantWave's latest feature too!\""
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
 msgid "A screenshot of a post with a new button next to the share button that allows you to save the post to your bookmarks. The post is from @jcsalterego.bsky.social and reads \"inventing a saturday that immediately follows monday\"."
-msgstr ""
+msgstr "A screenshot of a Wave with a new button next to the share button that allows you to save the Wave to your bookmarks. The Wave is from @jcsalterego.bsky.social and reads \"inventing a saturday that immediately follows monday\"."
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:114
 msgid "A screenshot of a profile page with a bell icon next to the follow button, indicating the new activity notifications feature."
@@ -1384,7 +1384,7 @@ msgstr ""
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
 msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
-msgstr ""
+msgstr "A screenshot of the Wave composer with a new button next to the Wave button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? QuantWave has drafts now!!!\"."
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1561,7 +1561,7 @@ msgstr ""
 
 #: src/components/verification/VerifierDialog.tsx:101
 msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr ""
+msgstr "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by QuantWave."
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
 msgid "Action reversed"
@@ -1657,11 +1657,11 @@ msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1629
 msgid "Add another post"
-msgstr ""
+msgstr "Add another Wave"
 
 #: src/view/com/composer/Composer.tsx:2302
 msgid "Add another post to thread"
-msgstr ""
+msgstr "Add another Wave to thread"
 
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:439
 msgid "Add another search filter"
@@ -1710,7 +1710,7 @@ msgstr "Add link"
 #. Accessibility label for button in composer to add images, a video, or a GIF to a post
 #: src/view/com/composer/SelectMediaButton.tsx:520
 msgid "Add media to post"
-msgstr ""
+msgstr "Add media to Wave"
 
 #: src/screens/Messages/ConversationSettings/AddMembersLink.tsx:73
 #: src/screens/Messages/ConversationSettings/AddMembersLink.tsx:107
@@ -1791,7 +1791,7 @@ msgstr ""
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:162
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:89
 msgid "Add to saved posts"
-msgstr ""
+msgstr "Add to saved Waves"
 
 #: src/components/dialogs/StarterPackDialog.tsx:178
 #: src/view/com/profile/ProfileMenu.tsx:383
@@ -1823,7 +1823,7 @@ msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:151
 msgid "Added to saved posts"
-msgstr "Added to saved posts"
+msgstr "Added to saved Waves"
 
 #: src/components/dialogs/StarterPackDialog.tsx:268
 msgid "Added to Starter Pack"
@@ -1864,7 +1864,7 @@ msgstr ""
 
 #: src/screens/Moderation/index.tsx:465
 msgid "Adult content can only be enabled via the Web at <0>bsky.app</0>."
-msgstr ""
+msgstr "Adult content can only be enabled via the Web at <0>quantwave.in</0>."
 
 #: src/components/moderation/LabelPreference.tsx:252
 msgid "Adult content is disabled."
@@ -1984,7 +1984,7 @@ msgstr ""
 #: src/screens/Settings/ActivityPrivacySettings.tsx:53
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:94
 msgid "Allow others to be notified of your posts"
-msgstr ""
+msgstr "Allow others to be notified of your Waves"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
 msgid "Allow people you follow to reply"
@@ -1996,7 +1996,7 @@ msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
 msgid "Allow quote posts"
-msgstr ""
+msgstr "Allow quote Waves"
 
 #. placeholder {0}: list.name
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
@@ -2148,20 +2148,20 @@ msgstr ""
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
 msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr ""
+msgstr "An illustration depicting user avatars flowing from a contact book into the QuantWave app"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
 msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr ""
+msgstr "An illustration of several QuantWave Waves alongside rewave, like, and comment icons"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
 msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
-msgstr "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
+msgstr "An illustration of the QuantWave app with a paper airplane flying out of it, representing inviting friends"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
 msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr ""
+msgstr "An illustration showing that QuantWave selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2191,7 +2191,7 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
 msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr ""
+msgstr "An mockup of a iPhone showing the QuantWave app open to the profile of a verified user with a blue checkmark next to their display name."
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
 #: src/lib/moderation/useModerationCauseDescription.ts:142
@@ -2224,7 +2224,7 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
 msgid "Announcing verification on Bluesky"
-msgstr ""
+msgstr "Announcing verification on QuantWave"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -2423,7 +2423,7 @@ msgstr ""
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:626
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:664
 msgid "Archived post"
-msgstr ""
+msgstr "Archived Wave"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:329
 msgid "Are you really, really sure?"
@@ -2433,19 +2433,19 @@ msgstr ""
 #. placeholder {1}: link(languages[1])
 #: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:100
 msgid "Are you searching for posts in {0} or {1}?"
-msgstr "Are you searching for posts in {0} or {1}?"
+msgstr "Are you searching for Waves in {0} or {1}?"
 
 #. placeholder {0}: link(languages[0])
 #: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:95
 msgid "Are you searching for posts in {0}?"
-msgstr "Are you searching for posts in {0}?"
+msgstr "Are you searching for Waves in {0}?"
 
 #. List formatting: {0}, {1}, or {2}
 #. placeholder {0}: head.map(lang => ( <Trans key={lang.code} comment="List formatting: {0}, {1}, {2}"> {link(lang)},{' '} </Trans> ))
 #. placeholder {1}: link(last)
 #: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:110
 msgid "Are you searching for posts in {0}or {1}?"
-msgstr "Are you searching for posts in {0}or {1}?"
+msgstr "Are you searching for Waves in {0}or {1}?"
 
 #. placeholder {0}: appPassword.name
 #: src/screens/Settings/AppPasswords.tsx:211
@@ -2489,7 +2489,7 @@ msgstr "Are you sure you want to rescind your request to join {0}?"
 
 #: src/view/com/composer/Composer.tsx:1767
 msgid "Are you sure you'd like to discard this post?"
-msgstr ""
+msgstr "Are you sure you'd like to discard this Wave?"
 
 #: src/components/dialogs/MutedWords.tsx:454
 msgid "Are you sure?"
@@ -2531,7 +2531,7 @@ msgstr "Ask apps and sites not to show my account to logged-out users"
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:32
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:35
 msgid "Ask apps to hide my posts from algorithmic recommendations"
-msgstr "Ask apps to hide my posts from algorithmic recommendations"
+msgstr "Ask apps to hide my Waves from algorithmic recommendations"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:621
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:623
@@ -2673,7 +2673,7 @@ msgstr ""
 
 #: src/lib/hooks/useOpenComposer.tsx:14
 msgid "Before creating a post or replying, you must first verify your email."
-msgstr ""
+msgstr "Before creating a Wave or replying, you must first verify your email."
 
 #: src/components/dialogs/StarterPackDialog.tsx:67
 #: src/components/StarterPack/ProfileStarterPacks.tsx:263
@@ -2688,7 +2688,7 @@ msgstr ""
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:56
 msgid "Before you can get notifications for {name}'s posts, you must first verify your email."
-msgstr ""
+msgstr "Before you can get notifications for {name}'s Waves, you must first verify your email."
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:148
 #: src/components/dms/MessageProfileButton.tsx:60
@@ -2885,86 +2885,86 @@ msgstr "bloomscrolling booksky"
 #: src/components/dialogs/ServerInput.tsx:146
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:557
 msgid "Bluesky"
-msgstr ""
+msgstr "QuantWave"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr ""
+msgstr "QuantWave cannot confirm the authenticity of the claimed date."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
-msgstr ""
+msgstr "QuantWave Classic™"
 
 #: src/components/contacts/screens/GetContacts.tsx:237
 msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr ""
+msgstr "QuantWave helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
 msgid "Bluesky is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
-msgstr ""
+msgstr "QuantWave is an open network where you can choose your hosting provider. If you're a developer, you can host your own server."
 
 #: src/components/dialogs/ServerInput.tsx:162
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
-msgstr ""
+msgstr "QuantWave is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default QuantWave option."
 
 #: src/components/ProgressGuide/List.tsx:115
 msgid "Bluesky is better with friends!"
-msgstr ""
+msgstr "QuantWave is better with friends!"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
 msgid "Bluesky is more fun with friends"
-msgstr ""
+msgstr "QuantWave is more fun with friends"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
 msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr ""
+msgstr "QuantWave is more fun with friends! Import your contacts to see who’s already here."
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
 msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr ""
+msgstr "QuantWave is more fun with friends. Do you want to invite some of yours? <0/>"
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:106
 msgid "Bluesky is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
-msgstr "Bluesky is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
+msgstr "QuantWave is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
 
 #: src/screens/ModerationInbox/Notice.tsx:94
 #: src/screens/ModerationInbox/Report.tsx:72
 msgid "Bluesky Moderation Service"
-msgstr "Bluesky Moderation Service"
+msgstr "QuantWave Moderation Service"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:109
 msgid "Bluesky needs camera access to scan QR codes from other profiles."
-msgstr "Bluesky needs camera access to scan QR codes from other profiles."
+msgstr "QuantWave needs camera access to scan QR codes from other profiles."
 
 #: src/screens/Takendown.tsx:213
 msgid "Bluesky Social Terms of Service"
-msgstr ""
+msgstr "QuantWave Terms of Service"
 
 #: src/screens/Settings/FindContactsSettings.tsx:582
 msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr ""
+msgstr "QuantWave stores your contacts as encoded data. Removing your contacts will immediately delete this data."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
 msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr ""
+msgstr "QuantWave will choose a set of recommended accounts from people in your network."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
 msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgstr "QuantWave will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr ""
+msgstr "QuantWave will proactively verify notable and authentic accounts."
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
-msgstr ""
+msgstr "QuantWave+"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:100
 msgid "Bluesky+ icons"
-msgstr ""
+msgstr "QuantWave+ icons"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:56
 msgid "Blur images"
@@ -3015,11 +3015,11 @@ msgstr ""
 
 #: src/components/TrendingTopics.tsx:152
 msgid "Browse posts about {displayName}"
-msgstr ""
+msgstr "Browse Waves about {displayName}"
 
 #: src/components/TrendingTopics.tsx:160
 msgid "Browse posts tagged with {displayName}"
-msgstr ""
+msgstr "Browse Waves tagged with {displayName}"
 
 #: src/components/TrendingTopics.tsx:169
 msgid "Browse Starter Pack {displayName}"
@@ -3185,7 +3185,7 @@ msgstr "Cancel appeal"
 
 #: src/components/PostControls/RepostButton.tsx:206
 msgid "Cancel quote post"
-msgstr ""
+msgstr "Cancel quote Wave"
 
 #: src/screens/Deactivated.tsx:148
 msgid "Cancel reactivation and sign out"
@@ -3538,7 +3538,7 @@ msgstr ""
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:75
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:135
 msgid "Choose post languages"
-msgstr ""
+msgstr "Choose Wave languages"
 
 #: src/screens/Onboarding/StepProfile/AvatarCreatorItems.tsx:106
 msgid "Choose this color as your avatar"
@@ -3807,7 +3807,7 @@ msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1854
 msgid "Closes post composer and discards post draft"
-msgstr ""
+msgstr "Closes Wave composer and discards Wave draft"
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
@@ -3861,12 +3861,12 @@ msgstr ""
 #: src/view/com/feeds/ComposerPrompt.tsx:161
 #: src/view/shell/desktop/LeftNav.tsx:653
 msgid "Compose new post"
-msgstr ""
+msgstr "Compose new Wave"
 
 #. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
 #: src/view/com/composer/Composer.tsx:1729
 msgid "Compose posts up to {0, plural, other {# characters}} in length"
-msgstr ""
+msgstr "Compose Waves up to {0, plural, other {# characters}} in length"
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:66
 msgid "Compose reply"
@@ -4205,7 +4205,7 @@ msgstr ""
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:137
 msgid "Copy link to post"
-msgstr ""
+msgstr "Copy link to Wave"
 
 #: src/view/com/profile/ProfileMenu.tsx:317
 #: src/view/com/profile/ProfileMenu.tsx:330
@@ -4228,12 +4228,12 @@ msgstr ""
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
 msgid "Copy post at:// URI"
-msgstr ""
+msgstr "Copy Wave at:// URI"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
 msgid "Copy post text"
-msgstr ""
+msgstr "Copy Wave text"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:175
 msgid "Copy publication AT URI"
@@ -4276,7 +4276,7 @@ msgstr "Could not download – please try again"
 
 #: src/screens/Messages/components/MessageInputEmbed.tsx:212
 msgid "Could not fetch post"
-msgstr "Could not fetch post"
+msgstr "Could not fetch Wave"
 
 #: src/view/com/feeds/MissingFeed.tsx:183
 msgid "Could not find profile"
@@ -4383,7 +4383,7 @@ msgstr "Couldn’t load more accounts, please try again"
 #: src/features/followingV2/home/GapRow.tsx:58
 #: src/features/followingV2/home/GapRow.tsx:83
 msgid "Couldn’t load more posts. Try again"
-msgstr "Couldn’t load more posts. Try again"
+msgstr "Couldn’t load more Waves. Try again"
 
 #: src/components/ShareDialog/ShareRow.tsx:127
 msgid "Couldn’t open {label}"
@@ -4509,7 +4509,7 @@ msgstr "Create or modify an invite link for this group chat"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:251
 msgid "Create post"
-msgstr "Create post"
+msgstr "Create Wave"
 
 #. Accessibility label for button to create a moderation report for the selected option
 #. placeholder {0}: option.title
@@ -4567,7 +4567,7 @@ msgstr "Current chat"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:127
 msgid "Current version of post"
-msgstr "Current version of post"
+msgstr "Current version of Wave"
 
 #: src/components/dialogs/ServerInput.tsx:152
 #: src/components/dialogs/ServerInput.tsx:154
@@ -4580,7 +4580,7 @@ msgstr ""
 
 #: src/screens/Onboarding/Layout.tsx:126
 msgid "Customizes your Bluesky experience"
-msgstr ""
+msgstr "Customizes your QuantWave experience"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
 msgid "Dangerous challenges or activities"
@@ -4719,7 +4719,7 @@ msgstr ""
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
 #: src/view/com/composer/Composer.tsx:1741
 msgid "Delete post"
-msgstr ""
+msgstr "Delete Wave"
 
 #: src/screens/StarterPack/StarterPackScreen.tsx:626
 #: src/screens/StarterPack/StarterPackScreen.tsx:868
@@ -4736,7 +4736,7 @@ msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:823
 msgid "Delete this post?"
-msgstr ""
+msgstr "Delete this Wave?"
 
 #: src/components/Post/Embed/index.tsx:259
 msgid "Deleted"
@@ -4791,7 +4791,7 @@ msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:860
 msgid "Detach quote post?"
-msgstr ""
+msgstr "Detach quote Wave?"
 
 #: src/screens/Atmosphere/components/appCategories.ts:15
 msgid "Dev"
@@ -4818,7 +4818,7 @@ msgstr "Device failed to translate :("
 
 #: src/components/WhoCanReply.tsx:244
 msgid "Dialog: adjust who can interact with this post"
-msgstr ""
+msgstr "Dialog: adjust who can interact with this Wave"
 
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:233
 msgid "Dialog: Set search filters"
@@ -4870,7 +4870,7 @@ msgstr "Disable link"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
 msgid "Disable quote posts of this post"
-msgstr ""
+msgstr "Disable quote Waves of this Wave"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
 msgid "Disable replies entirely"
@@ -4911,7 +4911,7 @@ msgstr ""
 #: src/view/com/composer/Composer.tsx:1534
 #: src/view/com/composer/Composer.tsx:1766
 msgid "Discard post?"
-msgstr ""
+msgstr "Discard Wave?"
 
 #: src/screens/Profile/components/GermButton.tsx:302
 #: src/screens/Profile/components/GermButton.tsx:309
@@ -5088,7 +5088,7 @@ msgstr "Download"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
 msgid "Download Bluesky"
-msgstr ""
+msgstr "Download QuantWave"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
@@ -5134,7 +5134,7 @@ msgstr ""
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
 msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr ""
+msgstr "Due to laws in your region, certain features on QuantWave are currently restricted until you're able to verify you're an adult."
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -5297,7 +5297,7 @@ msgstr ""
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
 msgid "Edit post interaction settings"
-msgstr ""
+msgstr "Edit Wave interaction settings"
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
@@ -5398,11 +5398,11 @@ msgstr ""
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:169
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:174
 msgid "Embed post"
-msgstr ""
+msgstr "Embed Wave"
 
 #: src/components/dialogs/Embed.tsx:114
 msgid "Embed this post in your website. Simply copy the following snippet and paste it into the HTML code of your website."
-msgstr ""
+msgstr "Embed this Wave in your website. Simply copy the following snippet and paste it into the HTML code of your website."
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/VideoEmbedInnerWeb.tsx:81
 msgid "Embedded video player"
@@ -5465,7 +5465,7 @@ msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
 msgid "Enable quote posts of this post"
-msgstr ""
+msgstr "Enable quote Waves of this Wave"
 
 #: src/components/dialogs/EmbedConsent.tsx:90
 msgid "Enable this source only"
@@ -5594,7 +5594,7 @@ msgstr ""
 
 #: src/screens/PostThread/components/ThreadError.tsx:27
 msgid "Error loading post"
-msgstr ""
+msgstr "Error loading Wave"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:156
 msgid "Error loading preference"
@@ -5627,7 +5627,7 @@ msgstr ""
 
 #: src/components/WhoCanReply.tsx:301
 msgid "Everybody can reply to this post."
-msgstr ""
+msgstr "Everybody can reply to this Wave."
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:170
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:173
@@ -5687,11 +5687,11 @@ msgstr ""
 
 #: src/view/com/composer/ComposerReplyTo.tsx:101
 msgid "Expand or collapse the full post you are replying to"
-msgstr ""
+msgstr "Expand or collapse the full Wave you are replying to"
 
 #: src/components/Post/ShowMoreTextButton.tsx:40
 msgid "Expand post text"
-msgstr ""
+msgstr "Expand Wave text"
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:304
 msgid "Expands list of users"
@@ -5699,7 +5699,7 @@ msgstr "Expands list of users"
 
 #: src/screens/VideoFeed/index.tsx:1178
 msgid "Expands or collapses post text"
-msgstr ""
+msgstr "Expands or collapses Wave text"
 
 #: src/lib/api/index.ts:504
 msgid "Expected uri to resolve to a record"
@@ -5859,7 +5859,7 @@ msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
 msgid "Failed to delete post, please try again"
-msgstr ""
+msgstr "Failed to delete Wave, please try again"
 
 #: src/screens/StarterPack/StarterPackScreen.tsx:837
 msgid "Failed to delete Starter Pack"
@@ -5989,7 +5989,7 @@ msgstr "Failed to mute group chat"
 
 #: src/state/queries/pinned-post.ts:107
 msgid "Failed to pin post"
-msgstr ""
+msgstr "Failed to pin Wave"
 
 #. placeholder {0}: e?.message
 #: src/screens/Profile/components/GermButton.tsx:203
@@ -6315,7 +6315,7 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:156
 msgid "Finally! Keep track of posts that matter to you. Save them to revisit anytime."
-msgstr ""
+msgstr "Finally! Keep track of Waves that matter to you. Save them to revisit anytime."
 
 #: src/lib/interests.ts:60
 msgid "Finance"
@@ -6366,7 +6366,7 @@ msgstr "Find people you know"
 
 #: src/screens/Search/Shell.tsx:790
 msgid "Find posts, users, and feeds on Bluesky"
-msgstr ""
+msgstr "Find Waves, people, and feeds on QuantWave"
 
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
@@ -6379,7 +6379,7 @@ msgstr ""
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
 msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
-msgstr ""
+msgstr "Find your friends on QuantWave by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
 msgid "Find your people"
@@ -6668,7 +6668,7 @@ msgstr ""
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
 msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
-msgstr "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgstr "Four message bubbles representing a group chat. First message: \"Did you hear the news? QuantWave has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -6776,11 +6776,11 @@ msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:319
 msgid "Get notifications when people like your posts."
-msgstr ""
+msgstr "Get notifications when people like your Waves."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:369
 msgid "Get notifications when people like your reposts."
-msgstr "Get notifications when people like your reposts."
+msgstr "Get notifications when people like your rewaves."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:343
 msgid "Get notifications when people mention you."
@@ -6788,19 +6788,19 @@ msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:351
 msgid "Get notifications when people quote your posts."
-msgstr ""
+msgstr "Get notifications when people quote your Waves."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:335
 msgid "Get notifications when people reply to your posts."
-msgstr ""
+msgstr "Get notifications when people reply to your Waves."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:360
 msgid "Get notifications when people repost your posts."
-msgstr ""
+msgstr "Get notifications when people rewave your Waves."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:378
 msgid "Get notifications when people repost your reposts."
-msgstr "Get notifications when people repost your reposts."
+msgstr "Get notifications when people rewave your rewaves."
 
 #: src/screens/Settings/NotificationSettings/components/ChatNotificationDialogs.tsx:33
 msgid "Get notifications when people send you message requests."
@@ -6818,11 +6818,11 @@ msgstr "Get notified about actions taken against you."
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:89
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:90
 msgid "Get notified about new posts"
-msgstr ""
+msgstr "Get notified about new Waves"
 
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:106
 msgid "Get notified about posts and replies from accounts you choose."
-msgstr "Get notified about posts and replies from accounts you choose."
+msgstr "Get notified about Waves and replies from accounts you choose."
 
 #: src/screens/ModerationInbox/Settings.tsx:63
 msgctxt "moderation-inbox-setting"
@@ -6831,7 +6831,7 @@ msgstr "Get notified about your report outcomes."
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:223
 msgid "Get notified of new posts from {name}"
-msgstr ""
+msgstr "Get notified of new Waves from {name}"
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:230
 msgid "Get notified of this account’s activity"
@@ -6839,16 +6839,16 @@ msgstr ""
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:84
 msgid "Get notified when {name} posts"
-msgstr ""
+msgstr "Get notified when {name} waves"
 
 #: src/screens/ModerationInbox/Settings.tsx:93
 msgctxt "moderation-inbox-setting"
 msgid "Get notified when a label is added to your account and posts."
-msgstr "Get notified when a label is added to your account and posts."
+msgstr "Get notified when a label is added to your account and Waves."
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:139
 msgid "Get notified when someone posts"
-msgstr ""
+msgstr "Get notified when someone waves"
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:71
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:81
@@ -7181,7 +7181,7 @@ msgstr "he/him"
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
 msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr ""
+msgstr "Held by QuantWave for 7 days to prevent abuse, then deleted"
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
@@ -7228,7 +7228,7 @@ msgstr ""
 #. Shown in place of the text of a post that is hidden by the viewer’s moderation settings
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:208
 msgid "Hidden post"
-msgstr "Hidden post"
+msgstr "Hidden Wave"
 
 #: src/components/interstitials/TrendingVideos.tsx:140
 #: src/components/moderation/ContentHider.tsx:208
@@ -7261,7 +7261,7 @@ msgstr "Hide password"
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
 msgid "Hide post for me"
-msgstr ""
+msgstr "Hide Wave for me"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:698
@@ -7276,7 +7276,7 @@ msgstr ""
 #: src/view/com/profile/ProfileMenu.tsx:462
 #: src/view/com/profile/ProfileMenu.tsx:469
 msgid "Hide reposts in feeds"
-msgstr "Hide reposts in feeds"
+msgstr "Hide rewaves in feeds"
 
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:105
 msgid "Hide this card"
@@ -7284,7 +7284,7 @@ msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
 msgid "Hide this post?"
-msgstr ""
+msgstr "Hide this Wave?"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
@@ -7394,7 +7394,7 @@ msgstr "Hosting provider: {0}"
 
 #: src/screens/Login/LoginForm.tsx:595
 msgid "Hosting provider: Bluesky"
-msgstr "Hosting provider: Bluesky"
+msgstr "Hosting provider: QuantWave"
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7415,7 +7415,7 @@ msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:269
 msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr ""
+msgstr "I consent to QuantWave using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:145
@@ -7434,7 +7434,7 @@ msgstr ""
 #. placeholder {0}: currentAccount.handle
 #: src/components/contacts/screens/ViewMatches.tsx:586
 msgid "I'm on Bluesky as {0} - come find me! https://bsky.app/download"
-msgstr ""
+msgstr "I'm on QuantWave as {0} - come find me! https://quantwave.in/download"
 
 #: src/components/Lightbox/Lightbox.web.tsx:252
 msgid "If alt text is long, toggles alt text expanded state"
@@ -7470,7 +7470,7 @@ msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
 msgid "If you remove this post, you won't be able to recover it."
-msgstr ""
+msgstr "If you remove this Wave, you won't be able to recover it."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:206
 msgid "If you update your email address, email 2FA will be disabled."
@@ -7605,11 +7605,11 @@ msgstr "in reply to <0>{subject}</0>: {previewNode}"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:168
 msgid "in reply to a blocked post"
-msgstr "in reply to a blocked post"
+msgstr "in reply to a blocked Wave"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:173
 msgid "in reply to a deleted post"
-msgstr "in reply to a deleted post"
+msgstr "in reply to a deleted Wave"
 
 #. In a notification about a mention or quote, the post is a reply to the viewer’s own post. Followed by a preview of that post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:260
@@ -7666,21 +7666,21 @@ msgstr "Include"
 #. placeholder {0}: filter.mode === 'exclude' ? l({message: 'Exclude', comment: 'Advanced search filter'}) : l({message: 'Include', comment: 'Advanced search filter'})
 #: src/screens/Search/components/AdvancedSearchDialog/FilterBlock.tsx:44
 msgid "Include or exclude matching posts (currently: {0})"
-msgstr "Include or exclude matching posts (currently: {0})"
+msgstr "Include or exclude matching Waves (currently: {0})"
 
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:32
 msgid "Include posts and/or replies (currently: {currentLabel})"
-msgstr "Include posts and/or replies (currently: {currentLabel})"
+msgstr "Include Waves and/or replies (currently: {currentLabel})"
 
 #. Advanced search filter
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:305
 msgid "Include posts made since this date"
-msgstr "Include posts made since this date"
+msgstr "Include Waves made since this date"
 
 #. Advanced search filter
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:329
 msgid "Include posts made until this date"
-msgstr "Include posts made until this date"
+msgstr "Include Waves made until this date"
 
 #. Checkbox shown when reporting a video. The value is the current playback position, formatted as minutes:seconds.
 #: src/components/moderation/ReportDialog/index.tsx:713
@@ -7741,7 +7741,7 @@ msgstr "Introducing group chats"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:38
 msgid "Introducing saved posts AKA bookmarks"
-msgstr ""
+msgstr "Introducing saved Waves AKA bookmarks"
 
 #: src/screens/Login/LoginForm.tsx:151
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:80
@@ -7785,7 +7785,7 @@ msgstr ""
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
 msgid "Invite {name} to join Bluesky"
-msgstr ""
+msgstr "Invite {name} to join QuantWave"
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -7900,7 +7900,7 @@ msgstr "Join"
 #: src/screens/StarterPack/StarterPackScreen.tsx:468
 #: src/screens/StarterPack/StarterPackScreen.tsx:478
 msgid "Join Bluesky"
-msgstr ""
+msgstr "Join QuantWave"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:465
@@ -7982,7 +7982,7 @@ msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:78
 msgid "Labels applied to this post"
-msgstr "Labels applied to this post"
+msgstr "Labels applied to this Wave"
 
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
@@ -8061,7 +8061,7 @@ msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:167
 msgid "Learn more about Bluesky"
-msgstr ""
+msgstr "Learn more about QuantWave"
 
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
@@ -8101,12 +8101,12 @@ msgstr ""
 #: src/components/verification/VerifierDialog.tsx:123
 msgctxt "english-only-resource"
 msgid "Learn more about verification on Bluesky"
-msgstr ""
+msgstr "Learn more about verification on QuantWave"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
 msgid "Learn more about what is public on Bluesky."
-msgstr ""
+msgstr "Learn more about what is public on QuantWave."
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -8170,7 +8170,7 @@ msgstr "Leave this group chat"
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
 msgid "Leaving Bluesky"
-msgstr ""
+msgstr "Leaving QuantWave"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
@@ -8220,12 +8220,12 @@ msgstr ""
 
 #: src/components/ProgressGuide/List.tsx:108
 msgid "Like 10 posts"
-msgstr ""
+msgstr "Like 10 Waves"
 
 #: src/state/shell/progress-guide.tsx:215
 #: src/state/shell/progress-guide.tsx:220
 msgid "Like 10 posts to train the Discover feed"
-msgstr ""
+msgstr "Like 10 Waves to train the Discover feed"
 
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:595
 msgid "Like this feed"
@@ -8289,11 +8289,11 @@ msgstr ""
 #: src/screens/Settings/NotificationSettings/index.tsx:241
 #: src/screens/Settings/NotificationSettings/index.tsx:367
 msgid "Likes of your reposts"
-msgstr ""
+msgstr "Likes of your rewaves"
 
 #: src/screens/PostThread/components/LikesStat.tsx:31
 msgid "Likes on this post"
-msgstr ""
+msgstr "Likes on this Wave"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:96
 msgid "Limited profile"
@@ -8540,11 +8540,11 @@ msgstr ""
 #: src/screens/ProfileList/FeedSection.tsx:113
 #: src/view/com/feeds/FeedPage.tsx:180
 msgid "Load new posts"
-msgstr ""
+msgstr "Load new Waves"
 
 #: src/view/screens/Storybook/NewPostsPill.tsx:137
 msgid "Load new posts from the people you follow"
-msgstr "Load new posts from the people you follow"
+msgstr "Load new Waves from the people you follow"
 
 #: src/screens/ModerationInbox/Notice.tsx:168
 #: src/screens/ModerationInbox/Notice.tsx:177
@@ -8567,7 +8567,7 @@ msgstr ""
 
 #: src/features/followingV2/home/GapRow.tsx:56
 msgid "Loading more posts"
-msgstr "Loading more posts"
+msgstr "Loading more Waves"
 
 #: src/screens/ModerationInbox/Settings.tsx:164
 msgid "Loading notification settings"
@@ -8575,7 +8575,7 @@ msgstr "Loading notification settings"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
 msgid "Loading post interaction settings..."
-msgstr ""
+msgstr "Loading Wave interaction settings..."
 
 #: src/screens/Atmosphere/DiscoverTab/index.tsx:113
 msgid "Loading recommendations"
@@ -8591,7 +8591,7 @@ msgstr "Loads more people into this list"
 
 #: src/features/followingV2/home/GapRow.tsx:61
 msgid "Loads the posts missing between here and the posts below"
-msgstr "Loads the posts missing between here and the posts below"
+msgstr "Loads the Waves missing between here and the Waves below"
 
 #: src/screens/Messages/ConversationSettings/index.tsx:575
 msgid "Lock"
@@ -9120,7 +9120,7 @@ msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:269
 msgid "Mute this word in post text and tags"
-msgstr ""
+msgstr "Mute this word in Wave text and tags"
 
 #: src/components/dialogs/MutedWords.tsx:285
 msgid "Mute this word in tags only"
@@ -9159,7 +9159,7 @@ msgstr ""
 
 #: src/view/screens/ModerationMutedAccounts.tsx:191
 msgid "Muted accounts have their posts removed from your feed and from your notifications. Mutes are completely private."
-msgstr ""
+msgstr "Muted accounts have their Waves removed from your feed and from your notifications. Mutes are completely private."
 
 #. placeholder {0}: cause.source.list.name
 #: src/lib/moderation/useModerationCauseDescription.ts:90
@@ -9172,7 +9172,7 @@ msgstr ""
 
 #: src/screens/ProfileList/components/SubscribeMenu.tsx:106
 msgid "Muting is private. Muted accounts can interact with you, but you will not see their posts or receive notifications from them."
-msgstr ""
+msgstr "Muting is private. Muted accounts can interact with you, but you will not see their Waves or receive notifications from them."
 
 #: src/components/moderation/BlockDialog.tsx:174
 #: src/components/moderation/BlockDialog.tsx:325
@@ -9255,11 +9255,11 @@ msgstr "New"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:565
 msgid "New {count, plural, one {post} other {posts}} from {name}"
-msgstr "New {count, plural, one {post} other {posts}} from {name}"
+msgstr "New {count, plural, one {Wave} other {Waves}} from {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:593
 msgid "New {count, plural, one {post} other {posts}} from <0/>"
-msgstr "New {count, plural, one {post} other {posts}} from <0/>"
+msgstr "New {count, plural, one {Wave} other {Waves}} from <0/>"
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:162
 #: src/components/dms/dialogs/NewChatDialog.tsx:177
@@ -9358,7 +9358,7 @@ msgstr ""
 #: src/view/screens/Feeds.tsx:546
 #: src/view/screens/Profile.tsx:660
 msgid "New post"
-msgstr ""
+msgstr "New Wave"
 
 #: src/features/followingV2/home/FeedPage.tsx:192
 #: src/screens/Notifications/index.tsx:84
@@ -9366,31 +9366,31 @@ msgstr ""
 #: src/view/shell/desktop/LeftNav.tsx:661
 msgctxt "action"
 msgid "New post"
-msgstr ""
+msgstr "New Wave"
 
 #: src/components/NewPostsPill/index.tsx:236
 msgid "New posts"
-msgstr "New posts"
+msgstr "New Waves"
 
 #: src/view/screens/Storybook/NewPostsPill.tsx:136
 msgid "New posts are ready to load from the people you follow"
-msgstr "New posts are ready to load from the people you follow"
+msgstr "New Waves are ready to load from the people you follow"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:559
 msgid "New posts from {name} and {others, plural, one {# other} other {# others}}"
-msgstr "New posts from {name} and {others, plural, one {# other} other {# others}}"
+msgstr "New Waves from {name} and {others, plural, one {# other} other {# others}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:557
 msgid "New posts from {name} and {secondName}"
-msgstr "New posts from {name} and {secondName}"
+msgstr "New Waves from {name} and {secondName}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:577
 msgid "New posts from <0/> and <1/>"
-msgstr "New posts from <0/> and <1/>"
+msgstr "New Waves from <0/> and <1/>"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:582
 msgid "New posts from <0/> and <1>{others, plural, one {# other} other {# others}}</1>"
-msgstr "New posts from <0/> and <1>{others, plural, one {# other} other {# others}}</1>"
+msgstr "New Waves from <0/> and <1>{others, plural, one {# other} other {# others}}</1>"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:564
 msgid "New reply from {name}"
@@ -9406,7 +9406,7 @@ msgstr "New Starter Pack"
 
 #: src/screens/Login/LoginForm.tsx:546
 msgid "New to Bluesky? <0>Sign up</0>"
-msgstr "New to Bluesky? <0>Sign up</0>"
+msgstr "New to QuantWave? <0>Sign up</0>"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
@@ -9472,7 +9472,7 @@ msgstr "No activity yet."
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
 msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr ""
+msgstr "No ads, no invasive tracking, no engagement traps. QuantWave respects your time and attention."
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -9593,7 +9593,7 @@ msgstr ""
 #. Shown only in the rare case where we cannot fully populate the replies feed for a user. "Activity" means posts, replies, reposts, etc. This variant appears after some posts or replies have been shown.
 #: src/components/feeds/RepliesFeedLimited.tsx:15
 msgid "No more posts or replies found in recent activity. Older posts are unavailable at this time."
-msgstr "No more posts or replies found in recent activity. Older posts are unavailable at this time."
+msgstr "No more Waves or replies found in recent activity. Older Waves are unavailable at this time."
 
 #: src/components/contacts/screens/ViewMatches.tsx:571
 msgid "No name"
@@ -9627,7 +9627,7 @@ msgstr ""
 
 #: src/components/WhoCanReply.tsx:325
 msgid "No one but the author can quote this post."
-msgstr ""
+msgstr "No one but the author can quote this Wave."
 
 #: src/screens/Messages/components/ChatLocked.tsx:84
 msgid "No one can send messages"
@@ -9636,29 +9636,29 @@ msgstr "No one can send messages"
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
 msgid "No post filter"
-msgstr "No post filter"
+msgstr "No Wave filter"
 
 #: src/screens/Notifications/ActivityList.tsx:41
 msgid "No posts here"
-msgstr ""
+msgstr "No Waves here"
 
 #: src/screens/Notifications/components/ActivityEmptyMessage.tsx:48
 msgid "No posts here yet. Click the {bell} bell icon on someone’s profile to keep up with their activity."
-msgstr "No posts here yet. Click the {bell} bell icon on someone’s profile to keep up with their activity."
+msgstr "No Waves here yet. Click the {bell} bell icon on someone’s profile to keep up with their activity."
 
 #: src/screens/Notifications/components/ActivityEmptyMessage.tsx:53
 msgid "No posts here yet. Tap the {bell} bell icon on someone’s profile to keep up with their activity."
-msgstr "No posts here yet. Tap the {bell} bell icon on someone’s profile to keep up with their activity."
+msgstr "No Waves here yet. Tap the {bell} bell icon on someone’s profile to keep up with their activity."
 
 #. Shown only in the rare case where we cannot fully populate the replies feed for a user. "Activity" means posts, replies, reposts, etc. This variant appears when no posts or replies could be shown.
 #: src/components/feeds/RepliesFeedLimited.tsx:21
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
-msgstr "No posts or replies found in recent activity. Older posts are unavailable at this time."
+msgstr "No Waves or replies found in recent activity. Older Waves are unavailable at this time."
 
 #: src/screens/Profile/Sections/Feed.tsx:84
 #: src/view/screens/Profile.tsx:496
 msgid "No posts yet"
-msgstr ""
+msgstr "No Waves yet"
 
 #: src/view/com/post-thread/PostQuotes.tsx:140
 msgid "No quotes yet"
@@ -9687,7 +9687,7 @@ msgstr "No reports match this filter"
 
 #: src/view/com/post-thread/PostRepostedBy.tsx:90
 msgid "No reposts yet"
-msgstr ""
+msgstr "No rewaves yet"
 
 #: src/view/com/composer/text-input/mobile/Autocomplete.tsx:60
 #: src/view/com/composer/text-input/web/Autocomplete.tsx:193
@@ -9750,7 +9750,7 @@ msgstr "No trending topics are available right now."
 
 #: src/view/screens/Profile.tsx:565
 msgid "No video posts yet"
-msgstr ""
+msgstr "No video Waves yet"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Nobody"
@@ -9767,7 +9767,7 @@ msgstr ""
 
 #: src/view/com/post-thread/PostRepostedBy.tsx:92
 msgid "Nobody has reposted this yet. Maybe you should be the first!"
-msgstr ""
+msgstr "Nobody has rewaved this yet. Maybe you should be the first!"
 
 #: src/screens/StarterPack/Wizard/StepProfiles.tsx:113
 msgid "Nobody was found. Try searching for someone else."
@@ -9814,7 +9814,7 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:131
 msgid "Not ready to hit post? Keep your best ideas in Drafts until the timing is just right."
-msgstr ""
+msgstr "Not ready to hit Wave? Keep your best ideas in Drafts until the timing is just right."
 
 #: src/view/com/profile/ProfileMenu.tsx:630
 msgid "Note about sharing"
@@ -9822,11 +9822,11 @@ msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
 msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgstr "Note: QuantWave is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
 msgid "Note: This post is only visible to logged-in users."
-msgstr ""
+msgstr "Note: This Wave is only visible to logged-in users."
 
 #: src/screens/Bookmarks.tsx:294
 msgid "Nothing saved yet"
@@ -9924,7 +9924,7 @@ msgstr "On"
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
 msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgstr "On QuantWave, this means your Waves will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:58
 msgid "On this screen, you can discover apps, explore what people are making, and keep up with people you follow."
@@ -9970,7 +9970,7 @@ msgstr "One or more of your selected files are too large. Maximum size is {VIDEO
 
 #: src/view/com/composer/Composer.tsx:750
 msgid "One or more posts are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
-msgstr ""
+msgstr "One or more Waves are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
 
 #: src/view/com/composer/Composer.tsx:958
 msgid "One or more videos is missing alt text."
@@ -10031,15 +10031,15 @@ msgstr "Only people the chat owner follows can join"
 
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:23
 msgid "Only posts"
-msgstr "Only posts"
+msgstr "Only Waves"
 
 #: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:23
 msgid "Only posts with media"
-msgstr "Only posts with media"
+msgstr "Only Waves with media"
 
 #: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:24
 msgid "Only posts with videos"
-msgstr "Only posts with videos"
+msgstr "Only Waves with videos"
 
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:24
 msgid "Only replies"
@@ -10209,11 +10209,11 @@ msgstr ""
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:148
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
 msgid "Open post"
-msgstr "Open post"
+msgstr "Open Wave"
 
 #: src/components/PostControls/PostMenu/index.tsx:65
 msgid "Open post options menu"
-msgstr ""
+msgstr "Open Wave options menu"
 
 #: src/features/liveNow/components/LiveStatusDialog.tsx:216
 #: src/features/liveNow/components/LiveStatusDialog.tsx:226
@@ -10258,7 +10258,7 @@ msgstr "Open this group chat"
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
 msgid "Opens {0} outside Bluesky"
-msgstr "Opens {0} outside Bluesky"
+msgstr "Opens {0} outside QuantWave"
 
 #: src/view/shell/desktop/Feeds.tsx:188
 msgid "Opens {displayName} feed"
@@ -10266,7 +10266,7 @@ msgstr "Opens {displayName} feed"
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:63
 msgid "Opens a dialog to add a content warning to your post"
-msgstr ""
+msgstr "Opens a dialog to add a content warning to your Wave"
 
 #: src/screens/Login/LoginForm.tsx:583
 msgid "Opens a dialog to change the hosting provider you sign in to"
@@ -10274,7 +10274,7 @@ msgstr "Opens a dialog to change the hosting provider you sign in to"
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:152
 msgid "Opens a dialog to choose who can interact with this post"
-msgstr ""
+msgstr "Opens a dialog to choose who can interact with this Wave"
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:113
 msgid "Opens a dialog with more information about the Atmosphere"
@@ -10325,13 +10325,13 @@ msgstr "Opens device gallery to select up to {MAX_GALLERY_IMAGES, plural, other 
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:110
 msgid "Opens flow to create a new Bluesky account"
-msgstr ""
+msgstr "Opens flow to create a new QuantWave account"
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:124
 msgid "Opens flow to sign in to your existing Bluesky account"
-msgstr ""
+msgstr "Opens flow to sign in to your existing QuantWave account"
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -10356,7 +10356,7 @@ msgstr ""
 
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:198
 msgid "Opens post language settings"
-msgstr ""
+msgstr "Opens Wave language settings"
 
 #: src/components/dms/SystemMessageItem.tsx:61
 msgid "Opens profile"
@@ -10383,7 +10383,7 @@ msgstr "Opens the photos in a dialog"
 
 #: src/view/com/feeds/ComposerPrompt.tsx:162
 msgid "Opens the post composer"
-msgstr ""
+msgstr "Opens the Wave composer"
 
 #: src/view/com/composer/drafts/DraftItem.tsx:71
 msgid "Opens this draft in the composer"
@@ -10512,7 +10512,7 @@ msgstr ""
 
 #: src/screens/Messages/components/ChatDisabled.tsx:54
 msgid "Our moderators have reviewed reports and decided to disable your access to chats on Bluesky."
-msgstr ""
+msgstr "Our moderators have reviewed reports and decided to disable your access to chats on QuantWave."
 
 #: src/components/dialogs/StarterPackDialog.tsx:372
 msgid "Owner"
@@ -10796,7 +10796,7 @@ msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
 msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr ""
+msgstr "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of QuantWave."
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -10928,7 +10928,7 @@ msgstr "Please submit your report through the Report non-consensual intimate ima
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
 msgid "Please use the Bluesky mobile app to scan a QR code."
-msgstr "Please use the Bluesky mobile app to scan a QR code."
+msgstr "Please use the QuantWave mobile app to scan a QR code."
 
 #: src/screens/Settings/FindContactsSettings.tsx:113
 msgid "Please use the native app to import your contacts."
@@ -10965,56 +10965,56 @@ msgstr "Portrait, square, and landscape frames as plain children. The frames, no
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
 msgid "Post"
-msgstr "Post"
+msgstr "Wave"
 
 #: src/view/com/composer/Composer.tsx:1921
 msgctxt "action"
 msgid "Post"
-msgstr ""
+msgstr "Wave"
 
 #: src/screens/PostThread/index.tsx:578
 msgctxt "description"
 msgid "Post"
-msgstr ""
+msgstr "Wave"
 
 #. Screen reader label indicating post count in a thread, e.g., the 3rd post of 5 total is 'Post 3 of 5'
 #: src/screens/PostThread/components/ThreadItemPostNumber.tsx:130
 msgctxt "post-number-in-thread"
 msgid "Post {index} of {count}"
-msgstr "Post {index} of {count}"
+msgstr "Wave {index} of {count}"
 
 #: src/view/screens/Profile.tsx:542
 #: src/view/screens/Profile.tsx:543
 msgid "Post a photo"
-msgstr ""
+msgstr "Wave a photo"
 
 #: src/view/screens/Profile.tsx:569
 #: src/view/screens/Profile.tsx:570
 msgid "Post a video"
-msgstr ""
+msgstr "Wave a video"
 
 #. Tab label in Notifications that shows new posts from accounts you get activity notifications for. Space is tight, so keep it as short as possible.
 #: src/screens/Notifications/index.tsx:142
 msgctxt "notifications tab"
 msgid "Post alerts"
-msgstr "Post alerts"
+msgstr "Wave alerts"
 
 #: src/view/com/composer/Composer.tsx:1919
 msgctxt "action"
 msgid "Post All"
-msgstr ""
+msgstr "Wave All"
 
 #: src/view/com/composer/Composer.tsx:1576
 msgid "Post anyway"
-msgstr "Post anyway"
+msgstr "Wave anyway"
 
 #: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:22
 msgid "Post blocked"
-msgstr ""
+msgstr "Wave blocked"
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
 msgid "Post by {authorName}"
-msgstr "Post by {authorName}"
+msgstr "Wave by {authorName}"
 
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
@@ -11024,100 +11024,100 @@ msgstr "Post by {authorName}"
 #: src/Navigation.tsx:331
 #: src/Navigation.tsx:338
 msgid "Post by @{0}"
-msgstr ""
+msgstr "Wave by @{0}"
 
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:63
 msgid "Post by @{0} on Bluesky"
-msgstr "Post by @{0} on Bluesky"
+msgstr "Wave by @{0} on QuantWave"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
 msgctxt "toast"
 msgid "Post deleted"
-msgstr ""
+msgstr "Wave deleted"
 
 #: src/lib/api/index.ts:195
 msgid "Post failed to upload. Please check your Internet connection and try again."
-msgstr ""
+msgstr "Wave failed to upload. Please check your Internet connection and try again."
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
 #: src/screens/PostThread/components/ThreadItemPost.tsx:121
 #: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
 #: src/screens/VideoFeed/index.tsx:593
 msgid "Post has been deleted"
-msgstr ""
+msgstr "Wave has been deleted"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:127
 #: src/lib/moderation/useModerationCauseDescription.ts:104
 msgid "Post Hidden by Muted Word"
-msgstr ""
+msgstr "Wave Hidden by Muted Word"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:130
 #: src/lib/moderation/useModerationCauseDescription.ts:113
 msgid "Post Hidden by You"
-msgstr ""
+msgstr "Wave Hidden by You"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
 msgid "Post interaction settings"
-msgstr ""
+msgstr "Wave interaction settings"
 
 #: src/Navigation.tsx:251
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Post Interaction Settings"
-msgstr ""
+msgstr "Wave Interaction Settings"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
 msgid "Post it to Bluesky or share anywhere."
-msgstr "Post it to Bluesky or share anywhere."
+msgstr "Wave it to QuantWave or share anywhere."
 
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
 msgid "Post language selection"
-msgstr ""
+msgstr "Wave language selection"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:393
 #: src/screens/Messages/components/InviteLinkDialog.tsx:409
 msgid "Post link"
-msgstr "Post link"
+msgstr "Wave link"
 
 #: src/screens/PostThread/components/ThreadError.tsx:33
 #: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
 msgid "Post not found"
-msgstr ""
+msgstr "Wave not found"
 
 #: src/state/queries/pinned-post.ts:91
 msgctxt "toast"
 msgid "Post pinned"
-msgstr ""
+msgstr "Wave pinned"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
 msgid "Post to Bluesky"
-msgstr "Post to Bluesky"
+msgstr "Wave to QuantWave"
 
 #. Include search results with or without replies
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
 msgid "Post type"
-msgstr "Post type"
+msgstr "Wave type"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:157
 msgid "Post unavailable"
-msgstr "Post unavailable"
+msgstr "Wave unavailable"
 
 #: src/state/queries/pinned-post.ts:93
 msgctxt "toast"
 msgid "Post unpinned"
-msgstr ""
+msgstr "Wave unpinned"
 
 #. Name for a feature flag
 #: src/analytics/features/index.ts:132
 msgid "Post view counts"
-msgstr "Post view counts"
+msgstr "Wave view counts"
 
 #. Shown in place of the text of a post that has no text, only images, video, a link or a quoted post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:214
 msgid "Post with media"
-msgstr "Post with media"
+msgstr "Wave with media"
 
 #. placeholder {0}: i18n.date(POSTED_AT, { month: 'short', day: 'numeric', year: 'numeric', })
 #. placeholder {0}: i18n.date(new Date(record.createdAt), {dateStyle: 'medium'})
@@ -11134,19 +11134,19 @@ msgstr "Posted {0}"
 #: src/screens/StarterPack/StarterPackScreen.tsx:195
 #: src/view/screens/Profile.tsx:269
 msgid "Posts"
-msgstr ""
+msgstr "Waves"
 
 #: src/components/dialogs/MutedWords.tsx:125
 msgid "Posts can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many posts, since it can result in no posts being shown."
-msgstr ""
+msgstr "Waves can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many Waves, since it can result in no Waves being shown."
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:74
 msgid "Posts hidden"
-msgstr ""
+msgstr "Waves hidden"
 
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:214
 msgid "Posts, Replies"
-msgstr "Posts, Replies"
+msgstr "Waves, Replies"
 
 #: src/components/dialogs/LinkWarning.tsx:89
 msgid "Potentially misleading link"
@@ -11310,7 +11310,7 @@ msgstr "Pronouns"
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:161
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
 msgid "Psst! You can edit who can interact with this post."
-msgstr ""
+msgstr "Psst! You can edit who can interact with this Wave."
 
 #: src/view/com/lists/MyLists.tsx:80
 msgid "Public, sharable lists of users to mute or block in bulk."
@@ -11331,12 +11331,12 @@ msgstr "Publication options"
 #. Accessibility label for button to publish a single post
 #: src/view/com/composer/Composer.tsx:1905
 msgid "Publish post"
-msgstr ""
+msgstr "Publish Wave"
 
 #. Accessibility label for button to publish multiple posts in a thread
 #: src/view/com/composer/Composer.tsx:1900
 msgid "Publish posts"
-msgstr ""
+msgstr "Publish Waves"
 
 #. Accessibility label for button to publish multiple replies in a thread
 #: src/view/com/composer/Composer.tsx:1889
@@ -11384,15 +11384,15 @@ msgstr ""
 #: src/components/PostControls/RepostButtonMenu.tsx:99
 #: src/view/com/composer/drafts/DraftItem.tsx:138
 msgid "Quote post"
-msgstr ""
+msgstr "Quote Wave"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
 msgid "Quote post was re-attached"
-msgstr ""
+msgstr "Quote Wave was re-attached"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:344
 msgid "Quote post was successfully detached"
-msgstr ""
+msgstr "Quote Wave was successfully detached"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:158
 #: src/components/PostControls/RepostButton.tsx:176
@@ -11400,7 +11400,7 @@ msgstr ""
 #: src/components/PostControls/RepostButtonMenu.tsx:94
 #: src/components/PostControls/RepostButtonMenu.tsx:99
 msgid "Quote posts disabled"
-msgstr ""
+msgstr "Quote Waves disabled"
 
 #: src/lib/hooks/useNotificationHandler.ts:187
 #: src/screens/Post/PostQuotes.tsx:33
@@ -11411,7 +11411,7 @@ msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:446
 msgid "Quotes of this post"
-msgstr ""
+msgstr "Quotes of this Wave"
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:618
 msgid "Rate limit exceeded – you've tried to change your handle too many times in a short period. Please wait a minute before trying again."
@@ -11496,17 +11496,17 @@ msgstr "Read our Terms of Service"
 
 #: src/view/com/auth/SplashScreen.web.tsx:172
 msgid "Read the Bluesky blog"
-msgstr ""
+msgstr "Read the QuantWave blog"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:53
 #: src/screens/Signup/StepInfo/Policies.tsx:79
 msgid "Read the Bluesky Privacy Policy"
-msgstr ""
+msgstr "Read the QuantWave Privacy Policy"
 
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
 msgid "Read the Bluesky Terms of Service"
-msgstr ""
+msgstr "Read the QuantWave Terms of Service"
 
 #: src/components/WelcomeModal.tsx:148
 msgid "Real conversations."
@@ -11717,7 +11717,7 @@ msgstr ""
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:88
 #: src/screens/Bookmarks.tsx:254
 msgid "Remove from saved posts"
-msgstr ""
+msgstr "Remove from saved Waves"
 
 #: src/components/FeedCard.tsx:401
 msgid "Remove from your feeds?"
@@ -11766,7 +11766,7 @@ msgstr "Remove pronouns"
 #: src/components/PostControls/RepostButton.tsx:154
 #: src/components/PostControls/RepostButton.tsx:164
 msgid "Remove repost"
-msgstr ""
+msgstr "Remove rewave"
 
 #: src/components/contacts/screens/ViewMatches.tsx:508
 #: src/screens/Settings/FindContactsSettings.tsx:357
@@ -11820,7 +11820,7 @@ msgstr ""
 #: src/components/PostControls/BookmarkButton.tsx:129
 #: src/screens/Bookmarks.tsx:213
 msgid "Removed from saved posts"
-msgstr ""
+msgstr "Removed from saved Waves"
 
 #: src/components/dialogs/StarterPackDialog.tsx:281
 #: src/components/StarterPack/Main/ProfilesList.tsx:170
@@ -11835,7 +11835,7 @@ msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:100
 msgid "Removed post"
-msgstr "Removed post"
+msgstr "Removed Wave"
 
 #: src/screens/Moderation/index.tsx:224
 msgid "Removed unavailable services"
@@ -11879,21 +11879,21 @@ msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:166
 msgid "replied to a blocked post"
-msgstr "replied to a blocked post"
+msgstr "replied to a blocked Wave"
 
 #: src/components/Post/PostRepliedTo.tsx:28
 msgctxt "description"
 msgid "Replied to a blocked post"
-msgstr ""
+msgstr "Replied to a blocked Wave"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:171
 msgid "replied to a deleted post"
-msgstr "replied to a deleted post"
+msgstr "replied to a deleted Wave"
 
 #: src/components/Post/PostRepliedTo.tsx:30
 msgctxt "description"
 msgid "Replied to a post"
-msgstr ""
+msgstr "Replied to a Wave"
 
 #: src/components/Post/PostRepliedTo.tsx:36
 msgctxt "description"
@@ -11939,7 +11939,7 @@ msgstr ""
 
 #: src/components/WhoCanReply.tsx:303
 msgid "Replies to this post are disabled."
-msgstr ""
+msgstr "Replies to this Wave are disabled."
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
@@ -12061,7 +12061,7 @@ msgstr "Report photo"
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
 msgid "Report post"
-msgstr ""
+msgstr "Report Wave"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:158
 msgid "Report publication"
@@ -12131,7 +12131,7 @@ msgstr "Report this photo"
 
 #: src/components/moderation/ReportDialog/copy.ts:32
 msgid "Report this post"
-msgstr ""
+msgstr "Report this Wave"
 
 #: src/components/moderation/ReportDialog/copy.ts:68
 msgid "Report this publication"
@@ -12160,74 +12160,74 @@ msgstr "Reporting restricted"
 #: src/components/PostControls/RepostButtonMenu.tsx:87
 msgctxt "action"
 msgid "Repost"
-msgstr ""
+msgstr "Rewave"
 
 #. Accessibility label for the repost button when the post has not been reposted, verb form followed by number of reposts and noun form
 #. placeholder {0}: repostCount || 0
 #: src/components/PostControls/RepostButton.tsx:81
 msgid "Repost ({0, plural, one {# repost} other {# reposts}})"
-msgstr ""
+msgstr "Rewave ({0, plural, one {# rewave} other {# rewaves}})"
 
 #: src/components/PostControls/RepostButton.tsx:147
 #: src/components/PostControls/RepostButtonMenu.tsx:44
 #: src/components/PostControls/RepostButtonMenu.tsx:112
 #: src/screens/StarterPack/StarterPackScreen.tsx:594
 msgid "Repost or quote post"
-msgstr ""
+msgstr "Rewave or quote Wave"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:85
 msgctxt "Toast after undoing a repost"
 msgid "Repost removed"
-msgstr "Repost removed"
+msgstr "Rewave removed"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:94
 msgctxt "Toast after reposting"
 msgid "Reposted"
-msgstr "Reposted"
+msgstr "Rewaved"
 
 #: src/screens/Post/PostRepostedBy.tsx:33
 msgid "Reposted By"
-msgstr ""
+msgstr "Rewaved By"
 
 #: src/view/com/posts/PostFeedReason.tsx:80
 #: src/view/com/posts/PostFeedReason.tsx:99
 msgid "Reposted by {reposter}"
-msgstr ""
+msgstr "Rewaved by {reposter}"
 
 #: src/view/com/posts/PostFeedReason.tsx:80
 #: src/view/com/posts/PostFeedReason.tsx:97
 msgid "Reposted by you"
-msgstr ""
+msgstr "Rewaved by you"
 
 #: src/lib/hooks/useNotificationHandler.ts:166
 #: src/screens/Settings/NotificationSettings/index.tsx:217
 #: src/screens/Settings/NotificationSettings/index.tsx:358
 msgid "Reposts"
-msgstr ""
+msgstr "Rewaves"
 
 #: src/components/Pills.tsx:230
 msgid "Reposts Hidden"
-msgstr "Reposts Hidden"
+msgstr "Rewaves Hidden"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:425
 msgid "Reposts of this post"
-msgstr ""
+msgstr "Rewaves of this Wave"
 
 #: src/lib/hooks/useNotificationHandler.ts:208
 #: src/screens/Settings/NotificationSettings/index.tsx:254
 #: src/screens/Settings/NotificationSettings/index.tsx:376
 msgid "Reposts of your reposts"
-msgstr ""
+msgstr "Rewaves of your rewaves"
 
 #: src/view/com/profile/ProfileMenu.tsx:192
 msgctxt "toast"
 msgid "Reposts will be hidden in feeds"
-msgstr "Reposts will be hidden in feeds"
+msgstr "Rewaves will be hidden in feeds"
 
 #: src/view/com/profile/ProfileMenu.tsx:177
 msgctxt "toast"
 msgid "Reposts will be shown in feeds"
-msgstr "Reposts will be shown in feeds"
+msgstr "Rewaves will be shown in feeds"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:464
 msgid "Request access to group chat"
@@ -12357,7 +12357,7 @@ msgstr "Restore the {defaultChannel} deployment"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:102
 msgid "Restored post"
-msgstr "Restored post"
+msgstr "Restored Wave"
 
 #: src/screens/Settings/FindContactsSettings.tsx:556
 #: src/screens/Settings/FindContactsSettings.tsx:572
@@ -12558,7 +12558,7 @@ msgstr ""
 #. Description of a feature flag (Keep your place in the Following feed)
 #: src/analytics/features/index.ts:120
 msgid "Save your position in the Following feed between sessions. New posts wait above you until you’re ready to view them."
-msgstr "Save your position in the Following feed between sessions. New posts wait above you until you’re ready to view them."
+msgstr "Save your position in the Following feed between sessions. New Waves wait above you until you’re ready to view them."
 
 #. Share menu toggle label once the post is in saved posts; tapping again removes it
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:78
@@ -12580,7 +12580,7 @@ msgstr ""
 #: src/Navigation.tsx:630
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Posts"
-msgstr ""
+msgstr "Saved Waves"
 
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:144
 #: src/screens/ProfileList/components/Header.tsx:93
@@ -12661,7 +12661,7 @@ msgstr ""
 #: src/Navigation.tsx:310
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s posts"
-msgstr ""
+msgstr "Search @{0}'s Waves"
 
 #: src/components/ProgressGuide/FollowDialog.tsx:693
 msgid "Search by name or interest"
@@ -12736,12 +12736,12 @@ msgstr ""
 
 #: src/screens/Profile/ProfileSearch.tsx:36
 msgid "Search my posts"
-msgstr ""
+msgstr "Search my Waves"
 
 #: src/view/com/profile/ProfileMenu.tsx:341
 #: src/view/com/profile/ProfileMenu.tsx:344
 msgid "Search posts"
-msgstr ""
+msgstr "Search Waves"
 
 #: src/components/dialogs/SearchablePeopleList.tsx:683
 #: src/components/dms/components/UserSearchInput.tsx:62
@@ -12770,37 +12770,37 @@ msgstr ""
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:114
 msgid "See {0} posts"
-msgstr ""
+msgstr "See {0} Waves"
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:131
 msgid "See {0} posts by user"
-msgstr ""
+msgstr "See {0} Waves by user"
 
 #: src/components/RichTextTag.tsx:122
 msgid "See {tag} posts"
-msgstr ""
+msgstr "See {tag} Waves"
 
 #: src/components/RichTextTag.tsx:140
 msgid "See {tag} posts by user"
-msgstr ""
+msgstr "See {tag} Waves by user"
 
 #: src/components/RichTextTag.tsx:124
 msgid "See #{tag} posts"
-msgstr ""
+msgstr "See #{tag} Waves"
 
 #: src/components/RichTextTag.tsx:142
 msgid "See #{tag} posts by user"
-msgstr ""
+msgstr "See #{tag} Waves by user"
 
 #. Description of a feature flag (Post view counts)
 #: src/analytics/features/index.ts:138
 msgid "See how often your posts were seen."
-msgstr "See how often your posts were seen."
+msgstr "See how often your Waves were seen."
 
 #: src/view/com/auth/SplashScreen.web.tsx:177
 msgid "See jobs at Bluesky"
-msgstr ""
+msgstr "See jobs at QuantWave"
 
 #: src/components/FeedInterstitials.tsx:496
 #: src/components/FeedInterstitials.tsx:555
@@ -12974,7 +12974,7 @@ msgstr ""
 
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:91
 msgid "Select post language"
-msgstr ""
+msgstr "Select Wave language"
 
 #: src/screens/Settings/LanguageSettings.tsx:152
 msgid "Select primary language"
@@ -12995,7 +12995,7 @@ msgstr "Select the source language"
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:77
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:136
 msgid "Select up to 3 languages used in this post"
-msgstr ""
+msgstr "Select up to 3 languages used in this Wave"
 
 #: src/components/dialogs/MutedWords.tsx:253
 msgid "Select what content this mute word should apply to."
@@ -13064,12 +13064,12 @@ msgstr ""
 
 #: src/components/ShareDialog/RecentChats.tsx:221
 msgid "Send post to {name}"
-msgstr ""
+msgstr "Send Wave to {name}"
 
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:160
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:169
 msgid "Send post to..."
-msgstr ""
+msgstr "Send Wave to..."
 
 #: src/components/moderation/ReportDialog/index.tsx:1075
 msgid "Send report to {title}"
@@ -13123,7 +13123,7 @@ msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
 msgid "Set precisely which groups of people can reply to your post"
-msgstr ""
+msgstr "Set precisely which groups of people can reply to your Wave"
 
 #: src/screens/Onboarding/Layout.tsx:95
 msgid "Set up your account"
@@ -13131,7 +13131,7 @@ msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
 msgid "Set who can reply to your post"
-msgstr ""
+msgstr "Set who can reply to your Wave"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:290
 msgid "Set your birthdate below and we'll get you back to posting and exploring in no time!"
@@ -13162,7 +13162,7 @@ msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:87
 msgid "Settings for allowing others to be notified of your posts"
-msgstr ""
+msgstr "Settings for allowing others to be notified of your Waves"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:157
 msgid "Settings for like notifications"
@@ -13182,7 +13182,7 @@ msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:236
 msgid "Settings for notifications for likes of your reposts"
-msgstr ""
+msgstr "Settings for notifications for likes of your rewaves"
 
 #: src/screens/Messages/Settings.tsx:280
 #: src/screens/Settings/NotificationSettings/index.tsx:279
@@ -13196,7 +13196,7 @@ msgstr "Settings for notifications for new messages"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:249
 msgid "Settings for notifications for reposts of your reposts"
-msgstr ""
+msgstr "Settings for notifications for rewaves of your rewaves"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:201
 msgid "Settings for quote notifications"
@@ -13208,7 +13208,7 @@ msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:212
 msgid "Settings for repost notifications"
-msgstr ""
+msgstr "Settings for rewave notifications"
 
 #: src/screens/ModerationInteractionSettings/index.tsx:106
 msgctxt "toast"
@@ -13291,7 +13291,7 @@ msgstr "Share my profile"
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:116
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:119
 msgid "Share post at:// URI"
-msgstr ""
+msgstr "Share Wave at:// URI"
 
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:137
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:152
@@ -13318,7 +13318,7 @@ msgstr "Share this Starter Pack"
 
 #: src/components/StarterPack/ShareDialog.tsx:87
 msgid "Share this Starter Pack and help people join your community on Bluesky."
-msgstr "Share this Starter Pack and help people join your community on Bluesky."
+msgstr "Share this Starter Pack and help people join your community on QuantWave."
 
 #: src/components/ShareDialog/ShareRow.tsx:277
 msgid "Share to {label}"
@@ -13453,7 +13453,7 @@ msgstr ""
 #: src/features/followingV2/home/GapRow.tsx:59
 #: src/features/followingV2/home/GapRow.tsx:85
 msgid "Show more posts"
-msgstr "Show more posts"
+msgstr "Show more Waves"
 
 #: src/screens/PostThread/components/ThreadItemShowOtherReplies.tsx:15
 msgid "Show more replies"
@@ -13465,12 +13465,12 @@ msgstr "Show or hide the intro card"
 
 #: src/screens/Settings/ThreadPreferences.tsx:99
 msgid "Show post replies in a threaded tree view"
-msgstr ""
+msgstr "Show Wave replies in a threaded tree view"
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:108
 #: src/screens/Settings/FollowingFeedPreferences.tsx:118
 msgid "Show quote posts"
-msgstr ""
+msgstr "Show quote Waves"
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 #: src/screens/Settings/FollowingFeedPreferences.tsx:82
@@ -13489,12 +13489,12 @@ msgstr ""
 #: src/screens/Settings/FollowingFeedPreferences.tsx:90
 #: src/screens/Settings/FollowingFeedPreferences.tsx:100
 msgid "Show reposts"
-msgstr ""
+msgstr "Show rewaves"
 
 #: src/view/com/profile/ProfileMenu.tsx:461
 #: src/view/com/profile/ProfileMenu.tsx:467
 msgid "Show reposts in feeds"
-msgstr "Show reposts in feeds"
+msgstr "Show rewaves in feeds"
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:133
 #: src/screens/Settings/FollowingFeedPreferences.tsx:143
@@ -13530,7 +13530,7 @@ msgstr "Shows how view counts work"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:627
 msgid "Shows information about when this post was created"
-msgstr ""
+msgstr "Shows information about when this Wave was created"
 
 #: src/screens/Settings/Settings.tsx:136
 msgid "Shows other accounts you can switch to"
@@ -13596,7 +13596,7 @@ msgstr ""
 
 #: src/components/dialogs/Signin.tsx:47
 msgid "Sign in to Bluesky or create a new account"
-msgstr ""
+msgstr "Sign in to QuantWave or create a new account"
 
 #: src/screens/Messages/JoinRequest.tsx:219
 msgid "Sign in to request access to this group chat."
@@ -13605,7 +13605,7 @@ msgstr "Sign in to request access to this group chat."
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:585
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
 msgid "Sign in to view post"
-msgstr ""
+msgstr "Sign in to view Wave"
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
 #: src/screens/Settings/Settings.tsx:295
@@ -13672,7 +13672,7 @@ msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1574
 msgid "Skip empty posts?"
-msgstr "Skip empty posts?"
+msgstr "Skip empty Waves?"
 
 #: src/screens/Onboarding/StepFinished/index.tsx:294
 #: src/screens/Onboarding/StepFinished/index.tsx:320
@@ -13711,7 +13711,7 @@ msgstr ""
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:218
 msgid "So many thoughts, you should post one"
-msgstr ""
+msgstr "So many thoughts, you should send a Wave"
 
 #: src/screens/Atmosphere/components/appCategories.ts:14
 msgid "Social"
@@ -13724,7 +13724,7 @@ msgstr ""
 #. Name for a feature flag
 #: src/analytics/features/index.ts:96
 msgid "Social proofing on posts"
-msgstr "Social proofing on posts"
+msgstr "Social proofing on Waves"
 
 #: src/lib/interests.ts:58
 msgid "Software Dev"
@@ -13864,7 +13864,7 @@ msgstr ""
 
 #: src/screens/Settings/ThreadPreferences.tsx:49
 msgid "Sort replies to the same post by:"
-msgstr ""
+msgstr "Sort replies to the same Wave by:"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:197
 #: src/components/moderation/ModerationDetailsDialog.tsx:272
@@ -13887,7 +13887,7 @@ msgstr ""
 #. Description of a feature flag (Social proofing on posts)
 #: src/analytics/features/index.ts:102
 msgid "Spot posts your friends and follows have liked."
-msgstr "Spot posts your friends and follows have liked."
+msgstr "Spot Waves your friends and follows have liked."
 
 #: src/components/Gallery/Storybook.tsx:212
 msgid "Square frame"
@@ -14024,7 +14024,7 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
 msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
-msgstr ""
+msgstr "Streaming on Twitch? Set your live status on QuantWave to add a badge to your avatar. Tapping it takes people straight to your stream."
 
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
@@ -14257,7 +14257,7 @@ msgstr "Tall card"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
 msgid "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
-msgstr "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgstr "Tap below to allow QuantWave to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
 
 #: src/components/dms/MessageItem.tsx:697
 msgid "Tap for details"
@@ -14281,7 +14281,7 @@ msgstr "Tap here to update your location with GPS."
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
 msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr ""
+msgstr "Tap to acknowledge that you understand and agree to these updates and continue using QuantWave"
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14418,11 +14418,11 @@ msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
 msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
-msgstr "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
+msgstr "Thanks for helping keep QuantWave safe. This Wave violated our <0>Community Guidelines</0>."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
 msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
-msgstr "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgstr "Thanks for helping keep QuantWave safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
 msgid "Thanks for your feedback!"
@@ -14500,7 +14500,7 @@ msgstr "The appeal window has closed."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:36
 msgid "The Atmosphere is an open network of connected apps. Bluesky is one of them, so you’re already part of it!"
-msgstr "The Atmosphere is an open network of connected apps. Bluesky is one of them, so you’re already part of it!"
+msgstr "The Atmosphere is an open network of connected apps. QuantWave is one of them, so you’re already part of it!"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:139
 #: src/lib/moderation/useModerationCauseDescription.ts:126
@@ -14513,11 +14513,11 @@ msgstr ""
 
 #: src/screens/Moderation/index.tsx:468
 msgid "The Bluesky web application"
-msgstr ""
+msgstr "The QuantWave web application"
 
 #: src/components/Gallery/Storybook.tsx:290
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
-msgstr "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
+msgstr "The carousel used for Wave images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
 
 #: src/view/screens/CommunityGuidelines.tsx:32
 msgid "The Community Guidelines have been moved to <0/>"
@@ -14541,7 +14541,7 @@ msgstr ""
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
 msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr ""
+msgstr "The experience is better in the app. Download QuantWave now and we'll pick back up where you left off."
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -14549,7 +14549,7 @@ msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:64
 msgid "The following labels were applied to this post."
-msgstr "The following labels were applied to this post."
+msgstr "The following labels were applied to this Wave."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:63
 msgid "The following labels were applied to your account."
@@ -14561,7 +14561,7 @@ msgstr ""
 
 #: src/screens/ModerationInteractionSettings/index.tsx:44
 msgid "The following settings will be used as your defaults when creating new posts. You can edit these for a specific post from the composer."
-msgstr ""
+msgstr "The following settings will be used as your defaults when creating new Waves. You can edit these for a specific Wave from the composer."
 
 #: src/components/Gallery/Storybook.tsx:744
 msgid "The gallery fills whatever width it has. Inside a bleed ancestor, the first and last items line up with the padded content while the rest run to the outer edge."
@@ -14582,7 +14582,7 @@ msgstr "The moderation service is temporarily unavailable. Please try again late
 
 #: src/view/com/composer/select-language/SuggestedLanguage.tsx:403
 msgid "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
-msgstr "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
+msgstr "The Wave you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
 
 #: src/view/screens/PrivacyPolicy.tsx:29
 msgid "The Privacy Policy has been moved to <0/>"
@@ -14705,7 +14705,7 @@ msgstr ""
 #: src/screens/Search/Explore.tsx:1052
 #: src/view/com/posts/PostFeed.tsx:828
 msgid "There was an issue fetching posts. Tap here to try again."
-msgstr ""
+msgstr "There was an issue fetching Waves. Tap here to try again."
 
 #: src/view/com/lists/ListMembers.tsx:180
 msgid "There was an issue fetching the list. Tap here to try again."
@@ -14780,7 +14780,7 @@ msgstr ""
 
 #: src/screens/SignupQueued.tsx:148
 msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr ""
+msgstr "There's been a rush of new users to QuantWave! We'll activate your account as soon as we can."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:50
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
@@ -14875,16 +14875,16 @@ msgstr ""
 #: src/features/liveNow/components/GoLiveDisabledDialog.tsx:112
 #: src/screens/Messages/components/ChatDisabled.tsx:135
 msgid "This appeal will be sent to Bluesky's moderation service."
-msgstr ""
+msgstr "This appeal will be sent to QuantWave's moderation service."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
 msgid "This author has chosen to make their posts visible only to people who are signed in."
-msgstr ""
+msgstr "This author has chosen to make their Waves visible only to people who are signed in."
 
 #: src/screens/Profile/components/GermButton.tsx:284
 msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr ""
+msgstr "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your QuantWave account from Germ DM altogether by clicking the button below."
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -14949,7 +14949,7 @@ msgstr ""
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
 msgid "This content is not viewable without a Bluesky account."
-msgstr ""
+msgstr "This content is not viewable without a QuantWave account."
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -14974,7 +14974,7 @@ msgstr "This exact phrase"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:56
 msgid "This feature allows users to receive notifications for your new posts and replies. Who do you want to enable this for?"
-msgstr ""
+msgstr "This feature allows users to receive notifications for your new Waves and replies. Who do you want to enable this for?"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:170
 msgid "This feature is in beta. You can read more about repository exports in <0>this blogpost</0>."
@@ -15041,7 +15041,7 @@ msgstr ""
 
 #: src/screens/Settings/AutomationLabelSettings.tsx:174
 msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and posts. It can be turned on or off at any time."
-msgstr "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and posts. It can be turned on or off at any time."
+msgstr "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and Waves. It can be turned on or off at any time."
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:254
 msgid "This label was applied by the author."
@@ -15054,7 +15054,7 @@ msgstr ""
 #: src/components/moderation/LabelsOnMeDialog.tsx:156
 #: src/components/moderation/ModerationDetailsDialog.tsx:231
 msgid "This label was applied to the entire user account and will appear on all posts."
-msgstr "This label was applied to the entire user account and will appear on all posts."
+msgstr "This label was applied to the entire user account and will appear on all Waves."
 
 #: src/screens/Profile/Sections/Labels.tsx:219
 msgid "This labeler hasn't declared what labels it publishes, and may not be active."
@@ -15062,7 +15062,7 @@ msgstr ""
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
 msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
-msgstr "This link can’t be added. It goes to a site that’s blocked on Bluesky."
+msgstr "This link can’t be added. It goes to a site that’s blocked on QuantWave."
 
 #: src/components/dialogs/LinkWarning.tsx:95
 msgid "This link is taking you to the following website:"
@@ -15071,11 +15071,11 @@ msgstr ""
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
 msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr ""
+msgstr "This list – created by <0>{0}</0> – contains possible violations of QuantWave's community guidelines in its name or description."
 
 #: src/screens/List/ListHiddenScreen.tsx:149
 msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr ""
+msgstr "This list – created by you – contains possible violations of QuantWave's community guidelines in its name or description."
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -15111,28 +15111,28 @@ msgstr "This person is blocking you"
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:667
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr ""
+msgstr "This Wave claims to have been created on <0>{0}</0>, but was first seen by QuantWave on <1>{1}</1>."
 
 #: src/components/WhoCanReply.tsx:296
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
-msgstr ""
+msgstr "This Wave has an unknown type of threadgate on it. Your app may be out of date."
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:203
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:68
 msgid "This post is only visible to logged-in users."
-msgstr ""
+msgstr "This Wave is only visible to logged-in users."
 
 #: src/screens/Bookmarks.tsx:250
 msgid "This post was deleted by its author"
-msgstr ""
+msgstr "This Wave was deleted by its author"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
 msgid "This post will be hidden from feeds and threads. This cannot be undone."
-msgstr ""
+msgstr "This Wave will be hidden from feeds and threads. This cannot be undone."
 
 #: src/view/com/composer/Composer.tsx:1145
 msgid "This post's author has disabled quote posts."
-msgstr ""
+msgstr "This Wave's author has disabled quote Waves."
 
 #: src/view/com/profile/ProfileMenu.tsx:623
 msgid "This profile is only visible to logged-in users."
@@ -15230,7 +15230,7 @@ msgstr "This video can’t be previewed in your browser. It will still be upload
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
 msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
-msgstr "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
+msgstr "This view count estimates how often your Wave was seen in QuantWave’s apps. Only you can see this number."
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
 msgid "This will create a new list with the same name, description, and members as this Starter Pack."
@@ -15243,7 +15243,7 @@ msgstr ""
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
 msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr ""
+msgstr "This will irreversibly delete your QuantWave account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:701
@@ -15252,7 +15252,7 @@ msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:861
 msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
-msgstr ""
+msgstr "This will remove your Wave from this quote Wave for all users, and replace it with a placeholder."
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:25
 #: src/screens/PostThread/components/HeaderDropdown.tsx:28
@@ -15428,7 +15428,7 @@ msgstr "Trending GIFs"
 
 #: src/features/trendingWidget/Sync.native.tsx:46
 msgid "Trending on Bluesky"
-msgstr "Trending on Bluesky"
+msgstr "Trending on QuantWave"
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:94
@@ -15510,7 +15510,7 @@ msgstr ""
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
 msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr ""
+msgstr "Unable to access location. You'll need to visit your system settings to enable location services for QuantWave."
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -15658,13 +15658,13 @@ msgstr "Undo opt-out?"
 #: src/components/PostControls/RepostButtonMenu.tsx:79
 #: src/components/PostControls/RepostButtonMenu.tsx:86
 msgid "Undo repost"
-msgstr ""
+msgstr "Undo rewave"
 
 #. Accessibility label for the repost button when the post has been reposted, verb followed by number of reposts and noun
 #. placeholder {0}: repostCount || 0
 #: src/components/PostControls/RepostButton.tsx:71
 msgid "Undo repost ({0, plural, one {# repost} other {# reposts}})"
-msgstr ""
+msgstr "Undo rewave ({0, plural, one {# rewave} other {# rewaves}})"
 
 #. placeholder {0}: profile.handle
 #: src/screens/Profile/Header/ProfileHeaderStandard.tsx:417
@@ -15686,11 +15686,11 @@ msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
 msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr ""
+msgstr "Unfortunately, the birthdate you have saved to your profile makes you too young to access QuantWave."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
 msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr ""
+msgstr "Unfortunately, your declared age indicates that you are not old enough to access QuantWave in your region."
 
 #: src/screens/ModerationInbox/Report.tsx:183
 msgid "Unknown report reason"
@@ -15960,7 +15960,7 @@ msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:68
 msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr ""
+msgstr "Use app passwords to sign in to other QuantWave clients without giving full access to your account or password."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -15991,7 +15991,7 @@ msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
 msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr ""
+msgstr "Use your account email address, or another real email address you control, in case KWS or QuantWave needs to contact you."
 
 #: src/view/screens/Profile.tsx:447
 msgid "user"
@@ -16110,7 +16110,7 @@ msgstr ""
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
 msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr ""
+msgstr "Verifications on QuantWave work differently than on other platforms. <0>Learn more here.</0>"
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16331,27 +16331,27 @@ msgstr "View all followers"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:607
 msgid "View all new posts"
-msgstr "View all new posts"
+msgstr "View all new Waves"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:608
 msgid "View all new posts from {name}"
-msgstr "View all new posts from {name}"
+msgstr "View all new Waves from {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:356
 msgid "View all posts {name} liked"
-msgstr "View all posts {name} liked"
+msgstr "View all Waves {name} liked"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:387
 msgid "View all posts {name} reposted"
-msgstr "View all posts {name} reposted"
+msgstr "View all Waves {name} rewaved"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:419
 msgid "View all reposts {name} liked"
-msgstr "View all reposts {name} liked"
+msgstr "View all rewaves {name} liked"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:451
 msgid "View all reposts {name} reposted"
-msgstr "View all reposts {name} reposted"
+msgstr "View all rewaves {name} rewaved"
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:298
 msgid "View all support sites"
@@ -16452,7 +16452,7 @@ msgstr "View photos in {title}"
 
 #: src/view/com/composer/Composer.tsx:1247
 msgid "View post"
-msgstr ""
+msgstr "View Wave"
 
 #: src/components/ProfileHoverCard/index.web.tsx:499
 #: src/components/ProfileHoverCard/index.web.tsx:519
@@ -16514,7 +16514,7 @@ msgstr ""
 
 #: src/screens/Moderation/index.tsx:318
 msgid "View your default post interaction settings"
-msgstr ""
+msgstr "View your default Wave interaction settings"
 
 #: src/view/com/home/HomeHeaderLayout.web.tsx:59
 #: src/view/com/home/HomeHeaderLayoutMobile.tsx:104
@@ -16669,7 +16669,7 @@ msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
 msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr ""
+msgstr "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using QuantWave."
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -16690,7 +16690,7 @@ msgstr ""
 
 #: src/view/com/posts/DiscoverFallbackHeader.tsx:29
 msgid "We ran out of posts from your follows. Here's the latest from <0/>."
-msgstr ""
+msgstr "We ran out of Waves from your follows. Here's the latest from <0/>."
 
 #: src/screens/Settings/InterestsSettings.tsx:184
 msgid "We recommend selecting at least two interests."
@@ -16710,7 +16710,7 @@ msgstr "We reviewed your report and found that this doesn’t break our rules. R
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:89
 msgid "We reviewed your report and found that this doesn’t break our rules. You can mute or block the account if you’d rather not see the post. Read our <0>Community Guidelines</0>."
-msgstr "We reviewed your report and found that this doesn’t break our rules. You can mute or block the account if you’d rather not see the post. Read our <0>Community Guidelines</0>."
+msgstr "We reviewed your report and found that this doesn’t break our rules. You can mute or block the account if you’d rather not see the Wave. Read our <0>Community Guidelines</0>."
 
 #. placeholder {0}: currentAccount!.email
 #: src/components/dialogs/EmailDialog/screens/Verify.tsx:250
@@ -16788,7 +16788,7 @@ msgstr "We’re having network issues, try again"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
 msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
-msgstr ""
+msgstr "We’re introducing a new layer of verification on QuantWave — an easy-to-see checkmark."
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
@@ -16796,7 +16796,7 @@ msgstr "We’re so excited to have you join us!"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
 msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
-msgstr "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
+msgstr "We're sorry, but based on the data shared by your device, you are not old enough to access QuantWave."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -16829,7 +16829,7 @@ msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1143
 msgid "We're sorry! The post you are replying to has been deleted."
-msgstr ""
+msgstr "We're sorry! The Wave you are replying to has been deleted."
 
 #: src/components/Lists.tsx:223
 #: src/view/screens/NotFound.tsx:45
@@ -16916,7 +16916,7 @@ msgstr "what’s up"
 #: src/view/com/composer/Composer.tsx:1630
 #: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's up?"
-msgstr ""
+msgstr "What's waving?"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:151
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
@@ -16928,7 +16928,7 @@ msgstr "Which link do you want to report?"
 
 #: src/components/WhoCanReply.tsx:248
 msgid "Who can interact with this post?"
-msgstr ""
+msgstr "Who can interact with this Wave?"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:245
 msgid "Who can join this group chat and how"
@@ -16997,7 +16997,7 @@ msgstr "Why should this photo be reviewed?"
 
 #: src/components/moderation/ReportDialog/copy.ts:33
 msgid "Why should this post be reviewed?"
-msgstr ""
+msgstr "Why should this Wave be reviewed?"
 
 #: src/components/moderation/ReportDialog/copy.ts:69
 msgid "Why should this publication be reviewed?"
@@ -17046,11 +17046,11 @@ msgstr ""
 #: src/view/screens/Profile.tsx:500
 #: src/view/screens/Profile.tsx:501
 msgid "Write a post"
-msgstr ""
+msgstr "Write a Wave"
 
 #: src/view/com/composer/Composer.tsx:1728
 msgid "Write post"
-msgstr ""
+msgstr "Write Wave"
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:98
 #: src/view/com/composer/Composer.tsx:1628
@@ -17122,7 +17122,7 @@ msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
 msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr ""
+msgstr "You are accessing QuantWave from a region that legally requires us to verify your age before allowing you to access the app."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -17148,7 +17148,7 @@ msgstr ""
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
 msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr ""
+msgstr "You are currently unable to access QuantWave's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
 
 #: src/screens/SignupQueued.tsx:175
 msgid "You are in line."
@@ -17193,7 +17193,7 @@ msgstr ""
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
 msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr ""
+msgstr "You can also <0>temporarily deactivate</0> your account instead. Your profile, Waves, feeds, and lists will no longer be visible to other QuantWave users. You can reactivate your account at any time by logging in."
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
 #: src/view/com/posts/FollowingEndOfFeed.tsx:62
@@ -17223,11 +17223,11 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:150
 msgid "You can now choose to be notified when specific people post. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
-msgstr ""
+msgstr "You can now choose to be notified when specific people Wave. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
 msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
-msgstr "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
+msgstr "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on QuantWave."
 
 #: src/screens/Login/index.tsx:207
 #: src/screens/Login/PasswordUpdatedForm.tsx:25
@@ -17237,7 +17237,7 @@ msgstr ""
 #. Toast shown when the user tries to add more images but the post gallery is already at the cap
 #: src/view/com/composer/Composer.tsx:223
 msgid "You can only add up to {MAX_GALLERY_IMAGES, plural, other {# images}} per post"
-msgstr "You can only add up to {MAX_GALLERY_IMAGES, plural, other {# images}} per post"
+msgstr "You can only add up to {MAX_GALLERY_IMAGES, plural, other {# images}} per Wave"
 
 #: src/view/com/composer/Composer.tsx:1550
 msgid "You can only save drafts up to 1000 characters."
@@ -17245,7 +17245,7 @@ msgstr ""
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:112
 msgid "You can only save drafts up to 1000 characters. Would you like to discard this post before viewing your drafts?"
-msgstr ""
+msgstr "You can only save drafts up to 1000 characters. Would you like to discard this Wave before viewing your drafts?"
 
 #: src/view/com/composer/SelectMediaButton.tsx:449
 msgid "You can only select one GIF at a time."
@@ -17257,7 +17257,7 @@ msgstr ""
 
 #: src/screens/Deactivated.tsx:129
 msgid "You can reactivate your account to continue logging in. Your profile and posts will be visible to other users."
-msgstr ""
+msgstr "You can reactivate your account to continue logging in. Your profile and Waves will be visible to other users."
 
 #: src/components/dms/MessagesListBlockedFooter.tsx:93
 msgid "You can read chat history but can’t send new messages."
@@ -17279,7 +17279,7 @@ msgstr ""
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:43
 msgid "You can use your Bluesky account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
-msgstr "You can use your Bluesky account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
+msgstr "You can use your QuantWave account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
 
 #: src/components/dms/ActionsWrapper.web.tsx:82
 #: src/components/dms/MessageContextMenu.tsx:128
@@ -17335,7 +17335,7 @@ msgstr ""
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
 msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr ""
+msgstr "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on QuantWave must remain restricted until you're able to verify you're an adult."
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:110
@@ -17344,11 +17344,11 @@ msgstr ""
 
 #: src/lib/moderation/useModerationCauseDescription.ts:114
 msgid "You have hidden this post"
-msgstr ""
+msgstr "You have hidden this Wave"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:131
 msgid "You have hidden this post."
-msgstr ""
+msgstr "You have hidden this Wave."
 
 #: src/components/BotAccountAlert.tsx:26
 msgid "You have marked this account as automated. You can remove it at any time from your account settings."
@@ -17432,19 +17432,19 @@ msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:42
 msgid "You joined Bluesky {timeAgoString} ago"
-msgstr ""
+msgstr "You joined QuantWave {timeAgoString} ago"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
 msgid "You joined Bluesky just now"
-msgstr "You joined Bluesky just now"
+msgstr "You joined QuantWave just now"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
 msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "You joined Bluesky using a Starter Pack {timeAgoString} ago"
+msgstr "You joined QuantWave using a Starter Pack {timeAgoString} ago"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
 msgid "You joined Bluesky using a Starter Pack just now"
-msgstr "You joined Bluesky using a Starter Pack just now"
+msgstr "You joined QuantWave using a Starter Pack just now"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
 msgid "You may appeal non-self labels if you feel they were placed in error."
@@ -17471,7 +17471,7 @@ msgstr "You must be a chat owner to remove a member."
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
 msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr ""
+msgstr "You must be at least 13 years old to use QuantWave. Read our <0>Terms of Service</0> for more information."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -17595,7 +17595,7 @@ msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:316
 msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
-msgstr ""
+msgstr "You'll need to go to the System Settings for QuantWave and give permission if you want to use this feature."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -17638,7 +17638,7 @@ msgstr ""
 #: src/components/moderation/ModerationDetailsDialog.tsx:128
 #: src/lib/moderation/useModerationCauseDescription.ts:106
 msgid "You've chosen to hide a word or tag within this post."
-msgstr ""
+msgstr "You've chosen to hide a word or tag within this Wave."
 
 #: src/components/contacts/screens/GetContacts.tsx:315
 msgid "You've denied access to your contacts"
@@ -17738,7 +17738,7 @@ msgstr "Your account is suspended"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
 msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
-msgstr "Your account is suspended on Bluesky. See your notices for details and available appeal options."
+msgstr "Your account is suspended on QuantWave. See your notices for details and available appeal options."
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:59
@@ -17748,7 +17748,7 @@ msgstr "Your account is temporarily suspended"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
 msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
-msgstr "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
+msgstr "Your account is temporarily suspended on QuantWave. See your notices for details and available appeal options."
 
 #: src/components/dms/InitiateChatFlow.tsx:836
 msgid "Your account is too new"
@@ -17773,7 +17773,7 @@ msgstr ""
 
 #: src/screens/Takendown.tsx:210
 msgid "Your account was found to be in violation of the <0>Bluesky Social Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
-msgstr ""
+msgstr "Your account was found to be in violation of the <0>QuantWave Terms of Service</0>. You have been sent an email outlining the specific violation and suspension period, if applicable. You can appeal this decision if you believe it was made in error."
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 msgid "Your account was restored"
@@ -17815,7 +17815,7 @@ msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
 msgid "Your contact <0/> is on Bluesky"
-msgstr "Your contact <0/> is on Bluesky"
+msgstr "Your contact <0/> is on QuantWave"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
 msgid "Your content"
@@ -17854,7 +17854,7 @@ msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
 msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr ""
+msgstr "Your email has not yet been verified. Please verify your email in order to enjoy all the features of QuantWave."
 
 #: src/state/shell/progress-guide.tsx:214
 msgid "Your first like!"
@@ -17875,7 +17875,7 @@ msgstr ""
 
 #: src/screens/Login/components/HostingProviderDialog.tsx:182
 msgid "Your hosting provider can’t be detected from an email address, so the default Bluesky service will be used. Enter your username instead, or set your provider manually."
-msgstr "Your hosting provider can’t be detected from an email address, so the default Bluesky service will be used. Enter your username instead, or set your provider manually."
+msgstr "Your hosting provider can’t be detected from an email address, so the default QuantWave service will be used. Enter your username instead, or set your provider manually."
 
 #: src/view/com/composer/state/video.ts:470
 msgid "Your hosting provider does not support videos this large. Please try again with a smaller file."
@@ -17924,24 +17924,24 @@ msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:103
 msgid "Your post"
-msgstr "Your post"
+msgstr "Your Wave"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
 msgid "Your post was removed"
-msgstr "Your post was removed"
+msgstr "Your Wave was removed"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:56
 msgid "Your post was restored"
-msgstr "Your post was restored"
+msgstr "Your Wave was restored"
 
 #: src/view/com/composer/Composer.tsx:1243
 msgid "Your post was sent"
-msgstr ""
+msgstr "Your Wave was sent"
 
 #: src/view/com/composer/Composer.tsx:1240
 msgid "Your posts were sent"
-msgstr ""
+msgstr "Your Waves were sent"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:298
 msgid "Your preferred language"
@@ -17958,7 +17958,7 @@ msgstr ""
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
 msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr ""
+msgstr "Your profile, Waves, feeds, and lists will no longer be visible to other QuantWave users. You can reactivate your account at any time by logging in."
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
 msgid "Your pronouns show next to your handle on your profile."
@@ -17997,7 +17997,7 @@ msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1575
 msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
-msgstr "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
+msgstr "Your thread has empty Waves that will be skipped. The remaining Waves will be published as a thread."
 
 #: src/screens/Login/components/ConfirmHostingProviderDialog.tsx:80
 msgid "Your username and password will be shared with <0>{host}</0>. If you don’t recognize this provider, double-check your username."

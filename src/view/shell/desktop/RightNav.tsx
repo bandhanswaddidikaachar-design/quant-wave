@@ -1,16 +1,13 @@
 import {useEffect, useState} from 'react'
 import {View} from 'react-native'
-import {msg} from '@lingui/core/macro'
-import {useLingui} from '@lingui/react'
-import {Trans} from '@lingui/react/macro'
 import {useNavigation} from '@react-navigation/native'
 
 import {FEEDBACK_FORM_URL, HELP_DESK_URL} from '#/lib/constants'
 import {useSession} from '#/state/session'
-import {useLogoVariant} from '#/view/icons/useLogoVariant'
 import {DesktopFeeds} from '#/view/shell/desktop/Feeds'
 import {DesktopSearch} from '#/view/shell/desktop/Search'
 import {SidebarTrendingTopics} from '#/view/shell/desktop/SidebarTrendingTopics'
+import {SidebarWhoToFollow} from '#/view/shell/desktop/SidebarWhoToFollow'
 import {
   atoms as a,
   useGutters,
@@ -44,9 +41,7 @@ function useWebQueryParams() {
 
 export function DesktopRightNav({routeName}: {routeName: string}) {
   const t = useTheme()
-  const {_} = useLingui()
   const {hasSession, currentAccount} = useSession()
-  const logoVariant = useLogoVariant()
   const gutters = useGutters(['base', 0, 'base', 'wide'])
   const isSearchScreen = routeName === 'Search'
   const isMessagesRelatedScreen = routeName.startsWith('Messages')
@@ -61,7 +56,7 @@ export function DesktopRightNav({routeName}: {routeName: string}) {
     return null
   }
 
-  const width = centerColumnOffset ? 250 : 300
+  const width = centerColumnOffset ? 250 : 320
 
   return (
     <View
@@ -83,9 +78,16 @@ export function DesktopRightNav({routeName}: {routeName: string}) {
            */
           width: width + gutters.paddingLeft + 2,
           maxHeight: '100vh',
+          overflowY: 'auto',
+          scrollbarWidth: 'none',
+          paddingBottom: 96,
         }),
       ]}>
       {!isSearchScreen && <DesktopSearch />}
+
+      {showExploreScreenDuplicatedContent && <SidebarLiveEventFeedsBanner />}
+      {showExploreScreenDuplicatedContent && <SidebarTrendingTopics />}
+      <SidebarWhoToFollow />
 
       {hasSession && (
         <>
@@ -94,10 +96,7 @@ export function DesktopRightNav({routeName}: {routeName: string}) {
         </>
       )}
 
-      {showExploreScreenDuplicatedContent && <SidebarLiveEventFeedsBanner />}
-      {showExploreScreenDuplicatedContent && <SidebarTrendingTopics />}
-
-      <Text style={[a.leading_snug, t.atoms.text_contrast_low]}>
+      <Text style={[a.text_xs, a.leading_snug, t.atoms.text_contrast_low]}>
         {hasSession && (
           <>
             <InlineLinkText
@@ -105,47 +104,37 @@ export function DesktopRightNav({routeName}: {routeName: string}) {
                 email: currentAccount?.email,
                 handle: currentAccount?.handle,
               })}
-              style={[t.atoms.text_contrast_medium]}
-              label={_(msg`Feedback`)}>
-              {_(msg`Feedback`)}
+              style={[a.text_xs, t.atoms.text_contrast_medium]}
+              label="Feedback">
+              Feedback
             </InlineLinkText>
-            <Text style={[t.atoms.text_contrast_low]}>{' ∙ '}</Text>
+            <Text style={[a.text_xs, t.atoms.text_contrast_low]}>{' · '}</Text>
           </>
         )}
         <InlineLinkText
           to="https://quantwave.in/privacy"
-          style={[t.atoms.text_contrast_medium]}
-          label={_(msg`Privacy`)}>
-          {_(msg`Privacy`)}
+          style={[a.text_xs, t.atoms.text_contrast_medium]}
+          label="Privacy">
+          Privacy
         </InlineLinkText>
-        <Text style={[t.atoms.text_contrast_low]}>{' ∙ '}</Text>
+        <Text style={[a.text_xs, t.atoms.text_contrast_low]}>{' · '}</Text>
         <InlineLinkText
           to="https://quantwave.in/terms"
-          style={[t.atoms.text_contrast_medium]}
-          label={_(msg`Terms`)}>
-          {_(msg`Terms`)}
+          style={[a.text_xs, t.atoms.text_contrast_medium]}
+          label="Terms">
+          Terms
         </InlineLinkText>
-        <Text style={[t.atoms.text_contrast_low]}>{' ∙ '}</Text>
+        <Text style={[a.text_xs, t.atoms.text_contrast_low]}>{' · '}</Text>
         <InlineLinkText
-          label={_(msg`Help`)}
+          label="Help"
           to={HELP_DESK_URL}
-          style={[t.atoms.text_contrast_medium]}>
-          {_(msg`Help`)}
+          style={[a.text_xs, t.atoms.text_contrast_medium]}>
+          Help
         </InlineLinkText>
-      </Text>
-
-      {logoVariant === 'kawaii' && (
-        <Text style={[t.atoms.text_contrast_medium, {marginTop: 12}]}>
-          <Trans>
-            Logo by{' '}
-            <InlineLinkText
-              label={_(msg`Logo by @sawaratsuki.bsky.social`)}
-              to="/profile/sawaratsuki.bsky.social">
-              @sawaratsuki.bsky.social
-            </InlineLinkText>
-          </Trans>
+        <Text style={[a.text_xs, t.atoms.text_contrast_low]}>
+          {' · © QuantWave'}
         </Text>
-      )}
+      </Text>
 
       {!hasSession && leftNavMinimal && (
         <View style={[a.w_full, {height: 32}]}>

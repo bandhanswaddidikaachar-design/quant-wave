@@ -1,8 +1,5 @@
-import {useLingui} from '@lingui/react/macro'
-
 import {useRequireAuth, useSession} from '#/state/session'
 import {EventStopper} from '#/view/com/util/EventStopper'
-import {useTheme} from '#/alf'
 import {CloseQuote_Stroke2_Corner1_Rounded as QuoteIcon} from '#/components/icons/Quote'
 import {Repost_Stroke2_Corner2_Rounded as RepostIcon} from '#/components/icons/Repost'
 import * as Menu from '#/components/Menu'
@@ -32,8 +29,6 @@ export function RepostButtonMenu({
   embeddingDisabled,
   longPressToQuote = false,
 }: RepostButtonProps): React.ReactNode {
-  const t = useTheme()
-  const {t: l} = useLingui()
   const {hasSession} = useSession()
   const requireAuth = useRequireAuth()
   const formatPostStatCount = useFormatPostStatCount()
@@ -41,12 +36,12 @@ export function RepostButtonMenu({
   return hasSession ? (
     <EventStopper onKeyDown={false}>
       <Menu.Root>
-        <Menu.Trigger label={l`Repost or quote post`}>
+        <Menu.Trigger label="Rewave or quote wave">
           {({props}) => (
             <PostControlButton
               testID="repostBtn"
               active={isReposted}
-              activeColor={t.palette.positive_500}
+              activeColor="#00BA7C"
               label={props.accessibilityLabel}
               big={big}
               {...props}
@@ -74,29 +69,21 @@ export function RepostButtonMenu({
         <Menu.Outer style={{minWidth: 170}}>
           <Menu.Group>
             <Menu.Item
-              label={
-                isReposted
-                  ? l`Undo repost`
-                  : l({message: `Repost`, context: 'action'})
-              }
+              label={isReposted ? 'Undo rewave' : 'Rewave'}
               testID="repostDropdownRepostBtn"
               onPress={onRepost}>
               <Menu.ItemText>
-                {isReposted
-                  ? l`Undo repost`
-                  : l({message: `Repost`, context: 'action'})}
+                {isReposted ? 'Undo rewave' : 'Rewave'}
               </Menu.ItemText>
               <Menu.ItemIcon icon={RepostIcon} position="right" />
             </Menu.Item>
             <Menu.Item
               disabled={embeddingDisabled}
-              label={
-                embeddingDisabled ? l`Quote posts disabled` : l`Quote post`
-              }
+              label={embeddingDisabled ? 'Quote waves disabled' : 'Quote wave'}
               testID="repostDropdownQuoteBtn"
               onPress={onQuote}>
               <Menu.ItemText>
-                {embeddingDisabled ? l`Quote posts disabled` : l`Quote post`}
+                {embeddingDisabled ? 'Quote waves disabled' : 'Quote wave'}
               </Menu.ItemText>
               <Menu.ItemIcon icon={QuoteIcon} position="right" />
             </Menu.Item>
@@ -108,8 +95,8 @@ export function RepostButtonMenu({
     <PostControlButton
       onPress={() => requireAuth(() => {})}
       active={isReposted}
-      activeColor={t.palette.positive_500}
-      label={l`Repost or quote post`}
+      activeColor="#00BA7C"
+      label="Rewave or quote wave"
       big={big}>
       <PostControlButtonIcon icon={RepostIcon} />
       {typeof repostCount !== 'undefined' && repostCount > 0 && (

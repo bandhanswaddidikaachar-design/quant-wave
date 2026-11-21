@@ -127,6 +127,18 @@ export type CommonNavigatorParams = {
   VideoFeed: VideoFeedSourceContext
   Bookmarks: undefined
   FindContactsFlow: undefined
+  Quanty:
+    | {
+        prompt?: string
+        postUri?: string
+        postText?: string
+        authorHandle?: string
+      }
+    | undefined
+  Articles: undefined
+  CreatorStudio: undefined
+  WaveSpaces: undefined
+  QuantWavePro: undefined
 }
 
 export type BottomTabNavigatorParams = {

@@ -68,18 +68,18 @@ a[role='link'][data-no-underline='1']:hover {
   margin: 0;
 }
 .ProseMirror p.is-editor-empty:first-child::before {
-  color: #8d8e96;
+  color: #71767B;
   content: attr(data-placeholder);
   float: left;
   height: 0;
   pointer-events: none;
 }
 .ProseMirror .mention {
-  color: #FF5A00;
+  color: #1D9BF0;
 }
 .ProseMirror a,
 .ProseMirror .autolink {
-  color: #FF5A00;
+  color: #1D9BF0;
 }
 /* OLLIE: TODO -- this is not accessible */
 /* Remove focus state on inputs */

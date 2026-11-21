@@ -622,6 +622,18 @@ let PostFeed = ({
                 }
               }
 
+              if (
+                !hasSession &&
+                IS_WEB &&
+                feedKind === 'discover' &&
+                sliceIndex === 0
+              ) {
+                arr.push({
+                  type: 'composerPrompt',
+                  key: 'composerPrompt-' + sliceIndex,
+                })
+              }
+
               if (slice.isFallbackMarker) {
                 arr.push({
                   type: 'fallbackMarker',

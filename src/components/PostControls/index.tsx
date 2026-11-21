@@ -3,10 +3,12 @@ import {type StyleProp, View, type ViewStyle} from 'react-native'
 import {type RichText as RichTextAPI} from '@bsky/sdk/richtext'
 import {plural} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react/macro'
+import {useNavigation} from '@react-navigation/native'
 
 import {CountWheel} from '#/lib/custom-animations/CountWheel'
 import {AnimatedLikeIcon} from '#/lib/custom-animations/LikeIcon'
 import {useOpenComposer} from '#/lib/hooks/useOpenComposer'
+import {type NavigationProp} from '#/lib/routes/types'
 import {type Shadow} from '#/state/cache/types'
 import {
   usePostLikeMutationQueue,
@@ -17,11 +19,14 @@ import {
   ProgressGuideAction,
   useProgressGuideControls,
 } from '#/state/shell/progress-guide'
-import {atoms as a, useBreakpoints, useTheme} from '#/alf'
+import {atoms as a, useBreakpoints} from '#/alf'
+import {Eye_Stroke2_Corner0_Rounded as EyeIcon} from '#/components/icons/Eye'
 import {Reply_Stroke2_Corner0_Rounded as Bubble} from '#/components/icons/Reply'
+import {Sparkle_Stroke2_Corner0_Rounded as SparkleIcon} from '#/components/icons/Sparkle'
 import {useFormatPostStatCount} from '#/components/PostControls/util'
 import * as Skele from '#/components/Skeleton'
 import * as Toast from '#/components/Toast'
+import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
 import {useFeedItemFeedback} from '#/features/feedFeedback'
 import {type app} from '#/lexicons'
@@ -63,8 +68,8 @@ let PostControls = ({
   forceGoogleTranslate?: boolean
 }): React.ReactNode => {
   const ax = useAnalytics()
-  const t = useTheme()
   const {t: l} = useLingui()
+  const navigation = useNavigation<NavigationProp>()
   const {openComposer} = useOpenComposer()
   const feedItem = useFeedItemFeedback()
   const {feedDescriptor} = feedItem
@@ -92,6 +97,12 @@ let PostControls = ({
   const formatPostStatCount = useFormatPostStatCount()
 
   const [hasLikeIconBeenToggled, setHasLikeIconBeenToggled] = useState(false)
+
+  const estimatedViews =
+    (post.likeCount ?? 0) * 18 +
+    (post.repostCount ?? 0) * 42 +
+    (post.replyCount ?? 0) * 28 +
+    (post.quoteCount ?? 0) * 35
 
   const onPressToggleLike = async () => {
     if (isBlocked) {
@@ -169,6 +180,15 @@ let PostControls = ({
     feedItem.send('app.bsky.feed.defs#interactionShare')
   }
 
+  const onAskQuanty = () => {
+    navigation.navigate('Quanty', {
+      postUri: post.uri,
+      postText: record.text,
+      authorHandle: post.author.handle,
+      prompt: `Explain and fact-check this Wave by @${post.author.handle}`,
+    })
+  }
+
   const secondaryControlSpacingStyles = useSecondaryControlSpacingStyles({
     variant,
     big,
@@ -182,10 +202,10 @@ let PostControls = ({
         a.justify_between,
         a.align_center,
         !big && a.pt_2xs,
-        a.gap_md,
+        gtPhone ? a.gap_md : a.gap_2xs,
         style,
       ]}>
-      <View style={[a.flex_row, a.flex_1, {maxWidth: 320}]}>
+      <View style={[a.flex_row, a.flex_1, {maxWidth: 420}]}>
         <View
           style={[
             a.flex_1,
@@ -241,7 +261,7 @@ let PostControls = ({
             testID="likeBtn"
             big={big}
             active={Boolean(post.viewer?.like)}
-            activeColor={t.palette.pink}
+            activeColor="#F91880"
             onPress={() => requireAuth(() => onPressToggleLike())}
             label={
               post.viewer?.like
@@ -279,15 +299,57 @@ let PostControls = ({
             />
           </PostControlButton>
         </View>
-        {/* Spacer! */}
-        <View />
+        <View style={[a.flex_1, a.align_start]}>
+          <View
+            accessible
+            accessibilityLabel={
+              estimatedViews > 0
+                ? `${formatPostStatCount(estimatedViews)} views`
+                : 'Views'
+            }
+            style={[a.flex_row, a.align_center, a.gap_xs, {padding: 5}]}>
+            <EyeIcon
+              aria-hidden={true}
+              width={big ? 20 : 17}
+              style={{color: '#71767B'}}
+            />
+            {estimatedViews > 0 && (
+              <Text
+                style={[
+                  a.user_select_none,
+                  big ? a.text_md : a.text_sm,
+                  {
+                    color: '#71767B',
+                    includeFontPadding: false,
+                    textAlignVertical: 'center',
+                  },
+                ]}>
+                {formatPostStatCount(estimatedViews)}
+              </Text>
+            )}
+          </View>
+        </View>
       </View>
       <View style={[a.flex_row, a.justify_end, secondaryControlSpacingStyles]}>
+        <PostControlButton
+          testID="askQuantyBtn"
+          big={big}
+          onPress={onAskQuanty}
+          label="Ask Quanty about this Wave"
+          hitSlop={{
+            right: secondaryControlSpacingStyles.gap / 2,
+          }}>
+          <PostControlButtonIcon
+            icon={SparkleIcon}
+            style={{color: '#1D9BF0'}}
+          />
+        </PostControlButton>
         <BookmarkButton
           post={post}
           big={big}
           logContext={logContext}
           hitSlop={{
+            left: secondaryControlSpacingStyles.gap / 2,
             right: secondaryControlSpacingStyles.gap / 2,
           }}
         />
@@ -356,7 +418,7 @@ export function PostControlsSkeleton({
   return (
     <Skele.Row
       style={[a.flex_row, a.justify_between, a.align_center, a.gap_md, style]}>
-      <View style={[a.flex_row, a.flex_1, {maxWidth: 320}]}>
+      <View style={[a.flex_row, a.flex_1, {maxWidth: 420}]}>
         <View
           style={[itemStyles, a.flex_1, a.align_start, {marginLeft: -padding}]}>
           <Skele.Pill blend size={size} />
@@ -369,8 +431,15 @@ export function PostControlsSkeleton({
         <View style={[itemStyles, a.flex_1, a.align_start]}>
           <Skele.Pill blend size={size} />
         </View>
+
+        <View style={[itemStyles, a.flex_1, a.align_start]}>
+          <Skele.Pill blend size={size} />
+        </View>
       </View>
       <View style={[a.flex_row, a.justify_end, secondaryControlSpacingStyles]}>
+        <View style={itemStyles}>
+          <Skele.Circle blend size={size} />
+        </View>
         <View style={itemStyles}>
           <Skele.Circle blend size={size} />
         </View>

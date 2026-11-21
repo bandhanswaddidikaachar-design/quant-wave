@@ -22,12 +22,12 @@ export interface TabBarProps {
   onPressSelected?: (index: number) => void
 
   /**
-   * The drag-following indicator and transparent background only exist in
-   * the native tab bar - accepted here so shared callers typecheck.
+   * The drag-following indicator only exists in the native tab bar -
+   * accepted here so shared callers typecheck.
    */
   dragProgress?: SharedValue<number> // Ignored on web.
   dragState?: SharedValue<'idle' | 'dragging' | 'settling'> // Ignored on web.
-  transparent?: boolean // Ignored on web.
+  transparent?: boolean
 }
 
 // How much of the previous/next item we're showing
@@ -42,6 +42,7 @@ export function TabBar({
   align = 'center',
   onSelect,
   onPressSelected,
+  transparent,
 }: TabBarProps) {
   const t = useTheme()
   const {t: l} = useLingui()
@@ -55,7 +56,8 @@ export function TabBar({
     // Scrolling under tap feels disorienting so only adjust the scroll offset
     // when tapping on an item out of view--and we adjust by almost an entire page.
     const parent = scrollElRef.current?.getScrollableNode?.() as unknown as
-      HTMLElement | undefined
+      | HTMLElement
+      | undefined
     if (!parent) {
       return
     }
@@ -109,7 +111,7 @@ export function TabBar({
   return (
     <View
       testID={testID}
-      style={[t.atoms.bg, styles.outer]}
+      style={[!transparent && t.atoms.bg, styles.outer]}
       accessibilityRole="tablist">
       <DraggableScrollView
         testID={`${testID}-selector`}
@@ -127,7 +129,12 @@ export function TabBar({
                 itemRefs.current[i] = node as any
               }}
               style={[styles.item, align === 'left' && leftAlignedStyles.item]}
-              hoverStyle={t.atoms.bg_contrast_25}
+              hoverStyle={{
+                backgroundColor:
+                  t.scheme === 'dark'
+                    ? 'rgba(231, 233, 234, 0.1)'
+                    : 'rgba(15, 20, 25, 0.08)',
+              }}
               onPress={() => onPressItem(i)}
               accessibilityLabel={unread?.[i] ? l`${item}, unread` : undefined}
               accessibilityHint=""
@@ -140,9 +147,10 @@ export function TabBar({
                     testID={testID ? `${testID}-${item}` : undefined}
                     style={[
                       styles.itemText,
-                      selected ? t.atoms.text : t.atoms.text_contrast_medium,
+                      selected
+                        ? [t.atoms.text, a.font_bold]
+                        : [t.atoms.text_contrast_low, a.font_medium],
                       a.text_md,
-                      a.font_semi_bold,
                       {lineHeight: 20},
                     ]}>
                     {item}
@@ -204,15 +212,16 @@ const desktopStyles = StyleSheet.create({
   },
   itemText: {
     textAlign: 'center',
-    paddingBottom: 10 + 3,
+    paddingBottom: 10 + 4,
   },
   itemIndicator: {
     position: 'absolute',
     bottom: 0,
-    height: 3,
+    height: 4,
+    borderRadius: 9999,
     left: '50%',
     transform: 'translateX(-50%)',
-    minWidth: 45,
+    minWidth: 56,
     width: '100%',
   },
   outerBottomBorder: {
@@ -247,15 +256,16 @@ const mobileStyles = StyleSheet.create({
   },
   itemText: {
     textAlign: 'center',
-    paddingBottom: 10 + 3,
+    paddingBottom: 10 + 4,
   },
   itemIndicator: {
     position: 'absolute',
     bottom: 0,
-    height: 3,
+    height: 4,
+    borderRadius: 9999,
     left: '50%',
     transform: 'translateX(-50%)',
-    minWidth: 45,
+    minWidth: 56,
     width: '100%',
   },
   outerBottomBorder: {

@@ -40,6 +40,7 @@ import {PolicyUpdateOverlay} from '#/components/PolicyUpdateOverlay'
 import {IS_NATIVE, IS_WEB} from '#/env'
 import {BottomBarWeb} from './bottom-bar/BottomBarWeb'
 import {DesktopLeftNav} from './desktop/LeftNav'
+import {QuantyFloatingDock} from '#/screens/QuantWave/QuantyFloatingDock'
 import {DesktopRightNav} from './desktop/RightNav'
 
 // On web, only this many screens (beyond Home + focused) stay mounted.
@@ -207,6 +208,7 @@ function NativeStackNavigator({
             <DesktopLeftNav routeName={activeRoute.name} />
           )}
           {!isMobile && <DesktopRightNav routeName={activeRoute.name} />}
+          <QuantyFloatingDock routeName={activeRoute.name} />
         </>
       )}
 

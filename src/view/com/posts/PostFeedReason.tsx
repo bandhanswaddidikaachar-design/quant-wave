@@ -72,13 +72,12 @@ export function PostFeedReason({
       false,
       moderation?.ui('displayName'),
     )
+    const label = isOwner ? 'Rewaved by you' : `Rewaved by ${reposter}`
     return (
       <Link
         style={styles.includeReason}
         to={makeProfileLink(reason.by)}
-        label={
-          isOwner ? _(msg`Reposted by you`) : _(msg`Reposted by ${reposter}`)
-        }
+        label={label}
         onPress={onOpenReposter}>
         <RepostIcon
           style={[t.atoms.text_contrast_medium, {marginRight: 3}]}
@@ -93,11 +92,7 @@ export function PostFeedReason({
               a.leading_snug,
             ]}
             numberOfLines={1}>
-            {isOwner ? (
-              <Trans>Reposted by you</Trans>
-            ) : (
-              <Trans>Reposted by {reposter}</Trans>
-            )}
+            {label}
           </Text>
         </ProfileHoverCard>
       </Link>

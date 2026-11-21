@@ -1,8 +1,5 @@
 import {memo, useCallback} from 'react'
 import {View} from 'react-native'
-import {msg, plural} from '@lingui/core/macro'
-import {useLingui} from '@lingui/react'
-import {Trans} from '@lingui/react/macro'
 
 import {useHaptics} from '#/lib/haptics'
 import {useRequireAuth} from '#/state/session'
@@ -39,8 +36,6 @@ function RepostButtonDialog({
   big,
   embeddingDisabled,
 }: RepostButtonProps): React.ReactNode {
-  const t = useTheme()
-  const {_} = useLingui()
   const requireAuth = useRequireAuth()
   const dialogControl = Dialog.useDialogControl()
   const formatPostStatCount = useFormatPostStatCount()
@@ -56,37 +51,22 @@ function RepostButtonDialog({
       }
     })
 
+  const count = repostCount || 0
+  const countLabel = count === 1 ? '1 rewave' : `${count} rewaves`
+
   return (
     <>
       <PostControlButton
         testID="repostBtn"
         active={isReposted}
-        activeColor={t.palette.positive_500}
+        activeColor="#00BA7C"
         big={big}
         onPress={onPress}
         onLongPress={onLongPress}
         label={
           isReposted
-            ? _(
-                msg({
-                  message: `Undo repost (${plural(repostCount || 0, {
-                    one: '# repost',
-                    other: '# reposts',
-                  })})`,
-                  comment:
-                    'Accessibility label for the repost button when the post has been reposted, verb followed by number of reposts and noun',
-                }),
-              )
-            : _(
-                msg({
-                  message: `Repost (${plural(repostCount || 0, {
-                    one: '# repost',
-                    other: '# reposts',
-                  })})`,
-                  comment:
-                    'Accessibility label for the repost button when the post has not been reposted, verb form followed by number of reposts and noun form',
-                }),
-              )
+            ? `Undo rewave (${countLabel})`
+            : `Rewave (${countLabel})`
         }>
         <PostControlButtonIcon icon={RepostIcon} />
         {typeof repostCount !== 'undefined' && repostCount > 0 && (
@@ -122,7 +102,6 @@ let RepostButtonDialogInner = ({
   embeddingDisabled: boolean
 }): React.ReactNode => {
   const t = useTheme()
-  const {_} = useLingui()
   const haptics = useHaptics()
   const control = Dialog.useDialogContext()
 
@@ -144,38 +123,26 @@ let RepostButtonDialogInner = ({
   const onPressClose = useCallback(() => control.close(), [control])
 
   return (
-    <Dialog.ScrollableInner label={_(msg`Repost or quote post`)}>
+    <Dialog.ScrollableInner label="Rewave or quote wave">
       <View style={a.gap_xl}>
         <View style={a.gap_xs}>
           <Button
             style={[a.justify_start, a.px_md, a.gap_sm]}
-            label={
-              isReposted
-                ? _(msg`Remove repost`)
-                : _(msg({message: `Repost`, context: 'action'}))
-            }
+            label={isReposted ? 'Undo rewave' : 'Rewave'}
             onPress={onPressRepost}
             size="large"
             variant="ghost"
             color="primary">
-            <RepostIcon size="lg" fill={t.palette.primary_500} />
+            <RepostIcon size="lg" fill="#00BA7C" />
             <Text style={[a.font_semi_bold, a.text_xl]}>
-              {isReposted ? (
-                <Trans>Remove repost</Trans>
-              ) : (
-                <Trans context="action">Repost</Trans>
-              )}
+              {isReposted ? 'Undo rewave' : 'Rewave'}
             </Text>
           </Button>
           <Button
             disabled={embeddingDisabled}
             testID="quoteBtn"
             style={[a.justify_start, a.px_md, a.gap_sm]}
-            label={
-              embeddingDisabled
-                ? _(msg`Quote posts disabled`)
-                : _(msg`Quote post`)
-            }
+            label={embeddingDisabled ? 'Quote waves disabled' : 'Quote wave'}
             onPress={onPressQuote}
             size="large"
             variant="ghost"
@@ -185,7 +152,7 @@ let RepostButtonDialogInner = ({
               fill={
                 embeddingDisabled
                   ? t.atoms.text_contrast_low.color
-                  : t.palette.primary_500
+                  : '#1D9BF0'
               }
             />
             <Text
@@ -194,22 +161,16 @@ let RepostButtonDialogInner = ({
                 a.text_xl,
                 embeddingDisabled && t.atoms.text_contrast_low,
               ]}>
-              {embeddingDisabled ? (
-                <Trans>Quote posts disabled</Trans>
-              ) : (
-                <Trans>Quote post</Trans>
-              )}
+              {embeddingDisabled ? 'Quote waves disabled' : 'Quote wave'}
             </Text>
           </Button>
         </View>
         <Button
-          label={_(msg`Cancel quote post`)}
+          label="Cancel quote wave"
           onPress={onPressClose}
           size="large"
           color="secondary">
-          <ButtonText>
-            <Trans>Cancel</Trans>
-          </ButtonText>
+          <ButtonText>Cancel</ButtonText>
         </Button>
       </View>
     </Dialog.ScrollableInner>
