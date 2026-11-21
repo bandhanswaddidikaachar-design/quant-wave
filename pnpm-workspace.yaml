@@ -1,6 +1,7 @@
 nodeLinker: 'hoisted'
 autoInstallPeers: true # default: true
 strictPeerDependencies: false # default: false
+allowUnusedPatches: true
 packageExtensions:
   eslint-plugin-react-native-a11y:
     peerDependenciesMeta:
@@ -12,7 +13,7 @@ packageExtensions:
         optional: true
 trustPolicy: 'no-downgrade' # default: off
 trustPolicyIgnoreAfter: 10080 # 7 days, default: undefined
-pmOnFail: download # run the pnpm version pinned in devEngines; package.json keeps onFail: warn because npm/npx read it too
+# pmOnFail disabled for local pnpm 10+ compatibility
 overrides:
   '@react-native/babel-preset': '0.88.1'
   '@react-native/normalize-colors': '0.88.1'

@@ -7,6 +7,7 @@ import {Trans} from '@lingui/react/macro'
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {useCloseAllActiveElements} from '#/state/util'
 import {Logo} from '#/view/icons/Logo'
+import {Logotype} from '#/view/icons/Logotype'
 import {atoms as a} from '#/alf'
 import {AppLanguageDropdown} from '#/components/AppLanguageDropdown'
 import {Button, ButtonText} from '#/components/Button'
@@ -26,13 +27,15 @@ let NavSignupCard = ({}: {}): React.ReactNode => {
   const showCreateAccount = useCallback(() => {
     closeAllActiveElements()
     requestSwitchToAccount({requestedAccount: 'new'})
-    // setShowLoggedOut(true)
   }, [requestSwitchToAccount, closeAllActiveElements])
 
   return (
     <View style={[{maxWidth: 245}]}>
-      <Link to="/" label="Bluesky - Home">
-        <Logo allowVariants={false} width={32} />
+      <Link to="/" label="QuantWave - Home">
+        <View style={[a.flex_row, a.align_center, a.gap_sm]}>
+          <Logo allowVariants={false} width={34} fill="sky" />
+          <Logotype width={110} />
+        </View>
       </Link>
 
       <View style={[a.pt_lg]}>

@@ -11,18 +11,18 @@
     "./index.web.ts"
   ],
   "engines": {
-    "node": ">=24.22.1"
+    "node": ">=24.7.0"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.16.1",
+      "version": "10.28.1",
       "onFail": "warn"
     },
     "runtime": {
       "name": "node",
-      "version": "^24.22.1",
-      "onFail": "download"
+      "version": ">=24.7.0",
+      "onFail": "warn"
     }
   },
   "expo": {
@@ -56,6 +56,7 @@
     "android:profile": "BSKY_PROFILE=1 expo run:android --variant release",
     "ios": "expo run:ios",
     "web": "expo start --web",
+    "serve:web": "node ./scripts/serve-quantwave.mjs",
     "use-build-number": "./scripts/useBuildNumberEnv.sh",
     "use-build-number-with-bump": "./scripts/useBuildNumberEnvWithBump.sh",
     "build-web": "EXPO_UNSTABLE_METRO_OPTIMIZE_GRAPH=1 EXPO_UNSTABLE_TREE_SHAKING=1 expo export --platform web --source-maps && node ./scripts/post-web-build.js",
@@ -74,7 +75,7 @@
     "lint": "oxlint --quiet src modules && node scripts/check-sentry-browser-version.mjs",
     "lint-native": "swiftlint ./modules && ktlint ./modules",
     "lint-native:fix": "swiftlint --fix ./modules && ktlint --format ./modules",
-    "lexicons:generate": "lex build --clear --index-file --import-ext ''",
+    "lexicons:generate": "lex build --clear --index-file --import-ext \"\"",
     "lexicons:install": "lex install",
     "lexicons:update": "lex install --update",
     "lexicons:verify": "lex install --ci",
@@ -97,7 +98,7 @@
     "intl:extract:all": "lingui extract --clean",
     "intl:compile": "lingui compile",
     "intl:lint": "eloqnt lint",
-    "intl:compile-if-needed": "is-ci || [ -f src/locale/locales/en/messages.ts ] || pnpm intl:compile",
+    "intl:compile-if-needed": "node -e \"if (!require('fs').existsSync('src/locale/locales/en/messages.ts')) process.exit(1)\" || pnpm intl:compile",
     "intl:pull": "crowdin download translations --verbose -b main",
     "intl:push-sources": "crowdin push sources --verbose -b main",
     "intl:dangerously-push-translations": "crowdin push translations --verbose -b main",

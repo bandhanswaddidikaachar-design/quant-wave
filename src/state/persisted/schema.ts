@@ -146,8 +146,8 @@ const schema = z.object({
 export type Schema = z.infer<typeof schema>
 
 export const defaults: Schema = {
-  colorMode: 'system',
-  darkTheme: 'dim',
+  colorMode: 'dark',
+  darkTheme: 'dark',
   session: {
     accounts: [],
     currentAccount: undefined,

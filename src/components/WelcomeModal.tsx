@@ -1,20 +1,18 @@
 import {useEffect, useEffectEvent, useState} from 'react'
 import {Pressable, View} from 'react-native'
-import {ImageBackground} from 'expo-image'
 import {Trans, useLingui} from '@lingui/react/macro'
 import * as FocusGuards from '@radix-ui/react-focus-guards'
 import * as FocusScope from '@radix-ui/react-focus-scope'
 
 import {useLoggedOutViewControls} from '#/state/shell/logged-out'
 import {Logo} from '#/view/icons/Logo'
+import {Logotype} from '#/view/icons/Logotype'
 import {atoms as a, flatten, useBreakpoints, web} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
 import {type WelcomeModalControl} from '#/components/hooks/useWelcomeModal.shared'
 import {TimesLarge_Stroke2_Corner0_Rounded as XIcon} from '#/components/icons/Times'
 import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
-
-const welcomeModalBg = require('../../assets/images/welcome-modal-bg.jpg')
 
 interface WelcomeModalProps {
   control: WelcomeModalControl
@@ -74,174 +72,158 @@ export function WelcomeModal({control}: WelcomeModalProps) {
         a.inset_0,
         a.justify_center,
         a.align_center,
-        {zIndex: 9999, backgroundColor: 'rgba(0,0,0,0.2)'},
-        web({backdropFilter: 'blur(15px)'}),
+        {zIndex: 9999, backgroundColor: 'rgba(0,0,0,0.65)'},
+        web({backdropFilter: 'blur(14px)'}),
         isExiting ? a.fade_out : a.fade_in,
       ]}>
       <FocusScope.FocusScope asChild loop trapped>
         <View
           style={flatten([
             {
-              maxWidth: 800,
-              maxHeight: 600,
+              maxWidth: 760,
+              maxHeight: 560,
               width: '90%',
-              height: '90%',
-              backgroundColor: '#C0DCF0',
+              height: '88%',
+              backgroundColor: '#0B0B0E',
+              borderWidth: 1,
+              borderColor: '#27272A',
             },
             a.rounded_lg,
             a.overflow_hidden,
             a.zoom_in,
+            a.justify_center,
           ])}>
-          <ImageBackground
-            source={welcomeModalBg}
-            style={[a.flex_1, a.justify_center]}
-            contentFit="cover">
-            <View style={[a.gap_2xl, a.align_center, a.p_4xl]}>
-              <View
-                style={[
-                  a.flex_row,
-                  a.align_center,
-                  a.justify_center,
-                  a.w_full,
-                  a.p_0,
-                ]}>
-                <View style={[a.flex_row, a.align_center, a.gap_xs]}>
-                  <Logo allowVariants={false} width={26} />
-                  <Text
-                    style={[
-                      a.text_2xl,
-                      a.font_semi_bold,
-                      a.user_select_none,
-                      {color: '#354358', letterSpacing: -0.5},
-                    ]}>
-                    Bluesky
-                  </Text>
-                </View>
-              </View>
-              <View
-                style={[
-                  a.gap_sm,
-                  a.align_center,
-                  a.pt_5xl,
-                  a.pb_3xl,
-                  a.mt_2xl,
-                ]}>
-                <Text
-                  style={[
-                    gtMobile ? a.text_4xl : a.text_3xl,
-                    a.font_semi_bold,
-                    a.text_center,
-                    {color: '#354358'},
-                    web({
-                      backgroundImage:
-                        'linear-gradient(180deg, #313F54 0%, #667B99 83.65%, rgba(102, 123, 153, 0.50) 100%)',
-                      backgroundClip: 'text',
-                      WebkitBackgroundClip: 'text',
-                      WebkitTextFillColor: 'transparent',
-                      color: 'transparent',
-                      lineHeight: 1.2,
-                      letterSpacing: -0.5,
-                    }),
-                  ]}>
-                  <Trans>Real people.</Trans>
-                  {'\n'}
-                  <Trans>Real conversations.</Trans>
-                  {'\n'}
-                  <Trans>Social media you control.</Trans>
-                </Text>
-              </View>
-              <View style={[a.gap_md, a.align_center]}>
-                <View>
-                  <Button
-                    onPress={onPressCreateAccount}
-                    label={l`Create account`}
-                    size="large"
-                    color="primary"
-                    style={{
-                      width: 200,
-                      backgroundColor: '#006AFF',
-                    }}>
-                    <ButtonText>
-                      <Trans>Create account</Trans>
-                    </ButtonText>
-                  </Button>
-                  <Button
-                    onPress={onPressExplore}
-                    label={l`Explore the app`}
-                    size="large"
-                    color="primary"
-                    variant="ghost"
-                    style={[a.bg_transparent, {width: 200}]}
-                    hoverStyle={[a.bg_transparent]}>
-                    {({hovered}) => (
-                      <ButtonText
-                        style={[hovered && [a.underline], {color: '#006AFF'}]}>
-                        <Trans>Explore the app</Trans>
-                      </ButtonText>
-                    )}
-                  </Button>
-                </View>
-                <View style={[a.align_center, {minWidth: 200}]}>
-                  <Text
-                    style={[
-                      a.text_md,
-                      a.text_center,
-                      {color: '#405168', lineHeight: 24},
-                    ]}>
-                    <Trans>Already have an account?</Trans>{' '}
-                    <Pressable
-                      onPress={onPressSignIn}
-                      onPointerEnter={() => setSignInLinkHovered(true)}
-                      onPointerLeave={() => setSignInLinkHovered(false)}
-                      accessibilityRole="button"
-                      accessibilityLabel={l`Sign in`}
-                      accessibilityHint="">
-                      <Text
-                        style={[
-                          a.font_medium,
-                          {
-                            color: '#006AFF',
-                            fontSize: undefined,
-                          },
-                          signInLinkHovered && a.underline,
-                        ]}>
-                        <Trans>Sign in</Trans>
-                      </Text>
-                    </Pressable>
-                  </Text>
-                </View>
+          <View style={[a.gap_2xl, a.align_center, a.p_4xl]}>
+            <View
+              style={[
+                a.flex_row,
+                a.align_center,
+                a.justify_center,
+                a.w_full,
+                a.p_0,
+              ]}>
+              <View style={[a.flex_row, a.align_center, a.gap_sm]}>
+                <Logo allowVariants={false} width={32} fill="sky" />
+                <Logotype width={120} fill="#FFFFFF" />
               </View>
             </View>
-            <Button
-              label={l`Close welcome modal`}
+            <View
               style={[
-                a.absolute,
-                {
-                  top: 8,
-                  right: 8,
-                },
-                a.bg_transparent,
-              ]}
-              hoverStyle={[a.bg_transparent]}
-              onPress={() => {
-                ax.metric('welcomeModal:dismissed', {})
-                fadeOutAndClose()
-              }}
-              color="secondary"
-              size="small"
-              variant="ghost"
-              shape="round">
-              {({hovered, pressed, focused}) => (
-                <XIcon
-                  size="md"
+                a.gap_sm,
+                a.align_center,
+                a.pt_4xl,
+                a.pb_2xl,
+                a.mt_xl,
+              ]}>
+              <Text
+                style={[
+                  gtMobile ? a.text_4xl : a.text_3xl,
+                  a.font_bold,
+                  a.text_center,
+                  {
+                    color: '#FFFFFF',
+                    lineHeight: 1.2,
+                    letterSpacing: -0.6,
+                  },
+                ]}>
+                <Trans>Real people.</Trans>
+                {'\n'}
+                <Trans>Real conversations.</Trans>
+                {'\n'}
+                <Trans>Social media you control.</Trans>
+              </Text>
+            </View>
+            <View style={[a.gap_md, a.align_center]}>
+              <View style={[a.gap_sm]}>
+                <Button
+                  onPress={onPressCreateAccount}
+                  label={l`Create account`}
+                  size="large"
+                  color="primary"
                   style={{
-                    color: '#354358',
-                    opacity: hovered || pressed || focused ? 1 : 0.7,
-                  }}
-                />
-              )}
-            </Button>
-          </ImageBackground>
+                    width: 220,
+                    backgroundColor: '#FF5A00',
+                  }}>
+                  <ButtonText>
+                    <Trans>Create account</Trans>
+                  </ButtonText>
+                </Button>
+                <Button
+                  onPress={onPressExplore}
+                  label={l`Explore the app`}
+                  size="large"
+                  color="primary"
+                  variant="ghost"
+                  style={[a.bg_transparent, {width: 220}]}
+                  hoverStyle={[a.bg_transparent]}>
+                  {({hovered}) => (
+                    <ButtonText
+                      style={[hovered && [a.underline], {color: '#FF7328'}]}>
+                      <Trans>Explore the app</Trans>
+                    </ButtonText>
+                  )}
+                </Button>
+              </View>
+              <View style={[a.align_center, {minWidth: 220}]}>
+                <Text
+                  style={[
+                    a.text_md,
+                    a.text_center,
+                    {color: '#A1A1AA', lineHeight: 24},
+                  ]}>
+                  <Trans>Already have an account?</Trans>{' '}
+                  <Pressable
+                    onPress={onPressSignIn}
+                    onPointerEnter={() => setSignInLinkHovered(true)}
+                    onPointerLeave={() => setSignInLinkHovered(false)}
+                    accessibilityRole="button"
+                    accessibilityLabel={l`Sign in`}
+                    accessibilityHint="">
+                    <Text
+                      style={[
+                        a.font_medium,
+                        {
+                          color: '#FF5A00',
+                          fontSize: undefined,
+                        },
+                        signInLinkHovered && a.underline,
+                      ]}>
+                      <Trans>Sign in</Trans>
+                    </Text>
+                  </Pressable>
+                </Text>
+              </View>
+            </View>
+          </View>
+          <Button
+            label={l`Close welcome modal`}
+            style={[
+              a.absolute,
+              {
+                top: 12,
+                right: 12,
+              },
+              a.bg_transparent,
+            ]}
+            hoverStyle={[a.bg_transparent]}
+            onPress={() => {
+              ax.metric('welcomeModal:dismissed', {})
+              fadeOutAndClose()
+            }}
+            color="secondary"
+            size="small"
+            variant="ghost"
+            shape="round">
+            {({hovered, pressed, focused}) => (
+              <XIcon
+                size="md"
+                style={{
+                  color: '#A1A1AA',
+                  opacity: hovered || pressed || focused ? 1 : 0.7,
+                }}
+              />
+            )}
+          </Button>
         </View>
       </FocusScope.FocusScope>
     </View>
