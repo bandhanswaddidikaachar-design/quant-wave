@@ -292,7 +292,7 @@
     "sonner-native": "0.26.4",
     "tippy.js": "^6.3.7",
     "tlds": "^1.234.0",
-    "tldts": "^6.1.46",
+    "tldts": "^7.6.6",
     "unicode-segmenter": "0.14.5",
     "zod": "^3.25.76"
   },
