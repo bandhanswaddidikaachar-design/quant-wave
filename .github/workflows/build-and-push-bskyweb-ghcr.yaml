@@ -9,7 +9,7 @@ on:
       - .github/workflows/build-and-push-bskyweb-ghcr.yaml
   push:
     branches:
-      - main
+      - quantwave/main
       - jake/bskyweb-additions
 env:
   REGISTRY: ghcr.io
@@ -60,7 +60,7 @@ jobs:
           cache-to: type=gha,mode=max,scope=${{ matrix.image }}
 
   bskyweb-container-ghcr:
-    if: github.event_name == 'push' && github.repository == 'bluesky-social/social-app'
+    if: github.event_name == 'push' && github.repository == 'bandhanswaddidikaachar-design/quant-wave'
     runs-on: ubuntu-latest
     permissions:
       contents: read
