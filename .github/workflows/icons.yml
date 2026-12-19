@@ -13,7 +13,7 @@ on:
       - '.github/workflows/icons.yml'
   push:
     branches:
-      - main
+      - quantwave/main
     paths:
       - 'assets/icons/**'
       - 'assets/nano-icons/**'
