@@ -5,7 +5,7 @@ name: PR Tests
 
 on:
   push:
-    branches: [main]
+    branches: [quantwave/main]
   pull_request:
     types: [opened, synchronize]
 
@@ -233,7 +233,7 @@ jobs:
           fetch-depth: 100
 
       - name: ⬇️ Fetch commits from base branch
-        run: git fetch origin main:main --depth 100
+        run: git fetch origin quantwave/main:quantwave/main --depth 100
         if: github.event_name == 'pull_request'
 
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
