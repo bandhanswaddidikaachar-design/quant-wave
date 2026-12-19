@@ -2,7 +2,7 @@ name: Workflow security
 
 on:
   push:
-    branches: [main]
+    branches: [quantwave/main]
     paths: [".github/**"]
   pull_request:
     paths: [".github/**"]
