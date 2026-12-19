@@ -24,7 +24,7 @@ env:
 jobs:
   ios:
     name: iOS Maestro E2E
-    if: github.repository == 'bluesky-social/social-app'
+    if: github.repository == 'bandhanswaddidikaachar-design/quant-wave'
     runs-on: xcode-27-xlarge
     timeout-minutes: 120
     steps:
@@ -159,7 +159,7 @@ jobs:
 
   android:
     name: Android Maestro E2E
-    if: github.repository == 'bluesky-social/social-app'
+    if: github.repository == 'bandhanswaddidikaachar-design/quant-wave'
     # Linux-x64-32core is a repository-managed runner label.
     runs-on: Linux-x64-32core
     timeout-minutes: 120
@@ -370,7 +370,7 @@ jobs:
   report:
     name: Report E2E failures
     needs: [ios, android]
-    if: ${{ always() && github.repository == 'bluesky-social/social-app' }}
+    if: ${{ always() && github.repository == 'bandhanswaddidikaachar-design/quant-wave' }}
     runs-on: ubuntu-latest
     permissions:
       actions: read
